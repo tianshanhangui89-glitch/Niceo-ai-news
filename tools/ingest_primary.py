@@ -263,8 +263,23 @@ def ingest_arxiv(cats: list[str] | None = None) -> list[dict]:
 
 
 def ingest_papers() -> tuple[int, str]:
-    hf = ingest_hf_papers()
-    ax = ingest_arxiv()
+    errors = []
+    try:
+        hf = ingest_hf_papers()
+    except Exception as e:
+        hf = []
+        errors.append(f"hf:{type(e).__name__}: {e}")
+        print(f"  FAIL hf papers: {e}")
+    try:
+        ax = ingest_arxiv()
+    except Exception as e:
+        ax = []
+        errors.append(f"arxiv:{type(e).__name__}: {e}")
+        print(f"  FAIL arxiv papers: {e}")
+    if not hf and not ax:
+        raise RuntimeError("; ".join(errors) or "no papers")
+    if errors:
+        print("  papers partial:", "; ".join(errors))
     # prefer HF first, then arxiv not already present
     seen = {x.get("arxiv_id") or x.get("paper_id") for x in hf}
     merged = list(hf)
