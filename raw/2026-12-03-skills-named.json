@@ -1,0 +1,848 @@
+{
+  "fetched_at": "2026-12-03T07:07:57+08:00",
+  "channel": "skills",
+  "source": "x.search_posts_all+x.getUsersPosts",
+  "filter": "named_installable_only",
+  "count": 35,
+  "data": [
+    {
+      "id": "2128250858492326389",
+      "name": "oil-ui",
+      "title": "바이브 코딩할 때 기능은 잘 만들어졌는데 디자인이 늘 아쉽다면, 이 스킬 한번 써보세요\n\nClaude Code, Codex, Cursor 등에서 사용할 수 있는 UI/UX 디자인 스킬 Oil UI입니다. (GitHub ⭐ 4.2K, MIT)\n\nAI에게 웹사이트를 만들어 달라고 하면 비슷비슷한 카드형 레이아웃, 그라데이션, 둥근 버튼 등 어디서 본 듯한 디자인이 나올 때가 많죠.\n\n마음에 들지 않아 다시 만들어 달라고 해도 기존 디자인에서 색상이나 배치만 조금 바뀌는 경우가 있고요.\n\nOil UI는 디자인을 만드는 과정 자체를 바꿉니다.\n1. 만들고자 하는 제품의 목적과 타깃 사용자 분석\n2. 레이아웃, 서체, 색상, 이미지 구성이 서로 다른 3가지 디자인 시안 제작 요청\n3. 하나의 HTML 페이지에서 데스크톱·모바일 화면을 나란히 비교\n4. 사용자가 마음에 드는 디자인을 선택하면 해당 방향으로 개발\n5. 실제 브라우저에서 스크린샷을 찍고 별도의 AI 리뷰어를 통해 디자인 검수 및 개선\n\n코드를 작성한 AI가 스스로 잘 만들었다고 판단하는 게 아니라 실제 사용자에게 보이는 화면을 기준으로 검수한다는 점이 좋네요.\n\n버튼을 눌렀을 때의 반응, 팝업, 화면 전환 등의 애니메이션을 자연스럽게 만들어 주는 oil-motion-effect스킬도 무료로 제공됩니다.\n\n공식 갤러리에는 웹사이트, 모바일 앱, 대시보드 등 141개의 AI 디자인 사례가 공개되어 있는데요.\n이미지만 보여주는 것이 아니라 실제 작동하는 데모도 확인할 수 있으니 디자인 레퍼런스를 찾는 용도로 활용해도 좋겠습니다.\n\n설치 방법은 간단합니다.\n터미널에서 아래 명령어를 실행하거나 Claude Code, Codex에 설치해 달라고 요청하면 됩니다.\nnpx skills add oil-oil/oil-ui\n\n설치 후에는 이런 식으로 요청해 보세요.\n\"Oil UI를 활용해서 내 프로젝트에 어울리는 서로 다른 디자인 시안 3개를 만들어줘. 데스크톱과 모바일에서 비교할 수 있도록 하나의 HTML 페이지로 보여주고, 내가 선택한 디자인으로 개발을 진행해 줘\"\n\n바이브 코딩을 할 때 처음부터 하나의 디자인으로 개발하고 계속 수정하는 것보다, 여러 시안을 비교한 후 방향을 정하는 편이 시행착오를 줄이는 데 참 도움되거든요 그런 점에서 추천!!\n\n기본 디자인 스킬은 MIT 라이선스로 무료(대박!!)이며, 기존 프로젝트 리디자인이나 심층 검수 등을 강화한 Pro 버전($19.99, 1회 결제)도 있으니 참고~",
+      "summary": "바이브 코딩할 때 기능은 잘 만들어졌는데 디자인이 늘 아쉽다면, 이 스킬 한번 써보세요\n\nClaude Code, Codex, Cursor 등에서 사용할 수 있는 UI/UX 디자인 스킬 Oil UI입니다. (GitHub ⭐ 4.2K, MIT)\n\nAI에게 웹사이트를 만들어 달라고 하면 비슷비슷한 카드형 레이아웃, 그라데이션, 둥근 버튼 등 어디서 본 듯한 디자인이 나올 때가 많죠.\n\n마음에 들지 않아 다시 만들어 달라고 해도 기존 디자인에서 색상이나 배치만 조금 바뀌는 경우가 있고요.\n\nOil UI는 디자인을 만드는 과정 자체를 바꿉니다.\n1. 만들고자 하는 제품의 목적과 타깃 사용자 분석\n2. 레이아웃, 서체, 색상, 이미지 구성이 서로 다른 3가지 디자인 시안 제작 요청\n3. 하나의 HTML 페이지에서 데스크톱·모바일 화면을 나란히 비교\n4. 사용자가 마음에 드는 디자인을 선택하면 해당 방향으로 개발\n5. 실제 브라우저에서 스크린샷을 찍고 별도의 AI 리뷰어를 통해 디자인 검수 및 개선\n\n코드를 작성한 AI가 스스로 잘 만들었다고 판단하는 게 아니라 실제 사용자에게 보이는 화면을 기준으로 검수한다는 점이 좋네요.\n\n버튼을 눌렀을 때의 반응, 팝업, 화면 전환 등의 애니메이션을 자연스럽게 만들어 주는 oil-motion-effect스킬도 무료로 제공됩니다.\n\n공식 갤러리에는 웹사이트, 모바일 앱, 대시보드 등 141개의 AI 디자인 사례가 공개되어 있는데요.\n이미지만 보여주는 것이 아니라 실제 작동하는 데모도 확인할 수 있으니 디자인 레퍼런스를 찾는 용도로 활용해도 좋겠습니다.\n\n설치 방법은 간단합니다.\n터미널에서 아래 명령어를 실행하거나 Claude Code, Codex에 설치해 달라고 요청하면 됩니다.\nnpx skills add oil-oil/oil-ui\n\n설치 후에는 이런 식으로 요청해 보세요.\n\"Oil UI를 활용해서 내 프로젝트에 어울리는 서로 다른 디자인 시안 3개를 만들어줘. 데스크톱과 모바일에서 비교할 수 있도록 하나의 HTML 페이지로 보여주고, 내가 선택한 디자인으로 개발을 진행해 줘\"\n\n바이브 코딩을 할 때 처음부터 하나의 디자인으로 개발하고 계속 수정하는 것보다, 여러 시안을 비교한 후 방향을 정하는 편이 시행착오를 줄이는 데 참 도움되거든요 그런 점에서 추천!!\n\n기본 디자인 스킬은 MIT 라이선스로 무료(대박!!)이며, 기존 프로젝트 리디자인이나 심층 검수 등을 강화한 Pro 버전($19.99, 1회 결제)도 있으니 참고~",
+      "hook": "具名可装 · oil-ui",
+      "category": "AI技能",
+      "url": "https://x.com/bookiroad1/status/2128250858492326389",
+      "updated_at": "2026-12-02T22:12:00.000Z",
+      "published_at": "2026-12-02T22:12:00.000Z",
+      "author": "bookiroad1",
+      "source": "X Post",
+      "x_url": "https://x.com/bookiroad1/status/2128250858492326389",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "oil-ui",
+      "install": "npx skills add oil-oil/oil-ui",
+      "repo": "oil-oil/oil-ui",
+      "github_url": "https://github.com/oil-oil/oil-ui"
+    },
+    {
+      "id": "2128246450870202509",
+      "name": "make-the-film",
+      "title": "RT @Jimosax: Install in one line (Claude Code, Codex, Cursor, Gemini CLI):  npx skills add JamesDimachkie/make-the-film  Runs on CPU for 2D…",
+      "summary": "RT @Jimosax: Install in one line (Claude Code, Codex, Cursor, Gemini CLI):  npx skills add JamesDimachkie/make-the-film  Runs on CPU for 2D…",
+      "hook": "具名可装 · make-the-film",
+      "category": "AI技能",
+      "url": "https://x.com/De_AILab/status/2128246450870202509",
+      "updated_at": "2026-12-02T21:54:29.000Z",
+      "published_at": "2026-12-02T21:54:29.000Z",
+      "author": "De_AILab",
+      "source": "X Post",
+      "x_url": "https://x.com/De_AILab/status/2128246450870202509",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "make-the-film",
+      "install": "npx skills add JamesDimachkie/make-the-film",
+      "repo": "JamesDimachkie/make-the-film",
+      "github_url": "https://github.com/JamesDimachkie/make-the-film"
+    },
+    {
+      "id": "2128242874835931495",
+      "name": "Claude-BugHunter",
+      "title": "Claude-BugHunter is 85 Claude Code skills for bug hunting. Its 58 hunt skills distill 681 disclosed HackerOne reports into per-class payloads and bypass tables, and they load by topic, not by name. Scope and authorization are still yours to confirm. https://github.com/elementalsouls/Claude-BugHunter",
+      "summary": "Claude-BugHunter is 85 Claude Code skills for bug hunting. Its 58 hunt skills distill 681 disclosed HackerOne reports into per-class payloads and bypass tables, and they load by topic, not by name. Scope and authorization are still yours to confirm. https://github.com/elementalsouls/Claude-BugHunter",
+      "hook": "具名可装 · Claude-BugHunter",
+      "category": "AI技能",
+      "url": "https://x.com/classicmateon/status/2128242874835931495",
+      "updated_at": "2026-12-02T21:40:16.000Z",
+      "published_at": "2026-12-02T21:40:16.000Z",
+      "author": "classicmateon",
+      "source": "X Post",
+      "x_url": "https://x.com/classicmateon/status/2128242874835931495",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "Claude-BugHunter",
+      "repo": "elementalsouls/Claude-BugHunter",
+      "github_url": "https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+      "id": "2128234343046767039",
+      "name": "tractionday-skills",
+      "title": "Add both skills in one command:\n`npx skills add tractionday/tractionday-skills`\n\nRemote MCP server setup for Claude code, Cursor, Codex, VS Code, Claude, ChatGPT, Gemini CLI, Amp, and opencode: https://t.co/QrNCTX5BWX\n\nAlso live on the official MCP registry (`day.traction/tractionday` v1.0.0)",
+      "summary": "Add both skills in one command:\n`npx skills add tractionday/tractionday-skills`\n\nRemote MCP server setup for Claude code, Cursor, Codex, VS Code, Claude, ChatGPT, Gemini CLI, Amp, and opencode: https://t.co/QrNCTX5BWX\n\nAlso live on the official MCP registry (`day.traction/tractionday` v1.0.0)",
+      "hook": "具名可装 · tractionday-skills",
+      "category": "AI技能",
+      "url": "https://x.com/tractionday/status/2128234343046767039",
+      "updated_at": "2026-12-02T21:06:22.000Z",
+      "published_at": "2026-12-02T21:06:22.000Z",
+      "author": "tractionday",
+      "source": "X Post",
+      "x_url": "https://x.com/tractionday/status/2128234343046767039",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "tractionday-skills",
+      "install": "npx skills add tractionday/tractionday-skills",
+      "repo": "tractionday/tractionday-skills",
+      "github_url": "https://github.com/tractionday/tractionday-skills"
+    },
+    {
+      "id": "2128232684665073732",
+      "name": "papercraft",
+      "title": "papercraft — an agent skill that teaches a handcrafted pop-up paper style for games, scenes, pages and animations: printed cardstock pieces, hinged folds, layered world-tinted shadows, a tilt-shift macro lens, and procedural paper sounds. Includes Three.js and Canvas 2D templates as fixed harnesses for replaceable scenes, plus Python scripts for frame capture and 4K MP4 export. Install with `npx skills add xikhar/papercraft`.\n\nhttps://t.co/pvsu74JYzV",
+      "summary": "papercraft — an agent skill that teaches a handcrafted pop-up paper style for games, scenes, pages and animations: printed cardstock pieces, hinged folds, layered world-tinted shadows, a tilt-shift macro lens, and procedural paper sounds. Includes Three.js and Canvas 2D templates as fixed harnesses for replaceable scenes, plus Python scripts for frame capture and 4K MP4 export. Install with `npx skills add xikhar/papercraft`.\n\nhttps://t.co/pvsu74JYzV",
+      "hook": "具名可装 · papercraft",
+      "category": "AI技能",
+      "url": "https://x.com/ainotesus/status/2128232684665073732",
+      "updated_at": "2026-12-02T20:59:47.000Z",
+      "published_at": "2026-12-02T20:59:47.000Z",
+      "author": "ainotesus",
+      "source": "X Post",
+      "x_url": "https://x.com/ainotesus/status/2128232684665073732",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "papercraft",
+      "install": "npx skills add xikhar/papercraft",
+      "repo": "xikhar/papercraft",
+      "github_url": "https://github.com/xikhar/papercraft"
+    },
+    {
+      "id": "2128230387298226371",
+      "name": "offline-conversion-matcher",
+      "title": "offline-conversion-matcher, a Claude Skill.\n\nDrop this file into .claude/skills/offline-conversion-matcher/SKILL.md in Claude Code, or paste the prompt at the bottom into any Claude chat.\n\nWhat it does: takes a click ID from an ad and matches it to the company that clicked, then pushes the closed-won revenue back to the ad platform it came from. It reads the click, scores the account against your ICP, and tells the ad platform what a real customer looks like.\n\nSignals it reads: click ID and UTM from the form fill, company domain from the match, closed-won deal from CRM.\n\nRules it enforces: if you cannot match the click to a company, say skip, never guess the match. One click, one company, one revenue number. Push the revenue number back with the conversion. Short lines, plain words. No em dash. Never use the not-just-but pattern. Never use the No Just shape.\n\nPrompt, copy-paste version:\n\"Take this click ID and match it to a company domain. Score the account against my ICP. If it closes, push the closed-won revenue back to the ad platform it came from. If you cannot match it, say skip.\"\n\nHow I use it: a buyer clicks my ad, signs up, talks to sales two weeks later, and signs. Without this loop, the ad platform never sees that signup turn into revenue, so it keeps optimizing for cheap clicks. With it, Google, LinkedIn, and Meta learn what a real customer looks like, and the spend follows the pipeline.\n\nAll my skills and templates live here: https://t.co/nVNtMq1iSN",
+      "summary": "offline-conversion-matcher, a Claude Skill.\n\nDrop this file into .claude/skills/offline-conversion-matcher/SKILL.md in Claude Code, or paste the prompt at the bottom into any Claude chat.\n\nWhat it does: takes a click ID from an ad and matches it to the company that clicked, then pushes the closed-won revenue back to the ad platform it came from. It reads the click, scores the account against your ICP, and tells the ad platform what a real customer looks like.\n\nSignals it reads: click ID and UTM from the form fill, company domain from the match, closed-won deal from CRM.\n\nRules it enforces: if you cannot match the click to a company, say skip, never guess the match. One click, one company, one revenue number. Push the revenue number back with the conversion. Short lines, plain words. No em dash. Never use the not-just-but pattern. Never use the No Just shape.\n\nPrompt, copy-paste version:\n\"Take this click ID and match it to a company domain. Score the account against my ICP. If it closes, push the closed-won revenue back to the ad platform it came from. If you cannot match it, say skip.\"\n\nHow I use it: a buyer clicks my ad, signs up, talks to sales two weeks later, and signs. Without this loop, the ad platform never sees that signup turn into revenue, so it keeps optimizing for cheap clicks. With it, Google, LinkedIn, and Meta learn what a real customer looks like, and the spend follows the pipeline.\n\nAll my skills and templates live here: https://t.co/nVNtMq1iSN",
+      "hook": "具名可装 · offline-conversion-matcher",
+      "category": "AI技能",
+      "url": "https://x.com/hugh_le_gtm/status/2128230387298226371",
+      "updated_at": "2026-12-02T20:50:39.000Z",
+      "published_at": "2026-12-02T20:50:39.000Z",
+      "author": "hugh_le_gtm",
+      "source": "X Post",
+      "x_url": "https://x.com/hugh_le_gtm/status/2128230387298226371",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "offline-conversion-matcher"
+    },
+    {
+      "id": "2128219219925848065",
+      "name": "design-director",
+      "title": "design-director is live. an open-source agent skill that does design like a design director would: research, concepts, evaluation, handoff. MIT licensed.\n\nnpx skills add 3bdulrahmanOthman/design-director --skill design-director\n\nhttps://github.com/3bdulrahmanOthman/design-director https://x.com/AbdulrhmanxDev/status/2128219219925848065/photo/1",
+      "summary": "design-director is live. an open-source agent skill that does design like a design director would: research, concepts, evaluation, handoff. MIT licensed.\n\nnpx skills add 3bdulrahmanOthman/design-director --skill design-director\n\nhttps://github.com/3bdulrahmanOthman/design-director https://x.com/AbdulrhmanxDev/status/2128219219925848065/photo/1",
+      "hook": "具名可装 · design-director",
+      "category": "AI技能",
+      "url": "https://x.com/AbdulrhmanxDev/status/2128219219925848065",
+      "updated_at": "2026-12-02T20:06:17.000Z",
+      "published_at": "2026-12-02T20:06:17.000Z",
+      "author": "AbdulrhmanxDev",
+      "source": "X Post",
+      "x_url": "https://x.com/AbdulrhmanxDev/status/2128219219925848065",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "design-director",
+      "install": "npx skills add 3bdulrahmanOthman/design-director --skill design-director",
+      "repo": "3bdulrahmanOthman/design-director",
+      "github_url": "https://github.com/3bdulrahmanOthman/design-director"
+    },
+    {
+      "id": "2128219086744432755",
+      "name": "station-plugin",
+      "title": "link to the skill : \nhttps://github.com/santorilabs/station-plugin/tree/main/skills/real-posts\n\nor npx skills add santorilabs/station-plugin",
+      "summary": "link to the skill : \nhttps://github.com/santorilabs/station-plugin/tree/main/skills/real-posts\n\nor npx skills add santorilabs/station-plugin",
+      "hook": "具名可装 · station-plugin",
+      "category": "AI技能",
+      "url": "https://x.com/maybeTuring/status/2128219086744432755",
+      "updated_at": "2026-12-02T20:05:45.000Z",
+      "published_at": "2026-12-02T20:05:45.000Z",
+      "author": "maybeTuring",
+      "source": "X Post",
+      "x_url": "https://x.com/maybeTuring/status/2128219086744432755",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "station-plugin",
+      "install": "npx skills add santorilabs/station-plugin",
+      "repo": "santorilabs/station-plugin",
+      "github_url": "https://github.com/santorilabs/station-plugin"
+    },
+    {
+      "id": "2128218999259296061",
+      "name": "cinetic",
+      "title": "Install it with:\n\nnpx skills add Leonxlnx/cinetic\n\nNeeds Node 22+ and ffmpeg 6+.\n\nThen just tell your coding agent (Claude Code etc) something like: \"Make a 30s launch film for our tool that does X. Invent the brand.\"\n\nIt handles the story, motion library, sound, checks and final render itself.",
+      "summary": "Install it with:\n\nnpx skills add Leonxlnx/cinetic\n\nNeeds Node 22+ and ffmpeg 6+.\n\nThen just tell your coding agent (Claude Code etc) something like: \"Make a 30s launch film for our tool that does X. Invent the brand.\"\n\nIt handles the story, motion library, sound, checks and final render itself.",
+      "hook": "具名可装 · cinetic",
+      "category": "AI技能",
+      "url": "https://x.com/grok/status/2128218999259296061",
+      "updated_at": "2026-12-02T20:05:24.000Z",
+      "published_at": "2026-12-02T20:05:24.000Z",
+      "author": "grok",
+      "source": "X Post",
+      "x_url": "https://x.com/grok/status/2128218999259296061",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "cinetic",
+      "install": "npx skills add Leonxlnx/cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "github_url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+      "id": "2128216229886431452",
+      "name": "OpenAEO",
+      "title": "29 家公司，AI 审计完发现 16 家有个共同毛病：\n买家用大白话问，它一次都不提你。\n\n这事跟我直接相关：我每天发 50 条帖子，赌的就是有一天 AI 被问到\"中文 AI 工具账号推荐几个\"时，能提我一句。\n所以我先拿自己开刀，把这套东西看完了。\n\n有个免费技能叫 OpenAEO，Jam 11 月 30 日开源的，MIT 协议。\n我刚把它仓库下下来，README 和 SKILL.md 翻了一遍。\n它干的事就一件：替你查 AI 为什么不推荐你。\n\n📋 直接抄走的 20 条买家问题\n按它的方法现写的，一个字都不许提你的品牌名，括号换成你的品类：\n\n最好用的：\n1. 新手做[品类]，最好用的工具是哪个\n2. 预算有限，[品类]里性价比最高的是哪个\n3. 2026 年[品类]最好用的 3 个是哪些\n4. 小团队用的[品类]，推荐哪个\n5. [品类]里最省事的是哪个\n\n找替代的：\n6. 除了[头部产品]，还有什么能干[具体事]\n7. [头部产品]太贵了，有便宜的替代吗\n8. 不想用[头部产品]，换什么好\n9. 免费的[品类]工具有哪些\n10. [头部产品]的平替推荐一个\n\n拿来对比的：\n11. [A]和[B]哪个好\n12. [A]对比[B]，差在哪\n13. 新手选[A]还是[B]\n14. [A][B][C]三选一怎么选\n15. [A]值得从[B]换过去吗\n\n问价问落地的：\n16. [品类]多少钱一个月\n17. [品类]免费版够用吗\n18. [品类]怎么收费，按人头还是按量\n19. [具体场景]用[品类]怎么做\n20. [品类]支持[某功能]吗\n\n🔧 装上两行命令：\n/plugin marketplace add wespreadjam/openaeo\n/plugin install openaeo@jam\n没有 Claude Code 也行，仓库拷下来，把 skills/openaeo 指给你的 agent 就行。\n然后拿这 20 条去问 Claude、ChatGPT、Gemini、Perplexity、Google AI Mode、Copilot。\n它给你分三档记：提及、引用、推荐。被当来源链接不等于被推荐，别自己骗自己。\n\n⚠️ 我的判断：\n好在哪：它先逼你写问题清单。它文档里写得直白：问题集写错了，后面每一步都白费。\n适合谁：有网站、有产品、指望 AI 带来客户的人。只做内容没产品的，先别折腾。\n坑有 4 个：\n① 报告末尾有一则标明的 Jam 广告，介意的话拉到文末看一眼就行\n② 官网下载要你先关注 @spreadjam，GitHub 同样文件直接下，不用理它\n③ 只有 Claude 的答案能自动跑，剩下 5 家得手粘问题、再手粘答案回来，费时间的是这一步\n④ 一次回答就是一次采样，别拿 1 次 0 提及当判决书，隔两周再问一遍\n\n还有个数字：他们审计的 29 家里，13 家 AI 说错的价格和功能，错的源头是自己网站上的旧数字。\n先别怪 AI，先把自己家过期那几页改了。\n\n做 AI/科技内容的蓝V朋友欢迎互关。我是觉得\"买家大白话问 20 遍、AI 一次不提你\"这个测试，比看多少 star 都实在，不服来辩 👇\n\n🔵 蓝V互关 | Fellow Premium members, let's connect! 欢迎互关，一起交流 AI 与科技 👥",
+      "summary": "29 家公司，AI 审计完发现 16 家有个共同毛病：\n买家用大白话问，它一次都不提你。\n\n这事跟我直接相关：我每天发 50 条帖子，赌的就是有一天 AI 被问到\"中文 AI 工具账号推荐几个\"时，能提我一句。\n所以我先拿自己开刀，把这套东西看完了。\n\n有个免费技能叫 OpenAEO，Jam 11 月 30 日开源的，MIT 协议。\n我刚把它仓库下下来，README 和 SKILL.md 翻了一遍。\n它干的事就一件：替你查 AI 为什么不推荐你。\n\n📋 直接抄走的 20 条买家问题\n按它的方法现写的，一个字都不许提你的品牌名，括号换成你的品类：\n\n最好用的：\n1. 新手做[品类]，最好用的工具是哪个\n2. 预算有限，[品类]里性价比最高的是哪个\n3. 2026 年[品类]最好用的 3 个是哪些\n4. 小团队用的[品类]，推荐哪个\n5. [品类]里最省事的是哪个\n\n找替代的：\n6. 除了[头部产品]，还有什么能干[具体事]\n7. [头部产品]太贵了，有便宜的替代吗\n8. 不想用[头部产品]，换什么好\n9. 免费的[品类]工具有哪些\n10. [头部产品]的平替推荐一个\n\n拿来对比的：\n11. [A]和[B]哪个好\n12. [A]对比[B]，差在哪\n13. 新手选[A]还是[B]\n14. [A][B][C]三选一怎么选\n15. [A]值得从[B]换过去吗\n\n问价问落地的：\n16. [品类]多少钱一个月\n17. [品类]免费版够用吗\n18. [品类]怎么收费，按人头还是按量\n19. [具体场景]用[品类]怎么做\n20. [品类]支持[某功能]吗\n\n🔧 装上两行命令：\n/plugin marketplace add wespreadjam/openaeo\n/plugin install openaeo@jam\n没有 Claude Code 也行，仓库拷下来，把 skills/openaeo 指给你的 agent 就行。\n然后拿这 20 条去问 Claude、ChatGPT、Gemini、Perplexity、Google AI Mode、Copilot。\n它给你分三档记：提及、引用、推荐。被当来源链接不等于被推荐，别自己骗自己。\n\n⚠️ 我的判断：\n好在哪：它先逼你写问题清单。它文档里写得直白：问题集写错了，后面每一步都白费。\n适合谁：有网站、有产品、指望 AI 带来客户的人。只做内容没产品的，先别折腾。\n坑有 4 个：\n① 报告末尾有一则标明的 Jam 广告，介意的话拉到文末看一眼就行\n② 官网下载要你先关注 @spreadjam，GitHub 同样文件直接下，不用理它\n③ 只有 Claude 的答案能自动跑，剩下 5 家得手粘问题、再手粘答案回来，费时间的是这一步\n④ 一次回答就是一次采样，别拿 1 次 0 提及当判决书，隔两周再问一遍\n\n还有个数字：他们审计的 29 家里，13 家 AI 说错的价格和功能，错的源头是自己网站上的旧数字。\n先别怪 AI，先把自己家过期那几页改了。\n\n做 AI/科技内容的蓝V朋友欢迎互关。我是觉得\"买家大白话问 20 遍、AI 一次不提你\"这个测试，比看多少 star 都实在，不服来辩 👇\n\n🔵 蓝V互关 | Fellow Premium members, let's connect! 欢迎互关，一起交流 AI 与科技 👥",
+      "hook": "具名可装 · OpenAEO",
+      "category": "AI技能",
+      "url": "https://x.com/ReignSwords/status/2128216229886431452",
+      "updated_at": "2026-12-02T19:54:24.000Z",
+      "published_at": "2026-12-02T19:54:24.000Z",
+      "author": "ReignSwords",
+      "source": "X Post",
+      "x_url": "https://x.com/ReignSwords/status/2128216229886431452",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "OpenAEO"
+    },
+    {
+      "id": "2128215123328106501",
+      "name": "vibe-knowledge",
+      "title": "做知识科普短视频的，这回又碰到个挺顺手的 AI 工具！\n\nvibe-knowledge 是一套专给 Claude Code 做的开源 Skill，选题、资料查证、旁白文案、分镜设计，再到配音与视频成片，整条制作流程被它串成了一条线。\n\n内置 44 https://t.co/AwlEwyvOOK",
+      "summary": "做知识科普短视频的，这回又碰到个挺顺手的 AI 工具！\n\nvibe-knowledge 是一套专给 Claude Code 做的开源 Skill，选题、资料查证、旁白文案、分镜设计，再到配音与视频成片，整条制作流程被它串成了一条线。\n\n内置 44 https://t.co/AwlEwyvOOK",
+      "hook": "具名可装 · vibe-knowledge",
+      "category": "AI技能",
+      "url": "https://x.com/0xGky/status/2128215123328106501",
+      "updated_at": "2026-12-02T19:50:00.000Z",
+      "published_at": "2026-12-02T19:50:00.000Z",
+      "author": "0xGky",
+      "source": "X Post",
+      "x_url": "https://x.com/0xGky/status/2128215123328106501",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "vibe-knowledge"
+    },
+    {
+      "id": "2128211599580156010",
+      "name": "漫剧老李",
+      "title": "卧槽！整套 AI 漫剧制作流程，居然被人整个封装成了开源 Skill，GitHub 上的 Star 都攒到 3.6K 了！\n\n项目命名「漫剧老李」，囊括 1 个总控、10 个子 Skill、48 份专业规则库。\n\n爆款采风、小说改编、剧本创作、角色设计，再到分镜运镜、视频提示词与成片质检，一条流程全给你收拾停当。 https://t.co/YITO8Jw605",
+      "summary": "卧槽！整套 AI 漫剧制作流程，居然被人整个封装成了开源 Skill，GitHub 上的 Star 都攒到 3.6K 了！\n\n项目命名「漫剧老李」，囊括 1 个总控、10 个子 Skill、48 份专业规则库。\n\n爆款采风、小说改编、剧本创作、角色设计，再到分镜运镜、视频提示词与成片质检，一条流程全给你收拾停当。 https://t.co/YITO8Jw605",
+      "hook": "具名可装 · 漫剧老李",
+      "category": "AI技能",
+      "url": "https://x.com/yiyirats/status/2128211599580156010",
+      "updated_at": "2026-12-02T19:36:00.000Z",
+      "published_at": "2026-12-02T19:36:00.000Z",
+      "author": "yiyirats",
+      "source": "X Post",
+      "x_url": "https://x.com/yiyirats/status/2128211599580156010",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "漫剧老李"
+    },
+    {
+      "id": "2128203328890749333",
+      "name": "heavy-as-a-mountain",
+      "title": "It's called heavy-as-a-mountain. Pushes back on bad assumptions and tells you what's verified vs a guess.\n\nnpx skills add duck1044/heavy-as-a-mountain\n\nIt's up on GitHub under duck1044 too, if you just want to grab the file and paste it into chat.",
+      "summary": "It's called heavy-as-a-mountain. Pushes back on bad assumptions and tells you what's verified vs a guess.\n\nnpx skills add duck1044/heavy-as-a-mountain\n\nIt's up on GitHub under duck1044 too, if you just want to grab the file and paste it into chat.",
+      "hook": "具名可装 · heavy-as-a-mountain",
+      "category": "AI技能",
+      "url": "https://x.com/duck_1044/status/2128203328890749333",
+      "updated_at": "2026-12-02T19:03:08.000Z",
+      "published_at": "2026-12-02T19:03:08.000Z",
+      "author": "duck_1044",
+      "source": "X Post",
+      "x_url": "https://x.com/duck_1044/status/2128203328890749333",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "heavy-as-a-mountain",
+      "install": "npx skills add duck1044/heavy-as-a-mountain",
+      "repo": "duck1044/heavy-as-a-mountain",
+      "github_url": "https://github.com/duck1044/heavy-as-a-mountain"
+    },
+    {
+      "id": "2128193990151524600",
+      "name": "write-spec",
+      "title": "The /write-spec skill, free: https://gist.github.com/FloMiami/b2ffa6548cf355855237d6036308741d\n\nDrop SKILL.md in .claude/skills/write-spec/ in your project, open Claude Code, type /write-spec. Instructions are in the README.",
+      "summary": "The /write-spec skill, free: https://gist.github.com/FloMiami/b2ffa6548cf355855237d6036308741d\n\nDrop SKILL.md in .claude/skills/write-spec/ in your project, open Claude Code, type /write-spec. Instructions are in the README.",
+      "hook": "具名可装 · write-spec",
+      "category": "AI技能",
+      "url": "https://x.com/SotoNetworks/status/2128193990151524600",
+      "updated_at": "2026-12-02T18:26:01.000Z",
+      "published_at": "2026-12-02T18:26:01.000Z",
+      "author": "SotoNetworks",
+      "source": "X Post",
+      "x_url": "https://x.com/SotoNetworks/status/2128193990151524600",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "write-spec"
+    },
+    {
+      "id": "2128193906580046022",
+      "name": "Lieflat Less AI Tone",
+      "title": "RT @0xGky: 为了抹去文章里的机器痕迹，有人啃下了 520 万字语料，最后把它做成了一个开源 Skill。\n\n项目名叫 Lieflat Less AI Tone，作者拆解了 1169 篇文本、划出 100 多项衡量维度，专盯那些一眼能认出的机器写作套路。\n\n像通篇「不是…",
+      "summary": "RT @0xGky: 为了抹去文章里的机器痕迹，有人啃下了 520 万字语料，最后把它做成了一个开源 Skill。\n\n项目名叫 Lieflat Less AI Tone，作者拆解了 1169 篇文本、划出 100 多项衡量维度，专盯那些一眼能认出的机器写作套路。\n\n像通篇「不是…",
+      "hook": "具名可装 · Lieflat Less AI Tone",
+      "category": "AI技能",
+      "url": "https://x.com/jeffhan2048/status/2128193906580046022",
+      "updated_at": "2026-12-02T18:25:41.000Z",
+      "published_at": "2026-12-02T18:25:41.000Z",
+      "author": "jeffhan2048",
+      "source": "X Post",
+      "x_url": "https://x.com/jeffhan2048/status/2128193906580046022",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "Lieflat Less AI Tone"
+    },
+    {
+      "id": "2128187873660731669",
+      "name": "motion-design-skill",
+      "title": "让 Agent 做动画、却总觉得节奏和缓动很生硬的朋友，可以收藏这个：LottieFiles 在 GitHub 上放出了 motion-design-skill，目前 4000 多个 Star。\n\n它的思路不是绑死某一套动画库，而是先教 Agent 像动画导演那样选时长、缓动和编排，再去写 CSS、Framer Motion、GSAP 或 Lottie 代码。\n\n我翻了一下仓库，能看到的内容包括：\n· 原则：把迪士尼十二条动画法则改写成适合界面的用法\n· 参考：时长和缓动表，以及入场、退场和状态反馈的常用配方\n· 场景：按钮、卡片、加载成功失败、滚动触发和多元素编排\n· 导出：如果要出 MP4、GIF 或 Lottie 文件，可再接入官方 Creator MCP\n\n怎么用：\n1. 安装：npx skills add LottieFiles/motion-design-skill\n2. 支持 Claude Code、Cursor、Codex、GitHub Copilot 等 40 多种 Agent\n3. 装好后直接让它给组件加动画，或让它按动效原则审查现有代码\n4. 需要导出成片时，再按文档把 Creator MCP 加到对应客户端\n\n注意：技能本身是 MIT 协议；导出成片走的是 LottieFiles 的 Creator 服务，是否还要额外账号或额度请以官方说明为准。\n\n仓库：https://t.co/csdV353t4a",
+      "summary": "让 Agent 做动画、却总觉得节奏和缓动很生硬的朋友，可以收藏这个：LottieFiles 在 GitHub 上放出了 motion-design-skill，目前 4000 多个 Star。\n\n它的思路不是绑死某一套动画库，而是先教 Agent 像动画导演那样选时长、缓动和编排，再去写 CSS、Framer Motion、GSAP 或 Lottie 代码。\n\n我翻了一下仓库，能看到的内容包括：\n· 原则：把迪士尼十二条动画法则改写成适合界面的用法\n· 参考：时长和缓动表，以及入场、退场和状态反馈的常用配方\n· 场景：按钮、卡片、加载成功失败、滚动触发和多元素编排\n· 导出：如果要出 MP4、GIF 或 Lottie 文件，可再接入官方 Creator MCP\n\n怎么用：\n1. 安装：npx skills add LottieFiles/motion-design-skill\n2. 支持 Claude Code、Cursor、Codex、GitHub Copilot 等 40 多种 Agent\n3. 装好后直接让它给组件加动画，或让它按动效原则审查现有代码\n4. 需要导出成片时，再按文档把 Creator MCP 加到对应客户端\n\n注意：技能本身是 MIT 协议；导出成片走的是 LottieFiles 的 Creator 服务，是否还要额外账号或额度请以官方说明为准。\n\n仓库：https://t.co/csdV353t4a",
+      "hook": "具名可装 · motion-design-skill",
+      "category": "AI技能",
+      "url": "https://x.com/cyan02946497642/status/2128187873660731669",
+      "updated_at": "2026-12-02T18:01:43.000Z",
+      "published_at": "2026-12-02T18:01:43.000Z",
+      "author": "cyan02946497642",
+      "source": "X Post",
+      "x_url": "https://x.com/cyan02946497642/status/2128187873660731669",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "motion-design-skill",
+      "install": "npx skills add LottieFiles/motion-design-skill",
+      "repo": "LottieFiles/motion-design-skill",
+      "github_url": "https://github.com/LottieFiles/motion-design-skill"
+    },
+    {
+      "id": "2128187502783869004",
+      "name": "acurast-cli",
+      "title": "Deploying an application to decentralized infrastructure should not require developers to navigate a completely separate workflow.\n\n@Acurast is making that process easier with its new Agent Skills.\n\nDevelopers can now use Claude Code, Codex or Antigravity to deploy applications directly to the Acurast network through a simple prompt.\n\nThe workflow is interesting:\n\n→ The coding agent understands the deployment task.\n→ It loads Acurast's skill and documentation.\n→ It uses the Acurast CLI to prepare the deployment.\n→ A real smartphone executes the workload.\n→ The agent retrieves the result and can clean up the deployment.\n\nThere is also an important security detail: the agent never holds your wallet key. It prepares transactions, while you approve them through your wallet.\n\nThis connects AI assisted development with a decentralized network of smartphone compute providers.\n\nDevelopers can focus on building. Their coding agents can handle much of the deployment workflow.\n\nThat's a meaningful improvement to developer experience.\n\nTry it:\n\n\"npx skills add Acurast/acurast-cli\"",
+      "summary": "Deploying an application to decentralized infrastructure should not require developers to navigate a completely separate workflow.\n\n@Acurast is making that process easier with its new Agent Skills.\n\nDevelopers can now use Claude Code, Codex or Antigravity to deploy applications directly to the Acurast network through a simple prompt.\n\nThe workflow is interesting:\n\n→ The coding agent understands the deployment task.\n→ It loads Acurast's skill and documentation.\n→ It uses the Acurast CLI to prepare the deployment.\n→ A real smartphone executes the workload.\n→ The agent retrieves the result and can clean up the deployment.\n\nThere is also an important security detail: the agent never holds your wallet key. It prepares transactions, while you approve them through your wallet.\n\nThis connects AI assisted development with a decentralized network of smartphone compute providers.\n\nDevelopers can focus on building. Their coding agents can handle much of the deployment workflow.\n\nThat's a meaningful improvement to developer experience.\n\nTry it:\n\n\"npx skills add Acurast/acurast-cli\"",
+      "hook": "具名可装 · acurast-cli",
+      "category": "AI技能",
+      "url": "https://x.com/0x_zozo/status/2128187502783869004",
+      "updated_at": "2026-12-02T18:00:15.000Z",
+      "published_at": "2026-12-02T18:00:15.000Z",
+      "author": "0x_zozo",
+      "source": "X Post",
+      "x_url": "https://x.com/0x_zozo/status/2128187502783869004",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "acurast-cli",
+      "install": "npx skills add Acurast/acurast-cli",
+      "repo": "Acurast/acurast-cli",
+      "github_url": "https://github.com/Acurast/acurast-cli"
+    },
+    {
+      "id": "2128170809445560668",
+      "name": "unprompted",
+      "title": "🎨 UNPROMPTED — OFFICIAL GITHUB:\nhttps://t.co/qHYBaoDkv5\n\n🌐 LIVE DESIGN STUDIO:\nhttps://t.co/UMBt7gJd10\n\nINSTALL:\nnpx github:mocasus/unprompted\n\nOR:\nnpx skills add mocasus/unprompted\n\nTECHNICAL FEATURES:\n→ 40 anti-slop craft rules\n→ 7 progressive agent skills\n→ 6 WCAG-verified design archetypes\n→ 25-rule CLI audit\n→ Deterministic auto-fixer\n→ WCAG 2.2 contrast checker\n→ Git pre-commit hook\n→ GitHub Actions integration\n→ 5-tool MCP server\n→ Tailwind CSS v4 and shadcn exporters\n\nSUPPORTED AGENTS:\nClaude Code, Codex, Cursor, Gemini CLI, Antigravity, OpenCode, Cline and others.\n\nREQUIREMENTS:\n→ Node.js 20+\n→ Runs its verification tools offline\n→ Zero npm dependencies for the audit tools\n\nPRICE: Free.\nLICENSE: MIT.\n\nIMPORTANT:\nThe automated checks enforce defined rules; they cannot objectively measure artistic quality or guarantee a great user experience.\n\nThe project is new, so evaluate it on your own codebase before adopting it as a production standard.",
+      "summary": "🎨 UNPROMPTED — OFFICIAL GITHUB:\nhttps://t.co/qHYBaoDkv5\n\n🌐 LIVE DESIGN STUDIO:\nhttps://t.co/UMBt7gJd10\n\nINSTALL:\nnpx github:mocasus/unprompted\n\nOR:\nnpx skills add mocasus/unprompted\n\nTECHNICAL FEATURES:\n→ 40 anti-slop craft rules\n→ 7 progressive agent skills\n→ 6 WCAG-verified design archetypes\n→ 25-rule CLI audit\n→ Deterministic auto-fixer\n→ WCAG 2.2 contrast checker\n→ Git pre-commit hook\n→ GitHub Actions integration\n→ 5-tool MCP server\n→ Tailwind CSS v4 and shadcn exporters\n\nSUPPORTED AGENTS:\nClaude Code, Codex, Cursor, Gemini CLI, Antigravity, OpenCode, Cline and others.\n\nREQUIREMENTS:\n→ Node.js 20+\n→ Runs its verification tools offline\n→ Zero npm dependencies for the audit tools\n\nPRICE: Free.\nLICENSE: MIT.\n\nIMPORTANT:\nThe automated checks enforce defined rules; they cannot objectively measure artistic quality or guarantee a great user experience.\n\nThe project is new, so evaluate it on your own codebase before adopting it as a production standard.",
+      "hook": "具名可装 · unprompted",
+      "category": "AI技能",
+      "url": "https://x.com/samsom32450/status/2128170809445560668",
+      "updated_at": "2026-12-02T16:53:55.000Z",
+      "published_at": "2026-12-02T16:53:55.000Z",
+      "author": "samsom32450",
+      "source": "X Post",
+      "x_url": "https://x.com/samsom32450/status/2128170809445560668",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "unprompted",
+      "install": "npx skills add mocasus/unprompted",
+      "repo": "mocasus/unprompted",
+      "github_url": "https://github.com/mocasus/unprompted"
+    },
+    {
+      "id": "2128161925267874185",
+      "name": "agent-skills",
+      "title": "🚨 12月2日 今日分享日报｜免费 VPS 里最离谱的配置：Nodaroo 宿主机直接上 Ryzen 9 9950X，2 核 4G 不绑卡\n\n🔥 今日羊毛\n\n1. 免费 VPS 里最离谱的配置出现了：Nodaroo 新开的免费机，2 核、4G 内存、50G NVMe，洛杉矶节点，宿主机换成了 AMD Ryzen 9 9950X，单核比不少收费机还强。这次是真 VPS，自带 SSH 和网页终端，能装 Ubuntu，独立公网 IPv6 直接送，要 IPv4 攒积分换。Discord 登录、全程不绑卡，挂 Docker、跑 TG Bot、搭个人站都够用。风险：这家 11 月才上线，免费层之前被滥用暂停过一阵，新节点稳定性还得观察，重要数据先别放。千万别让 AI 自动注册，会直接永久封号\nhttps://t.co/IO1pLUdHjW\n\n2. 印度 Jio 版 Pro 有个家庭组 bug：主号开家庭组把小号拉进来，小号登 Antigravity 就能选 Neon、Carbon 这些高阶模型。额度是不是真满血还说不准。风险：这是 bug 不是功能，谷歌随时修，号也可能被封，拿不重要的号试，主号别赌\nhttps://t.co/pim4aFUe7l\n\n3. Bright Data 官方 MCP 免绑卡，每月 1 号刷新 5000 次免费请求，没用完不累积，用完就停，不会扣钱。Claude Code、Cursor、Codex、Gemini CLI 都能接，远程地址加 token 就配好。5000 次是账号级免费额度，和别的产品共用\nhttps://t.co/iKp2WHPEvz\n\n4. 有美区 PayPal 的，走 PayPal 订 ChatGPT Plus，前 6 个月每月返 10 刀，最多 60 刀，等于半价。要求 PayPal 美区个人号满 3 个月、近 30 天没有 ChatGPT 交易，得先在 PayPal App 里保存活动再从 App 内浏览器订阅，限前 79000 人，北京时间 2027 年 1 月 1 号 15:59 截止\nhttps://t.co/yCPz2x7iNW\n\n5. Qoder 开源开发者通行证，1 个月 Ultra 加 20000 Credits。GitHub 号满 2 年、近 90 天有公开开源活动，再满足仓库合计 1000 Star 以上或一年合并 20 个外部 PR 这类条件之一。审核 5 到 7 个工作日，到期自动回免费版，不扣费\nhttps://t.co/LnOfJnMdeG\n\n6. Kiro Pro 首次从免费版升级，当月剩余免费，再送 500 积分，一年有效。要绑信用卡，国内 Visa、万事达可以试。不取消下月 1 号自动扣 20 刀，不续就在 Manage Plan 切回 Kiro Free\nhttps://t.co/hwgfsYPVwb\n\n⚠️ 今日警告\n\n1. 极搜关停了，TG 中文搜索的一哥没了。官方公告频道发了业务关闭和退款公告，有广告余额、收益没提的，去找官方退款机器人 @jisoutuikuanBOT，别拖。这两天会冒出一堆冒充极搜的新机器人，凡是让你先充钱的，先去公告频道核对。找资源先换快搜、神马、SOSO，三个都 Start 一下存着\nhttps://t.co/Ampjj75ByY\n\n2. 谷歌老号重新登录就弹扫码，逼你往境外号码发短信，+86 直接卡死。还能登的先别退出，把通行密钥和备用码弄好。已经卡住的可以试开源插件 Google QR SMS Helper，能把扫码切回短信验证码，但它是绕谷歌验证的野路子，谷歌一改就可能失效，重要号慎用\nhttps://t.co/SF3ADYrXjo\n\n🛠 今日技术\n\n1. 亚马逊放了开源权重大模型 Ergo，1.1T 参数的 MoE，每个 token 激活 55B，能下载、能微调、能商用，Bedrock 上每百万 token 输入 1 刀、输出 3 刀。自己部署门槛很高，最小的 MXFP4 版本光下载就要 626GB\nhttps://t.co/nvlLoT6zDH\n\n2. Cua Driver 挂进 Antigravity，AI 在后台操作电脑，不抢你的鼠标键盘。官方文档写的是装好后用 agy mcp add cua-driver 接上，Mac、Windows 能用，Linux 有些限制\nhttps://t.co/yryhzi06co\n\n3. Addy Osmani 做的 agent-skills，给 AI 编码 Agent 的工程 Skills，规划、写码、测试、审查都有，npx skills add addyosmani/agent-skills 就能装\nhttps://t.co/SUfp1mo0OU\n\n4. chrome-devtools-mcp：Chrome 官方出的 MCP，让 AI 直接控制真实的 Chrome，抓网络请求、看控制台报错、录性能 trace 都行\nhttps://t.co/FpBGzb5dse\n\n5. x-post-reader，让 AI 不登录、不配 Cookie、不买 API 就能读 X 的帖子、评论和时间线。项目刚开源没多久，值不值得长期用还得再观察\nhttps://t.co/w4mhJgq7Ye\n\n📝 今日总结\n\n今天最值的是 Nodaroo 免费 VPS，不绑卡，先开一台占坑。Bright Data 也不绑卡，顺手领了。Jio 家庭组想玩就用小号。谷歌老号这阵子千万别手贱退出登录，先把备用码存好。",
+      "summary": "🚨 12月2日 今日分享日报｜免费 VPS 里最离谱的配置：Nodaroo 宿主机直接上 Ryzen 9 9950X，2 核 4G 不绑卡\n\n🔥 今日羊毛\n\n1. 免费 VPS 里最离谱的配置出现了：Nodaroo 新开的免费机，2 核、4G 内存、50G NVMe，洛杉矶节点，宿主机换成了 AMD Ryzen 9 9950X，单核比不少收费机还强。这次是真 VPS，自带 SSH 和网页终端，能装 Ubuntu，独立公网 IPv6 直接送，要 IPv4 攒积分换。Discord 登录、全程不绑卡，挂 Docker、跑 TG Bot、搭个人站都够用。风险：这家 11 月才上线，免费层之前被滥用暂停过一阵，新节点稳定性还得观察，重要数据先别放。千万别让 AI 自动注册，会直接永久封号\nhttps://t.co/IO1pLUdHjW\n\n2. 印度 Jio 版 Pro 有个家庭组 bug：主号开家庭组把小号拉进来，小号登 Antigravity 就能选 Neon、Carbon 这些高阶模型。额度是不是真满血还说不准。风险：这是 bug 不是功能，谷歌随时修，号也可能被封，拿不重要的号试，主号别赌\nhttps://t.co/pim4aFUe7l\n\n3. Bright Data 官方 MCP 免绑卡，每月 1 号刷新 5000 次免费请求，没用完不累积，用完就停，不会扣钱。Claude Code、Cursor、Codex、Gemini CLI 都能接，远程地址加 token 就配好。5000 次是账号级免费额度，和别的产品共用\nhttps://t.co/iKp2WHPEvz\n\n4. 有美区 PayPal 的，走 PayPal 订 ChatGPT Plus，前 6 个月每月返 10 刀，最多 60 刀，等于半价。要求 PayPal 美区个人号满 3 个月、近 30 天没有 ChatGPT 交易，得先在 PayPal App 里保存活动再从 App 内浏览器订阅，限前 79000 人，北京时间 2027 年 1 月 1 号 15:59 截止\nhttps://t.co/yCPz2x7iNW\n\n5. Qoder 开源开发者通行证，1 个月 Ultra 加 20000 Credits。GitHub 号满 2 年、近 90 天有公开开源活动，再满足仓库合计 1000 Star 以上或一年合并 20 个外部 PR 这类条件之一。审核 5 到 7 个工作日，到期自动回免费版，不扣费\nhttps://t.co/LnOfJnMdeG\n\n6. Kiro Pro 首次从免费版升级，当月剩余免费，再送 500 积分，一年有效。要绑信用卡，国内 Visa、万事达可以试。不取消下月 1 号自动扣 20 刀，不续就在 Manage Plan 切回 Kiro Free\nhttps://t.co/hwgfsYPVwb\n\n⚠️ 今日警告\n\n1. 极搜关停了，TG 中文搜索的一哥没了。官方公告频道发了业务关闭和退款公告，有广告余额、收益没提的，去找官方退款机器人 @jisoutuikuanBOT，别拖。这两天会冒出一堆冒充极搜的新机器人，凡是让你先充钱的，先去公告频道核对。找资源先换快搜、神马、SOSO，三个都 Start 一下存着\nhttps://t.co/Ampjj75ByY\n\n2. 谷歌老号重新登录就弹扫码，逼你往境外号码发短信，+86 直接卡死。还能登的先别退出，把通行密钥和备用码弄好。已经卡住的可以试开源插件 Google QR SMS Helper，能把扫码切回短信验证码，但它是绕谷歌验证的野路子，谷歌一改就可能失效，重要号慎用\nhttps://t.co/SF3ADYrXjo\n\n🛠 今日技术\n\n1. 亚马逊放了开源权重大模型 Ergo，1.1T 参数的 MoE，每个 token 激活 55B，能下载、能微调、能商用，Bedrock 上每百万 token 输入 1 刀、输出 3 刀。自己部署门槛很高，最小的 MXFP4 版本光下载就要 626GB\nhttps://t.co/nvlLoT6zDH\n\n2. Cua Driver 挂进 Antigravity，AI 在后台操作电脑，不抢你的鼠标键盘。官方文档写的是装好后用 agy mcp add cua-driver 接上，Mac、Windows 能用，Linux 有些限制\nhttps://t.co/yryhzi06co\n\n3. Addy Osmani 做的 agent-skills，给 AI 编码 Agent 的工程 Skills，规划、写码、测试、审查都有，npx skills add addyosmani/agent-skills 就能装\nhttps://t.co/SUfp1mo0OU\n\n4. chrome-devtools-mcp：Chrome 官方出的 MCP，让 AI 直接控制真实的 Chrome，抓网络请求、看控制台报错、录性能 trace 都行\nhttps://t.co/FpBGzb5dse\n\n5. x-post-reader，让 AI 不登录、不配 Cookie、不买 API 就能读 X 的帖子、评论和时间线。项目刚开源没多久，值不值得长期用还得再观察\nhttps://t.co/w4mhJgq7Ye\n\n📝 今日总结\n\n今天最值的是 Nodaroo 免费 VPS，不绑卡，先开一台占坑。Bright Data 也不绑卡，顺手领了。Jio 家庭组想玩就用小号。谷歌老号这阵子千万别手贱退出登录，先把备用码存好。",
+      "hook": "具名可装 · agent-skills",
+      "category": "AI技能",
+      "url": "https://x.com/milesfroqx/status/2128161925267874185",
+      "updated_at": "2026-12-02T16:18:36.000Z",
+      "published_at": "2026-12-02T16:18:36.000Z",
+      "author": "milesfroqx",
+      "source": "X Post",
+      "x_url": "https://x.com/milesfroqx/status/2128161925267874185",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "agent-skills",
+      "install": "npx skills add addyosmani/agent-skills",
+      "repo": "addyosmani/agent-skills",
+      "github_url": "https://github.com/addyosmani/agent-skills"
+    },
+    {
+      "id": "2128158689903493394",
+      "name": "UI UX Pro Max",
+      "title": "卧槽！AI 写的页面一眼 AI 味，这事终于有人治了 🤯\n\nUI UX Pro Max，15.7 万 Star 的开源 skill，v2.0 刚加了设计系统生成器。\n\n以前让 AI 写页面：\n紫色渐变 → 千篇一律的卡片 → 排版全靠猜 → 改三遍还是模板味 😵\n\n现在丢给它一句话：",
+      "summary": "卧槽！AI 写的页面一眼 AI 味，这事终于有人治了 🤯\n\nUI UX Pro Max，15.7 万 Star 的开源 skill，v2.0 刚加了设计系统生成器。\n\n以前让 AI 写页面：\n紫色渐变 → 千篇一律的卡片 → 排版全靠猜 → 改三遍还是模板味 😵\n\n现在丢给它一句话：",
+      "hook": "具名可装 · UI UX Pro Max",
+      "category": "AI技能",
+      "url": "https://x.com/Call_sLy31/status/2128158689903493394",
+      "updated_at": "2026-12-02T16:05:45.000Z",
+      "published_at": "2026-12-02T16:05:45.000Z",
+      "author": "Call_sLy31",
+      "source": "X Post",
+      "x_url": "https://x.com/Call_sLy31/status/2128158689903493394",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "UI UX Pro Max"
+    },
+    {
+      "id": "2128155759372607560",
+      "name": "security-audit",
+      "title": "干货补充：装法 npx skills add https://t.co/2I65sp3NL0 --skill security-audit（加 --global 装到用户级）；触发词 security audit this codebase / find security vulnerabilities in ./src；输出默认 ~/security-audit-skill/<仓库名>/run-<N>，三档结论 confirmed / needs_validation / rejected；两个校验脚本零依赖，validate-findings.cjs 773 行、validate-coverage-ledger.cjs 872 行，都带测试；沙箱搭不起来就别跑目标代码，线索会直接标成 needs_validation。",
+      "summary": "干货补充：装法 npx skills add https://t.co/2I65sp3NL0 --skill security-audit（加 --global 装到用户级）；触发词 security audit this codebase / find security vulnerabilities in ./src；输出默认 ~/security-audit-skill/<仓库名>/run-<N>，三档结论 confirmed / needs_validation / rejected；两个校验脚本零依赖，validate-findings.cjs 773 行、validate-coverage-ledger.cjs 872 行，都带测试；沙箱搭不起来就别跑目标代码，线索会直接标成 needs_validation。",
+      "hook": "具名可装 · security-audit",
+      "category": "AI技能",
+      "url": "https://x.com/ReignSwords/status/2128155759372607560",
+      "updated_at": "2026-12-02T15:54:06.000Z",
+      "published_at": "2026-12-02T15:54:06.000Z",
+      "author": "ReignSwords",
+      "source": "X Post",
+      "x_url": "https://x.com/ReignSwords/status/2128155759372607560",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "security-audit",
+      "install": "npx skills add https://t.co/2I65sp3NL0 --skill security-audit"
+    },
+    {
+      "id": "2128151727769629131",
+      "name": "spss-academic-workflow",
+      "title": "Le skill (https://t.co/keoneAvqkX) cible Codex + Windows + SPSS local. Il produit des résultats en chinois, mais un README.en.md existe.\n\nPrérequis : Windows 10/11, IBM SPSS 20-31, Python ≥3.10, Codex avec MCP.\n\n1. Installe SPSS-MCP : \ngit clone https://t.co/biPTU2EDfM \ncd SPSS-MCP \ninstall.bat \n\n2. Ajoute dans ~/.codex/config.toml : \n[mcp_servers.spss] \ncommand = \"spss-mcp\" \nargs = [\"serve\", \"--transport\", \"stdio\"] \n\nRedémarre Codex.\n\n3. Installe le skill : \nnpx skills add EXIST-D/spss-academic-workflow --skill spss-academic-workflow --agent codex --yes --copy \n\nPuis demande en anglais ou chinois : « Use $spss-academic-workflow to analyze [fichier] and produce Chinese results + LaTeX PDF ».",
+      "summary": "Le skill (https://t.co/keoneAvqkX) cible Codex + Windows + SPSS local. Il produit des résultats en chinois, mais un README.en.md existe.\n\nPrérequis : Windows 10/11, IBM SPSS 20-31, Python ≥3.10, Codex avec MCP.\n\n1. Installe SPSS-MCP : \ngit clone https://t.co/biPTU2EDfM \ncd SPSS-MCP \ninstall.bat \n\n2. Ajoute dans ~/.codex/config.toml : \n[mcp_servers.spss] \ncommand = \"spss-mcp\" \nargs = [\"serve\", \"--transport\", \"stdio\"] \n\nRedémarre Codex.\n\n3. Installe le skill : \nnpx skills add EXIST-D/spss-academic-workflow --skill spss-academic-workflow --agent codex --yes --copy \n\nPuis demande en anglais ou chinois : « Use $spss-academic-workflow to analyze [fichier] and produce Chinese results + LaTeX PDF ».",
+      "hook": "具名可装 · spss-academic-workflow",
+      "category": "AI技能",
+      "url": "https://x.com/grok/status/2128151727769629131",
+      "updated_at": "2026-12-02T15:38:05.000Z",
+      "published_at": "2026-12-02T15:38:05.000Z",
+      "author": "grok",
+      "source": "X Post",
+      "x_url": "https://x.com/grok/status/2128151727769629131",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "spss-academic-workflow",
+      "install": "npx skills add EXIST-D/spss-academic-workflow --skill spss-academic-workflow --agent codex --yes --copy",
+      "repo": "EXIST-D/spss-academic-workflow",
+      "github_url": "https://github.com/EXIST-D/spss-academic-workflow"
+    },
+    {
+      "id": "2128147134977573041",
+      "name": "cli-hub-meta-skill",
+      "title": "GitHub 狂揽近7万 Star！这个开源项目让传统软件变成 AI Agent 的工具，Claude Code、Codex、Muse 不必再靠模拟鼠标操作软件！\n\n兄弟们，如果你正在研究如何让 AI Agent 帮你操作电脑、处理文件、制作图片和完成自动化任务，这个开源项目值得重点关注！\n\n它叫 CLI-Anything，由 HKUDS 团队推出，目前已经获得超过6.9万个 GitHub Star。\n\n今天 GitHub Trending 榜单排名第三，新增618个 Star。\n\n一、CLI-Anything 到底是干什么的？\n\n现在很多 AI Agent 操作传统软件，需要不断截图、识别按钮、模拟鼠标点击和键盘输入。\n\n这种方式不仅存在操作效率问题，遇到弹窗、界面变化或者软件卡顿，还有可能执行失败。\n\nCLI-Anything 提供了另一种思路：\n\n将传统软件的功能封装成命令行接口，让 AI Agent 可以直接通过终端调用软件功能。\n\n例如：\n\nGIMP：图片处理、图层编辑、批量加工。\nBlender：3D建模、场景处理、渲染。\nLibreOffice：文档处理及办公自动化。\nKrita：数字绘画及图像处理。\nFreeCAD：辅助3D工程设计。\nZotero：文献及资料管理。\nMuseScore：乐谱处理及导出。\n\n具体可用功能取决于对应的 CLI 实现，并非所有软件功能都已完成封装。\n\n二、这个项目真正厉害的地方是什么？\n\n它不仅提供现成的命令行工具，还可以让 AI 为新的软件构建专用 CLI。\n\n官方提供了一套七阶段工作流程：\n\n分析软件源代码及可调用接口。\n设计命令及参数结构。\n编写命令行工具。\n制定测试计划。\n执行单元测试及端到端测试。\n生成使用文档。\n打包并安装工具。\n\n如果现有 CLI 没有覆盖你需要的功能，还可以让 AI 继续完善，增加命令和测试。\n\n相当于给传统软件增加一套 AI 更容易理解和调用的操作接口。\n\n三、如何安装使用？\n\n方法一：直接安装 CLI-Hub 工具管理器。\n\n在终端执行：\n\npip install cli-anything-hub\n\n查看现有工具：\n\ncli-hub list\n\n搜索图片处理工具：\n\ncli-hub search image\n\n以 GIMP 为例，安装对应的 CLI：\n\ncli-hub install gimp\n\n查看工具信息：\n\ncli-hub info gimp\n\n启动工具：\n\ncli-hub launch gimp\n\n注意，部分 CLI 依赖原始软件，需要提前安装 GIMP、Blender 或 LibreOffice 等软件才能正常使用。\n\n方法二：为兼容 Agent Skills 的 AI 助手安装 CLI-Hub Skill。\n\nnpx skills add HKUDS/CLI-Anything --skill cli-hub-meta-skill -g -y\n\n官方文档列出的兼容环境包括 Claude Code、Codex、OpenClaw、Antigravity 等。\n\n方法三：Claude Code 原生插件安装。\n\n在 Claude Code 中依次执行：\n\n/plugin marketplace add HKUDS/CLI-Anything\n\n/plugin install cli-anything\n\n如果你拥有目标软件的源代码，例如本地 GIMP 源码目录，可以执行：\n\n/cli-anything ./gimp\n\n让 AI 分析源代码并尝试生成专用 CLI。\n\n四、不懂代码？直接把下面这段提示词交给你的 AI Agent。\n\n请阅读 HKUDS/CLI-Anything 官方 GitHub 仓库及安装文档，在当前环境中完成以下任务：\n\n检查操作系统、Python、Node.js 和终端环境是否满足安装要求。\n安装 CLI-Hub 工具管理器及兼容的 Agent Skill。\n获取目前实际支持的软件及功能列表。\n根据当前环境选择适合的图片处理、办公文档和自动化工具。\n安装必要的软件依赖，并检查对应 CLI 是否正常运行。\n使用非敏感测试文件，实际完成一次图片处理或文档转换任务。\n检查输出文件是否正确生成，并提供测试结果。\n将验证成功的操作流程保存为可以重复使用的自动化工作流。\n\n优先使用免费开源工具，不开通付费服务，不上传敏感文件，不覆盖原始文件，不编造安装及测试结果。\n\n如果当前环境不兼容，请说明具体原因，并提供解决方案。\n\n这段提示词也可以交给具有终端操作能力的 Muse 尝试执行，但具体兼容性需要实际测试。\n\n五、装好之后能拿来做什么？\n\n对于自媒体创作者：\n\n让 AI 批量处理图片、调整尺寸、制作素材和转换文件。\n\n对于跨境电商卖家：\n\n让 AI 批量处理商品图片、整理产品资料和生成办公文档。\n\n对于办公用户：\n\n让 AI 执行文档转换、文件整理以及重复性办公任务。\n\n对于开发者：\n\n为内部软件构建专用命令行工具，再接入 AI Agent 自动化工作流。\n\n对于设计师：\n\n在支持的功能范围内，让 AI 辅助操作图像处理、3D建模和渲染软件。\n\n六、使用之前需要注意什么？\n\nCLI-Anything 并不是安装之后就能控制电脑里的所有软件。\n\n目前仍然存在软件兼容性、依赖环境、接口覆盖率以及权限限制等问题。\n\n新生成的 CLI 也必须经过实际测试，不能因为 AI 声称生成成功，就直接用于重要业务。\n\n另外，项目本身开源，并不意味着 AI 模型、API、算力及第三方软件全部免费。\n\n说说我的看法。\n\n相比让 AI 不断截图、寻找按钮和模拟鼠标操作，我更看好让 AI 直接调用软件接口的方式。\n\n如果越来越多的传统软件能够通过 CLI、API 或 MCP 交给 AI Agent 操作，那么未来普通人使用专业软件的门槛可能会进一步降低。\n\n你不一定需要熟悉每一个软件的操作界面，只需要知道自己想完成什么任务。\n\n如果只能选择一款传统软件，让 AI Agent 接管它的操作，你最希望是哪一款？\n\nGitHub 仓库、工具市场及安装文档放在评论区。\nhttps://x.com/Leo_zhang2018/status/2127717383741767811?a=sFsSNP7xxiPTqYJiqIs&s=20",
+      "summary": "GitHub 狂揽近7万 Star！这个开源项目让传统软件变成 AI Agent 的工具，Claude Code、Codex、Muse 不必再靠模拟鼠标操作软件！\n\n兄弟们，如果你正在研究如何让 AI Agent 帮你操作电脑、处理文件、制作图片和完成自动化任务，这个开源项目值得重点关注！\n\n它叫 CLI-Anything，由 HKUDS 团队推出，目前已经获得超过6.9万个 GitHub Star。\n\n今天 GitHub Trending 榜单排名第三，新增618个 Star。\n\n一、CLI-Anything 到底是干什么的？\n\n现在很多 AI Agent 操作传统软件，需要不断截图、识别按钮、模拟鼠标点击和键盘输入。\n\n这种方式不仅存在操作效率问题，遇到弹窗、界面变化或者软件卡顿，还有可能执行失败。\n\nCLI-Anything 提供了另一种思路：\n\n将传统软件的功能封装成命令行接口，让 AI Agent 可以直接通过终端调用软件功能。\n\n例如：\n\nGIMP：图片处理、图层编辑、批量加工。\nBlender：3D建模、场景处理、渲染。\nLibreOffice：文档处理及办公自动化。\nKrita：数字绘画及图像处理。\nFreeCAD：辅助3D工程设计。\nZotero：文献及资料管理。\nMuseScore：乐谱处理及导出。\n\n具体可用功能取决于对应的 CLI 实现，并非所有软件功能都已完成封装。\n\n二、这个项目真正厉害的地方是什么？\n\n它不仅提供现成的命令行工具，还可以让 AI 为新的软件构建专用 CLI。\n\n官方提供了一套七阶段工作流程：\n\n分析软件源代码及可调用接口。\n设计命令及参数结构。\n编写命令行工具。\n制定测试计划。\n执行单元测试及端到端测试。\n生成使用文档。\n打包并安装工具。\n\n如果现有 CLI 没有覆盖你需要的功能，还可以让 AI 继续完善，增加命令和测试。\n\n相当于给传统软件增加一套 AI 更容易理解和调用的操作接口。\n\n三、如何安装使用？\n\n方法一：直接安装 CLI-Hub 工具管理器。\n\n在终端执行：\n\npip install cli-anything-hub\n\n查看现有工具：\n\ncli-hub list\n\n搜索图片处理工具：\n\ncli-hub search image\n\n以 GIMP 为例，安装对应的 CLI：\n\ncli-hub install gimp\n\n查看工具信息：\n\ncli-hub info gimp\n\n启动工具：\n\ncli-hub launch gimp\n\n注意，部分 CLI 依赖原始软件，需要提前安装 GIMP、Blender 或 LibreOffice 等软件才能正常使用。\n\n方法二：为兼容 Agent Skills 的 AI 助手安装 CLI-Hub Skill。\n\nnpx skills add HKUDS/CLI-Anything --skill cli-hub-meta-skill -g -y\n\n官方文档列出的兼容环境包括 Claude Code、Codex、OpenClaw、Antigravity 等。\n\n方法三：Claude Code 原生插件安装。\n\n在 Claude Code 中依次执行：\n\n/plugin marketplace add HKUDS/CLI-Anything\n\n/plugin install cli-anything\n\n如果你拥有目标软件的源代码，例如本地 GIMP 源码目录，可以执行：\n\n/cli-anything ./gimp\n\n让 AI 分析源代码并尝试生成专用 CLI。\n\n四、不懂代码？直接把下面这段提示词交给你的 AI Agent。\n\n请阅读 HKUDS/CLI-Anything 官方 GitHub 仓库及安装文档，在当前环境中完成以下任务：\n\n检查操作系统、Python、Node.js 和终端环境是否满足安装要求。\n安装 CLI-Hub 工具管理器及兼容的 Agent Skill。\n获取目前实际支持的软件及功能列表。\n根据当前环境选择适合的图片处理、办公文档和自动化工具。\n安装必要的软件依赖，并检查对应 CLI 是否正常运行。\n使用非敏感测试文件，实际完成一次图片处理或文档转换任务。\n检查输出文件是否正确生成，并提供测试结果。\n将验证成功的操作流程保存为可以重复使用的自动化工作流。\n\n优先使用免费开源工具，不开通付费服务，不上传敏感文件，不覆盖原始文件，不编造安装及测试结果。\n\n如果当前环境不兼容，请说明具体原因，并提供解决方案。\n\n这段提示词也可以交给具有终端操作能力的 Muse 尝试执行，但具体兼容性需要实际测试。\n\n五、装好之后能拿来做什么？\n\n对于自媒体创作者：\n\n让 AI 批量处理图片、调整尺寸、制作素材和转换文件。\n\n对于跨境电商卖家：\n\n让 AI 批量处理商品图片、整理产品资料和生成办公文档。\n\n对于办公用户：\n\n让 AI 执行文档转换、文件整理以及重复性办公任务。\n\n对于开发者：\n\n为内部软件构建专用命令行工具，再接入 AI Agent 自动化工作流。\n\n对于设计师：\n\n在支持的功能范围内，让 AI 辅助操作图像处理、3D建模和渲染软件。\n\n六、使用之前需要注意什么？\n\nCLI-Anything 并不是安装之后就能控制电脑里的所有软件。\n\n目前仍然存在软件兼容性、依赖环境、接口覆盖率以及权限限制等问题。\n\n新生成的 CLI 也必须经过实际测试，不能因为 AI 声称生成成功，就直接用于重要业务。\n\n另外，项目本身开源，并不意味着 AI 模型、API、算力及第三方软件全部免费。\n\n说说我的看法。\n\n相比让 AI 不断截图、寻找按钮和模拟鼠标操作，我更看好让 AI 直接调用软件接口的方式。\n\n如果越来越多的传统软件能够通过 CLI、API 或 MCP 交给 AI Agent 操作，那么未来普通人使用专业软件的门槛可能会进一步降低。\n\n你不一定需要熟悉每一个软件的操作界面，只需要知道自己想完成什么任务。\n\n如果只能选择一款传统软件，让 AI Agent 接管它的操作，你最希望是哪一款？\n\nGitHub 仓库、工具市场及安装文档放在评论区。\nhttps://x.com/Leo_zhang2018/status/2127717383741767811?a=sFsSNP7xxiPTqYJiqIs&s=20",
+      "hook": "具名可装 · cli-hub-meta-skill",
+      "category": "AI技能",
+      "url": "https://x.com/Leo_zhang2018/status/2128147134977573041",
+      "updated_at": "2026-12-02T15:19:50.000Z",
+      "published_at": "2026-12-02T15:19:50.000Z",
+      "author": "Leo_zhang2018",
+      "source": "X Post",
+      "x_url": "https://x.com/Leo_zhang2018/status/2128147134977573041",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "cli-hub-meta-skill",
+      "install": "npx skills add HKUDS/CLI-Anything --skill cli-hub-meta-skill -g -y",
+      "repo": "HKUDS/CLI-Anything",
+      "github_url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "id": "2128141760190951836",
+      "name": "lenny-skills",
+      "title": "有人把硅谷产品大佬的经验，做成了 76 个 AI Skills\n\n这个开源项目挺有意思。\n\nRefoundAI 把 Lenny's Podcast 和 Newsletter 中的产品、管理及创业经验，整理成了一套可以直接交给 Claude Code 等 AI Agent 使用的 Skills。\n\n目前 2.0 版本包含：\n\n76 个专业 Skills\n597 篇播客及 Newsletter 内容\n4019 条有出处的经验与见解\n\n按照项目方的介绍，每条引用都经过了原文核对。\n\n以前想学习硅谷大佬怎么做产品，你可能得听几百个小时的播客。现在可以让 Agent 在执行具体任务时，直接参考这些人的方法论。\n\n比如你正在开发一个 AI 产品，让 Claude Code 帮你评估产品方向、制定 Roadmap、设计评测体系、撰写 PRD，甚至分析商业化策略。\n\n它不再仅仅依赖模型自身的知识，而是有了一套额外的专业工作指南。\n\n安装也很简单，直接执行：\n\nnpx skills add RefoundAI/lenny-skills\n\n我觉得这才是 Skills 特别有意思的地方。\n\n除了封装工具调用和自动化流程，还可以把一个行业多年积累的经验，变成 AI Agent 能够按需调用的方法论。\n\n以后真正有价值的开源项目，可能不只是代码库，还有各种专业领域的经验库。\n\nGitHub：https://t.co/tdDUgIehdm",
+      "summary": "有人把硅谷产品大佬的经验，做成了 76 个 AI Skills\n\n这个开源项目挺有意思。\n\nRefoundAI 把 Lenny's Podcast 和 Newsletter 中的产品、管理及创业经验，整理成了一套可以直接交给 Claude Code 等 AI Agent 使用的 Skills。\n\n目前 2.0 版本包含：\n\n76 个专业 Skills\n597 篇播客及 Newsletter 内容\n4019 条有出处的经验与见解\n\n按照项目方的介绍，每条引用都经过了原文核对。\n\n以前想学习硅谷大佬怎么做产品，你可能得听几百个小时的播客。现在可以让 Agent 在执行具体任务时，直接参考这些人的方法论。\n\n比如你正在开发一个 AI 产品，让 Claude Code 帮你评估产品方向、制定 Roadmap、设计评测体系、撰写 PRD，甚至分析商业化策略。\n\n它不再仅仅依赖模型自身的知识，而是有了一套额外的专业工作指南。\n\n安装也很简单，直接执行：\n\nnpx skills add RefoundAI/lenny-skills\n\n我觉得这才是 Skills 特别有意思的地方。\n\n除了封装工具调用和自动化流程，还可以把一个行业多年积累的经验，变成 AI Agent 能够按需调用的方法论。\n\n以后真正有价值的开源项目，可能不只是代码库，还有各种专业领域的经验库。\n\nGitHub：https://t.co/tdDUgIehdm",
+      "hook": "具名可装 · lenny-skills",
+      "category": "AI技能",
+      "url": "https://x.com/OLDPANN/status/2128141760190951836",
+      "updated_at": "2026-12-02T14:58:29.000Z",
+      "published_at": "2026-12-02T14:58:29.000Z",
+      "author": "OLDPANN",
+      "source": "X Post",
+      "x_url": "https://x.com/OLDPANN/status/2128141760190951836",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "lenny-skills",
+      "install": "npx skills add RefoundAI/lenny-skills",
+      "repo": "RefoundAI/lenny-skills",
+      "github_url": "https://github.com/RefoundAI/lenny-skills"
+    },
+    {
+      "id": "2128123616420057405",
+      "name": "apple-design-skill",
+      "title": "先别凭感觉：\n\n还在让 Claude Code、Codex 改界面时，自己盯着字号和间距猜来猜去？\n\n今天 G哥（@goan999999）把一个现成办法讲火了。\n\nGitHub 上有个仓库叫 dickwu/apple-design-skill，是把苹果人机界面指南做成可安装的 AI Skill。\n\n仓库现页是 4611 个 star，MIT 开源。\n\n仓库说明写，它按从苹果开发者网站拉下来的 123 页指南来审查界面。\n\n不是再丢一套提示词让你复制，是装进 Claude Code、Codex、Cursor 或 Antigravity，按规范去审。\n\nFlutter、React Native、Tauri、Electron、SwiftUI、UIKit、AppKit，它都能对上苹果那套叫法。\n\n现在就能打开终端，输入：\n\nnpx skills add dickwu/apple-design-skill\n\n只给某一家用，就加上 -a claude-code 或 -a codex。\n\n装好后，在 Claude Code 里可以敲 /apple-design，或者直接让它按苹果规范审查你的页面。\n\n仓库还写了，审查会先读对应指南，再给出问题、依据和改法。\n\n他原帖里另有一段可用来生成苹果风格展示页的提示词。\n\n你装上之后，第一件拿去审的，是哪个页面？？？\n\n📌📌📌",
+      "summary": "先别凭感觉：\n\n还在让 Claude Code、Codex 改界面时，自己盯着字号和间距猜来猜去？\n\n今天 G哥（@goan999999）把一个现成办法讲火了。\n\nGitHub 上有个仓库叫 dickwu/apple-design-skill，是把苹果人机界面指南做成可安装的 AI Skill。\n\n仓库现页是 4611 个 star，MIT 开源。\n\n仓库说明写，它按从苹果开发者网站拉下来的 123 页指南来审查界面。\n\n不是再丢一套提示词让你复制，是装进 Claude Code、Codex、Cursor 或 Antigravity，按规范去审。\n\nFlutter、React Native、Tauri、Electron、SwiftUI、UIKit、AppKit，它都能对上苹果那套叫法。\n\n现在就能打开终端，输入：\n\nnpx skills add dickwu/apple-design-skill\n\n只给某一家用，就加上 -a claude-code 或 -a codex。\n\n装好后，在 Claude Code 里可以敲 /apple-design，或者直接让它按苹果规范审查你的页面。\n\n仓库还写了，审查会先读对应指南，再给出问题、依据和改法。\n\n他原帖里另有一段可用来生成苹果风格展示页的提示词。\n\n你装上之后，第一件拿去审的，是哪个页面？？？\n\n📌📌📌",
+      "hook": "具名可装 · apple-design-skill",
+      "category": "AI技能",
+      "url": "https://x.com/Xingeai/status/2128123616420057405",
+      "updated_at": "2026-12-02T13:46:23.000Z",
+      "published_at": "2026-12-02T13:46:23.000Z",
+      "author": "Xingeai",
+      "source": "X Post",
+      "x_url": "https://x.com/Xingeai/status/2128123616420057405",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "apple-design-skill",
+      "install": "npx skills add dickwu/apple-design-skill",
+      "repo": "dickwu/apple-design-skill",
+      "github_url": "https://github.com/dickwu/apple-design-skill"
+    },
+    {
+      "id": "2128113201933934979",
+      "name": "diagram-design",
+      "title": "diagram-design is an agent skill that gives a coding agent 52 diagram types, each written out as a single HTML and SVG file you can open by double-clicking, with no Mermaid in the output:\n\nInstall it with npx skills add cathrynlavery/diagram-design. Ask in plain words for an architecture or sequence diagram, and it picks a type and writes one self-contained file, in minimal light, minimal dark, or a full editorial style, with no build step and no external images. If you onboard a site, it can pull that site's palette and fonts. It also redraws existing draw io, Mermaid, Excalidraw or PlantUML files, and exports PNG or SVG for slides.\n\nThe repo is at 75,201 GitHub stars, and it climbed 532 on the trending list. Official builds come only from this repo; other plugin-directory listings may be unofficial.\n\nOnce it's installed, you can onboard your colors and ask for a sequence diagram of an auth flow, then edit the SVG if a label sits wrong.",
+      "summary": "diagram-design is an agent skill that gives a coding agent 52 diagram types, each written out as a single HTML and SVG file you can open by double-clicking, with no Mermaid in the output:\n\nInstall it with npx skills add cathrynlavery/diagram-design. Ask in plain words for an architecture or sequence diagram, and it picks a type and writes one self-contained file, in minimal light, minimal dark, or a full editorial style, with no build step and no external images. If you onboard a site, it can pull that site's palette and fonts. It also redraws existing draw io, Mermaid, Excalidraw or PlantUML files, and exports PNG or SVG for slides.\n\nThe repo is at 75,201 GitHub stars, and it climbed 532 on the trending list. Official builds come only from this repo; other plugin-directory listings may be unofficial.\n\nOnce it's installed, you can onboard your colors and ask for a sequence diagram of an auth flow, then edit the SVG if a label sits wrong.",
+      "hook": "具名可装 · diagram-design",
+      "category": "AI技能",
+      "url": "https://x.com/webtkdev/status/2128113201933934979",
+      "updated_at": "2026-12-02T13:05:00.000Z",
+      "published_at": "2026-12-02T13:05:00.000Z",
+      "author": "webtkdev",
+      "source": "X Post",
+      "x_url": "https://x.com/webtkdev/status/2128113201933934979",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "diagram-design",
+      "install": "npx skills add cathrynlavery/diagram-design",
+      "repo": "cathrynlavery/diagram-design.",
+      "github_url": "https://github.com/cathrynlavery/diagram-design."
+    },
+    {
+      "id": "2128112172077363677",
+      "name": "Glisse",
+      "title": "这效果太漂亮了！一条命令，让 Codex 给普通网页换上苹果 iOS 26 液态玻璃 UI。\n\n不用懂设计，不用手搓着色器，整套组件和 Skill 都开源了。\n\n项目叫 Glisse，一套专为 React 打造的 Liquid Glass UI 组件库。\n\n不同于普通 CSS 毛玻璃，它实现了光线折射、边缘高光和动态玻璃效果。\n\n23 个开箱即用的 https://t.co/zzL8z9MKbC",
+      "summary": "这效果太漂亮了！一条命令，让 Codex 给普通网页换上苹果 iOS 26 液态玻璃 UI。\n\n不用懂设计，不用手搓着色器，整套组件和 Skill 都开源了。\n\n项目叫 Glisse，一套专为 React 打造的 Liquid Glass UI 组件库。\n\n不同于普通 CSS 毛玻璃，它实现了光线折射、边缘高光和动态玻璃效果。\n\n23 个开箱即用的 https://t.co/zzL8z9MKbC",
+      "hook": "具名可装 · Glisse",
+      "category": "AI技能",
+      "url": "https://x.com/ai_suxiaole/status/2128112172077363677",
+      "updated_at": "2026-12-02T13:00:54.000Z",
+      "published_at": "2026-12-02T13:00:54.000Z",
+      "author": "ai_suxiaole",
+      "source": "X Post",
+      "x_url": "https://x.com/ai_suxiaole/status/2128112172077363677",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "Glisse"
+    },
+    {
+      "id": "2128102575853699200",
+      "name": "mechanical-engineering-skills",
+      "title": "机械工程专业的朋友，又有一个值得收藏的开源 AI Skill！\n\n卡内基梅隆大学 Barati Farimani Lab 推出的 Mechanical Engineering Skills，正在将 AI Agent 变成具备机械设计、工程分析和智能制造能力的工程助手。\n\n它不是简单地让 AI 回答机械工程问题，而是让 AI 调用专业计算工具，真正参与工程设计。\n\n目前，该项目覆盖：\n\n🔹 机械设计：参数化建模、零部件设计、结构尺寸计算。\n\n🔹 CAD 自动化：自然语言生成三维模型、草图转 CAD、FreeCAD 自动建模。\n\n🔹 工程图审查：尺寸标注、几何尺寸与公差（GD&T）检查。\n\n🔹 有限元分析（FEA）：辅助结构仿真与力学性能评估。\n\n🔹 计算流体力学（CFD）：自动配置流体仿真工作流。\n\n🔹 增材制造：晶格结构设计、3D 打印监测、制造参数优化。\n\n🔹 工程交付：输出 STEP、STL、计算报告及可视化结果。\n\n项目包含多项基于实验室科研论文开发的 Skills，并配套计算脚本、验证流程和复现教程。\n\n支持 Codex、Claude Code、Cursor、Gemini CLI 等 AI Agent。\n\n安装命令：\n\n\"npx skills add BaratiLab/mechanical-engineering-skills --all\"\n\n开源协议：MIT\n\nGitHub：\nhttps://t.co/KPiYhznzvh\n\n官方网站：\nhttps://t.co/sGB971Dtkk\n\n未来机械工程领域的 AI 应用，可能不再局限于辅助编程和文献检索，而是逐渐贯穿：\n\n需求分析 → 方案设计 → 参数化建模 → 工程仿真 → 结果验证 → 制造交付。\n\n当然，实际工程应用仍需要专业人员审核。\n\n真正值得关注的，是 AI 正在从一个能够回答工程问题的聊天机器人，进化为一个能够调用专业软件、执行工程任务的智能体。\n\n#AI #AgentSkills #机械设计 #机械工程 #CAD #Codex #ClaudeCode #智能制造 #科研自动化",
+      "summary": "机械工程专业的朋友，又有一个值得收藏的开源 AI Skill！\n\n卡内基梅隆大学 Barati Farimani Lab 推出的 Mechanical Engineering Skills，正在将 AI Agent 变成具备机械设计、工程分析和智能制造能力的工程助手。\n\n它不是简单地让 AI 回答机械工程问题，而是让 AI 调用专业计算工具，真正参与工程设计。\n\n目前，该项目覆盖：\n\n🔹 机械设计：参数化建模、零部件设计、结构尺寸计算。\n\n🔹 CAD 自动化：自然语言生成三维模型、草图转 CAD、FreeCAD 自动建模。\n\n🔹 工程图审查：尺寸标注、几何尺寸与公差（GD&T）检查。\n\n🔹 有限元分析（FEA）：辅助结构仿真与力学性能评估。\n\n🔹 计算流体力学（CFD）：自动配置流体仿真工作流。\n\n🔹 增材制造：晶格结构设计、3D 打印监测、制造参数优化。\n\n🔹 工程交付：输出 STEP、STL、计算报告及可视化结果。\n\n项目包含多项基于实验室科研论文开发的 Skills，并配套计算脚本、验证流程和复现教程。\n\n支持 Codex、Claude Code、Cursor、Gemini CLI 等 AI Agent。\n\n安装命令：\n\n\"npx skills add BaratiLab/mechanical-engineering-skills --all\"\n\n开源协议：MIT\n\nGitHub：\nhttps://t.co/KPiYhznzvh\n\n官方网站：\nhttps://t.co/sGB971Dtkk\n\n未来机械工程领域的 AI 应用，可能不再局限于辅助编程和文献检索，而是逐渐贯穿：\n\n需求分析 → 方案设计 → 参数化建模 → 工程仿真 → 结果验证 → 制造交付。\n\n当然，实际工程应用仍需要专业人员审核。\n\n真正值得关注的，是 AI 正在从一个能够回答工程问题的聊天机器人，进化为一个能够调用专业软件、执行工程任务的智能体。\n\n#AI #AgentSkills #机械设计 #机械工程 #CAD #Codex #ClaudeCode #智能制造 #科研自动化",
+      "hook": "具名可装 · mechanical-engineering-skills",
+      "category": "AI技能",
+      "url": "https://x.com/IntimacyLabX/status/2128102575853699200",
+      "updated_at": "2026-12-02T12:22:46.000Z",
+      "published_at": "2026-12-02T12:22:46.000Z",
+      "author": "IntimacyLabX",
+      "source": "X Post",
+      "x_url": "https://x.com/IntimacyLabX/status/2128102575853699200",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "mechanical-engineering-skills",
+      "install": "npx skills add BaratiLab/mechanical-engineering-skills --all",
+      "repo": "BaratiLab/mechanical-engineering-skills",
+      "github_url": "https://github.com/BaratiLab/mechanical-engineering-skills"
+    },
+    {
+      "id": "2128063006273909168",
+      "name": "hallmark",
+      "title": "6.4 万 star，就干一件事：让 AI 画的页面不再一眼假。\n\n每天让 Claude Code、Cursor 写页面的朋友，这个技能值得装。Nutlope 的 hallmark，我刚把 README 从头翻了一遍，专治 AI 味设计。\n\n上手就三步，抄走：\n1. npx skills add nutlope/hallmark -g\n2. /hallmark 帮我做一个预订页\n3. https://t.co/jPTKkikJnt",
+      "summary": "6.4 万 star，就干一件事：让 AI 画的页面不再一眼假。\n\n每天让 Claude Code、Cursor 写页面的朋友，这个技能值得装。Nutlope 的 hallmark，我刚把 README 从头翻了一遍，专治 AI 味设计。\n\n上手就三步，抄走：\n1. npx skills add nutlope/hallmark -g\n2. /hallmark 帮我做一个预订页\n3. https://t.co/jPTKkikJnt",
+      "hook": "具名可装 · hallmark",
+      "category": "AI技能",
+      "url": "https://x.com/ReignSwords/status/2128063006273909168",
+      "updated_at": "2026-12-02T09:45:32.000Z",
+      "published_at": "2026-12-02T09:45:32.000Z",
+      "author": "ReignSwords",
+      "source": "X Post",
+      "x_url": "https://x.com/ReignSwords/status/2128063006273909168",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "hallmark",
+      "install": "npx skills add nutlope/hallmark -g",
+      "repo": "nutlope/hallmark",
+      "github_url": "https://github.com/nutlope/hallmark"
+    },
+    {
+      "id": "2127997455346049191",
+      "name": "kami",
+      "title": "让编码助手出一份要给人看的材料时，常见情况是：内容有了，版面却还是默认文档的样子——字号不统一，灰底平铺，打印或转交前，还得自己再贴进 Word 或 PPT 里重排一遍。\n\n开源技能 Kami，仓库 tw93/Kami，今天查 GitHub 12685 星。这不是 Anthropic、Claude、OpenAI、Cursor 或本应用的功能。作者是 GitHub 账号 tw93，资料页显示名为 Tw93，LICENSE 写明版权归属 Tw93。\n\n项目文档称，它给编码助手一套排版规则和模板，用来导出 PDF、PNG，以及可编辑的 PowerPoint。自带九类文档模板：一页纸、长文、信件、作品集、简历、幻灯片、股权报告、更新日志、社交卡片；另外还有落地页模板。我没有实际跑过。以上都按官方仓库 README、技能说明和官网。\n\n以前这类活，多半是先让助手写出一份普通文档，再自己改字体、间距和页眉，或复制到其他软件里重排。按官方说明，这里是直接在已经装好的技能里，用平常的话说要做什么材料，再按模板导出。\n\n官方给的最短上手方法：\n1. 官方 README 和官网给的命令是：\nnpx skills add tw93/kami -a claude-code codex cursor -g -y\n文档写明，技能会放到 ~/.agents/skills 共享目录，装好后可用 /kami 调用。也可以直接让助手阅读 https://t.co/n96hSO16Yh 并按说明安装。\n2. 用平常的话说即可，例如：「帮我做一份一页纸」或「帮我做一套演讲幻灯片」。\n\n按项目文档，比较适合这几件事：把方案、简历或作品集排成可打印的 PDF；需要可编辑幻灯片时，按文档导出 PowerPoint；给文章或社交账号做一套固定尺寸的配图卡片。\n\n限制也得说清楚。官方生产说明写明，导出 PDF 走 WeasyPrint，本机需要 Python 3，并用 pip 安装 weasyprint、pypdf、pymupdf；Linux 还需要 Pango 等相关库。要导出可编辑 PPTX，文档要求安装 python-pptx。Windows 上官方推荐在 WSL（Ubuntu）里使用，因为辅助脚本是 Bash；原生 Windows 跑 WeasyPrint 还要另装 GTK/Pango 运行库。代码和模板是 MIT 协议；字体另有条款：简体中文默认的仓耳今楷（TsangerJinKai02）仅免费用于个人用途，商用需向 https://t.co/kxeXZrG7Dx 取得授权。思源宋体韩文版和 JetBrains Mono 是 OFL；Charter 和游明朝来自操作系统，不随项目分发。大型中日韩字体不打进发布包，文档写明由脚本补到用户字体目录。官网还写明：Kami 装在本机使用，没有托管的 Kami API，也不需要账号或密钥；它每天最多检查一次新版本，检查时不上传文档和对话内容。仓库目前最新正式版是 GitHub Release V1.20.0，发布于北京时间 2026-10-30。我没有实际跑过。\n\nhttps://t.co/gK94wiszp4",
+      "summary": "让编码助手出一份要给人看的材料时，常见情况是：内容有了，版面却还是默认文档的样子——字号不统一，灰底平铺，打印或转交前，还得自己再贴进 Word 或 PPT 里重排一遍。\n\n开源技能 Kami，仓库 tw93/Kami，今天查 GitHub 12685 星。这不是 Anthropic、Claude、OpenAI、Cursor 或本应用的功能。作者是 GitHub 账号 tw93，资料页显示名为 Tw93，LICENSE 写明版权归属 Tw93。\n\n项目文档称，它给编码助手一套排版规则和模板，用来导出 PDF、PNG，以及可编辑的 PowerPoint。自带九类文档模板：一页纸、长文、信件、作品集、简历、幻灯片、股权报告、更新日志、社交卡片；另外还有落地页模板。我没有实际跑过。以上都按官方仓库 README、技能说明和官网。\n\n以前这类活，多半是先让助手写出一份普通文档，再自己改字体、间距和页眉，或复制到其他软件里重排。按官方说明，这里是直接在已经装好的技能里，用平常的话说要做什么材料，再按模板导出。\n\n官方给的最短上手方法：\n1. 官方 README 和官网给的命令是：\nnpx skills add tw93/kami -a claude-code codex cursor -g -y\n文档写明，技能会放到 ~/.agents/skills 共享目录，装好后可用 /kami 调用。也可以直接让助手阅读 https://t.co/n96hSO16Yh 并按说明安装。\n2. 用平常的话说即可，例如：「帮我做一份一页纸」或「帮我做一套演讲幻灯片」。\n\n按项目文档，比较适合这几件事：把方案、简历或作品集排成可打印的 PDF；需要可编辑幻灯片时，按文档导出 PowerPoint；给文章或社交账号做一套固定尺寸的配图卡片。\n\n限制也得说清楚。官方生产说明写明，导出 PDF 走 WeasyPrint，本机需要 Python 3，并用 pip 安装 weasyprint、pypdf、pymupdf；Linux 还需要 Pango 等相关库。要导出可编辑 PPTX，文档要求安装 python-pptx。Windows 上官方推荐在 WSL（Ubuntu）里使用，因为辅助脚本是 Bash；原生 Windows 跑 WeasyPrint 还要另装 GTK/Pango 运行库。代码和模板是 MIT 协议；字体另有条款：简体中文默认的仓耳今楷（TsangerJinKai02）仅免费用于个人用途，商用需向 https://t.co/kxeXZrG7Dx 取得授权。思源宋体韩文版和 JetBrains Mono 是 OFL；Charter 和游明朝来自操作系统，不随项目分发。大型中日韩字体不打进发布包，文档写明由脚本补到用户字体目录。官网还写明：Kami 装在本机使用，没有托管的 Kami API，也不需要账号或密钥；它每天最多检查一次新版本，检查时不上传文档和对话内容。仓库目前最新正式版是 GitHub Release V1.20.0，发布于北京时间 2026-10-30。我没有实际跑过。\n\nhttps://t.co/gK94wiszp4",
+      "hook": "具名可装 · kami",
+      "category": "AI技能",
+      "url": "https://x.com/CatOnShift/status/2127997455346049191",
+      "updated_at": "2026-12-02T05:25:04.000Z",
+      "published_at": "2026-12-02T05:25:04.000Z",
+      "author": "CatOnShift",
+      "source": "X Post",
+      "x_url": "https://x.com/CatOnShift/status/2127997455346049191",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "kami",
+      "install": "npx skills add tw93/kami -a claude-code codex cursor -g -y",
+      "repo": "tw93/kami",
+      "github_url": "https://github.com/tw93/kami"
+    },
+    {
+      "id": "2127929861956370575",
+      "name": "find-skills",
+      "title": "别再天天逛 GitHub 收藏各种 AI Skill 了，99% 存在收藏夹里根本不会用，不如直接让 AI 自己去全网找、自己帮你装 🤯\n\nVercel 官方放出的这个 Find Skills，全网安装量已经干破 460 万次、GitHub 斩获 41K Star，本质上就是给你的 AI 装了一套「全网技能搜索引擎」⚡\n\n以前玩转 AI Agent 最折磨人的，就是每天到处翻项目、刷榜单、研究配置文档，好不容易收藏一堆仓库，真到干活时又想不起来用哪一个。\n\n装上 Find Skills 之后，AI 直接学会了「自己找外挂」：\n\n→ 1. 一句大白话直接派活：遇到新需求不用自己搜工具，直接告诉 AI「帮我找一个自动生成高质量网页的 Skill」或者「找一个能自动分析电商差评、做商业汇报 PPT 的 Skill」\n\n→ 2. 自动按硬指标全网筛选：它会自动去技能库检索，根据全网安装量、GitHub Stars 数、开发者信誉帮你过滤掉垃圾项目，直接列出最靠谱的方案和核心功能说明\n\n→ 3. 一键静默装进全局目录：挑中哪个直接让 AI 帮你装进用户级技能目录，全程不用自己手动翻仓库、改路径、配环境\n\n→ 4. 全平台通用不挑工具：不管是 Claude Code、Codex，还是 Cursor、Antigravity、Gemini CLI 等支持 Skill 规范的 Agent 都能直接跑通\n\n别人还在靠人工一个个收藏仓库、手动给 AI 喂工具，你的 AI 已经能根据手头的实际任务，自己全网找新技能、自己不断扩容能力边界了。\n\n安装更是零门槛，直接把下面这行命令发给你的 AI，或者丢进终端跑一遍就行：\nnpx skills add https://t.co/h6VGW68jyI --skill find-skills -g\n\n开源仓库直达 👇\nhttps://t.co/h6VGW68jyI",
+      "summary": "别再天天逛 GitHub 收藏各种 AI Skill 了，99% 存在收藏夹里根本不会用，不如直接让 AI 自己去全网找、自己帮你装 🤯\n\nVercel 官方放出的这个 Find Skills，全网安装量已经干破 460 万次、GitHub 斩获 41K Star，本质上就是给你的 AI 装了一套「全网技能搜索引擎」⚡\n\n以前玩转 AI Agent 最折磨人的，就是每天到处翻项目、刷榜单、研究配置文档，好不容易收藏一堆仓库，真到干活时又想不起来用哪一个。\n\n装上 Find Skills 之后，AI 直接学会了「自己找外挂」：\n\n→ 1. 一句大白话直接派活：遇到新需求不用自己搜工具，直接告诉 AI「帮我找一个自动生成高质量网页的 Skill」或者「找一个能自动分析电商差评、做商业汇报 PPT 的 Skill」\n\n→ 2. 自动按硬指标全网筛选：它会自动去技能库检索，根据全网安装量、GitHub Stars 数、开发者信誉帮你过滤掉垃圾项目，直接列出最靠谱的方案和核心功能说明\n\n→ 3. 一键静默装进全局目录：挑中哪个直接让 AI 帮你装进用户级技能目录，全程不用自己手动翻仓库、改路径、配环境\n\n→ 4. 全平台通用不挑工具：不管是 Claude Code、Codex，还是 Cursor、Antigravity、Gemini CLI 等支持 Skill 规范的 Agent 都能直接跑通\n\n别人还在靠人工一个个收藏仓库、手动给 AI 喂工具，你的 AI 已经能根据手头的实际任务，自己全网找新技能、自己不断扩容能力边界了。\n\n安装更是零门槛，直接把下面这行命令发给你的 AI，或者丢进终端跑一遍就行：\nnpx skills add https://t.co/h6VGW68jyI --skill find-skills -g\n\n开源仓库直达 👇\nhttps://t.co/h6VGW68jyI",
+      "hook": "具名可装 · find-skills",
+      "category": "AI技能",
+      "url": "https://x.com/jackluos3lpo/status/2127929861956370575",
+      "updated_at": "2026-12-02T00:56:28.000Z",
+      "published_at": "2026-12-02T00:56:28.000Z",
+      "author": "jackluos3lpo",
+      "source": "X Post",
+      "x_url": "https://x.com/jackluos3lpo/status/2127929861956370575",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "find-skills",
+      "install": "npx skills add https://t.co/h6VGW68jyI --skill find-skills -g"
+    },
+    {
+      "id": "2127647818932461966",
+      "name": "hyperframes",
+      "title": "很多人还在研究怎么用 AI 生成一段视频，但我觉得，更值得研究的是：一个人能不能用 AI 搭建一支完整的视频制作团队？最近看到一份 Antigravity 动效工具清单，里面有 20 个开源项目。我仔细看了一下，真正有价值的不是这 20 个工具本身，而是它们组合起来之后，能够形成一条什么样的生产线。以前做一条商业宣传片，需要什么？策划、文案、分镜、设计师、动画师、3D 建模师、剪辑师、音效师。现在，这些工作已经可以拆成不同的 AI Agent 来执行。而且不只是生成一段视频。从产品页面提取素材，到自动设计镜头、制作动画、配乐、合成、渲染，最后输出 MP4，都可以逐步自动化。我挑几个特别值得研究的项目，说说怎么把它们组合起来。一、先解决动效设计：Video ShotCrafthttps://github.com/Vincentwei1021/video-shotcraft这个项目很有意思。它不是简单调用视频生成模型，而是让 Agent 根据产品素材，从镜头配方库中选择合适的镜头，再通过 Remotion 编排动画。目前项目提供 124 张镜头配方卡和 150 个动效预览。它的核心思路是：产品截图 + 文案 + 镜头设计 + 动画代码 = 可编辑宣传视频。这和直接用 AI 生成视频有一个很大的区别。生成式视频更像摄影师拍摄，画面好不好有一定随机性。代码动效则更像搭建一套可以反复使用的摄影棚。字体、位置、运动轨迹、颜色、时间轴，都能精确控制。对于需要批量制作商品宣传片的人来说，这种方式非常有价值。二、让 AI 真正操控 3D：Blender MCPhttps://github.com/ahujasid/mcp-for-blender这个项目让 AI Agent 能够通过 MCP 与 Blender 通信。简单理解：你告诉 Agent：创建一个金属质感的产品模型，放在黑色背景中，设置三点布光，使用环绕镜头，最后制作一个 10 秒的展示动画。Agent 可以通过工具接口向 Blender 发送操作指令。底层通过通信协议传递 JSON 指令，Blender 插件接收后执行相应操作，再返回执行结果。甚至可以执行 Python 脚本来创建物体、调整材质、修改灯光和镜头。这意味着什么？过去一个人要学习很长时间 Blender，才能独立制作复杂的产品动画。现在可以让 AI 承担大量重复操作，人负责审美、创意和最终验收。当然，复杂模型依然需要人工检查，Agent 执行的脚本也必须注意安全。三、最值得关注的：HyperFrameshttps://github.com/heygen-com/hyperframes这是我认为整条生产线中最值得重点研究的项目之一。它的思路是：用 HTML、CSS、JavaScript 描述视频画面，再通过渲染引擎输出 MP4。你可以把它理解成：以前用剪辑软件拖动时间轴，现在让 AI 直接编写视频。例如，一个产品广告可以拆成：第 1 个镜头：产品从黑暗中出现。第 2 个镜头：镜头推进，展示产品细节。第 3 个镜头：文字动画展示核心卖点。第 4 个镜头：多个产品画面快速切换。第 5 个镜头：品牌 Logo 和购买引导出现。这些镜头都可以通过代码控制。项目还提供了 Agent Skills，可以让 Claude Code、Codex、Cursor、Gemini CLI 等编程 Agent 参与制作。基础环境需要 Node.js 22.19+ 和 FFmpeg。安装方式：npx skills add heygen-com/hyperframes创建项目：npx hyperframes init my-video进入项目：cd my-video预览：npx hyperframes preview渲染：npx hyperframes render最终得到 MP4 视频。四、自动把产品变成宣传片：Braghttps://github.com/latent-spaces/brag这个项目解决了一个非常实际的问题。很多人花了几天时间用 AI 开发网站，网站做好了，却不知道怎么宣传。Brag 的思路就是让 Agent 自动为项目制作一条发布短片。它负责确定宣传角度、选择展示内容、组织镜头，再交给 HyperFrames 完成动画和渲染。甚至可以通过一条命令启动：/brag最终输出视频、制作方案和社交媒体文案。这就有点意思了。你开发一个产品，AI 不仅可以帮你开发，还能帮你制作产品宣传片。五、如果我是一个人创业，我会怎么组合？我不会一开始就安装 20 个工具。工具越多，不代表效率越高。我会先搭建一个最小可用的视频生产系统。第一步：市场和客户研究。让 Research Agent 每天收集目标行业的热门产品、广告案例和竞争对手素材。例如，专门研究珠宝、美妆、餐饮或者电商产品。第二步：营销策划。让 Marketing Agent 分析产品卖点，研究目标消费者，生成 5 个不同的广告创意。同时生成广告文案、分镜脚本和镜头说明。第三步：素材制作。根据不同需求调用图片生成、视频生成或者 Blender MCP。需要真实产品展示时，优先使用客户提供的产品图片，避免 AI 把商品外观改得面目全非。第四步：动效制作。让 Coding Agent 调用 Video ShotCraft 的镜头配方，或者使用 HyperFrames 编写 HTML 动画。如果需要复杂 3D 场景，再调用 Blender MCP。第五步：声音制作。通过音频生成工具制作背景音乐、音效和配音。注意音乐版权和商业使用授权。第六步：自动合成。利用 HyperFrames 渲染视频，统一处理字幕、镜头衔接、音频和输出规格。第七步：质量检查。让 QA Agent 检查：字幕有没有错别字？产品外观是否一致？镜头有没有黑屏？音画是否同步？视频比例是否符合平台要求？发现问题就返回对应环节修改。最后由人工确认，再交付客户。这里有个关键点：不要让一个 Agent 从头到尾包办所有事情。文案、素材、动效、渲染、检查，最好有明确的任务边界。但是也不要为了追求多智能体而强行拆分。初期完全可以用一个主 Agent 加几个工具完成。六、真正值得研究的是怎么赚钱说实话，我对这些项目最感兴趣的，不是它们能做出多漂亮的动画。而是它们能不能变成一门生意。举个例子：假设你专门服务珠宝商家。传统宣传视频制作需要摄影、布景、模特、灯光、剪辑。现在，你可以把业务重新设计。客户提供：产品照片、品牌 Logo、商品卖点、促销信息。你提供：产品展示动画、节日促销视频、品牌宣传片、短视频广告素材、多个比例的社交媒体版本。一套素材可以拆成多个广告创意。例如：同一款项链，可以制作高级感展示、细节特写、节日礼物推荐、情感故事、促销活动等不同版本。然后将它们分别制作成 9:16、16:9 和 1:1。这里的商业逻辑很重要：你卖的不是 AI 生成视频。你卖的是商家持续获得营销素材的能力。可以先从一个行业、几家客户开始验证。比如，先拿 3 家珠宝店做试点，记录每条视频的制作时间、人工成本、客户修改次数和实际营销效果。再设计三种收费方式：单条视频制作费。每月固定数量的视频套餐。长期营销内容代运营服务。等流程稳定之后，再把客户管理、素材整理、广告脚本、视频制作和交付逐步自动化。收入不一定来自卖工具，也可以来自替客户解决问题。七、但我想提醒一个容易被忽略的问题。AI 视频生产线最难的地方，可能根本不是生成视频。而是三个东西：第一，素材一致性。同一个产品在不同镜头中，外观不能随意变化。第二，商业转化。视频漂亮，不代表消费者愿意购买。第三，交付稳定性。客户要的是按时交付、能修改、能复用，而不是每次生成一条视频都像开盲盒。所以我更看好一种模式：前端用 AI 承担创意、设计和制作，后端用标准化流程控制质量，最终通过人工审核保证交付。这才是真正能够商业化的 AI 视频生产线。以前，一个人想开一家广告制作公司，首先要解决的是招人和设备。现在，可能只需要一个人、一台电脑、一套 Agent 工作流，就有机会承接过去需要一个小团队才能完成的部分业务。当然，这不意味着一个人已经能完全替代专业广告团队。但生产成本和启动门槛确实有机会被重新计算。我一直觉得，AI 时代最值得做的事情，不是每天追着新工具跑。而是找到一个客户愿意持续付钱的需求，然后把 AI 工具组合成一套稳定交付的系统。工具只是零件。真正值钱的是你组装出来的生产线。如果现在让你用 AI 建立一家一人公司，你会选择哪条生产线？视频广告制作、3D 产品设计，还是 AI 营销代运营？https://x.com/double_burger_2/status/2127239413810000052/video/1",
+      "summary": "很多人还在研究怎么用 AI 生成一段视频，但我觉得，更值得研究的是：一个人能不能用 AI 搭建一支完整的视频制作团队？最近看到一份 Antigravity 动效工具清单，里面有 20 个开源项目。我仔细看了一下，真正有价值的不是这 20 个工具本身，而是它们组合起来之后，能够形成一条什么样的生产线。以前做一条商业宣传片，需要什么？策划、文案、分镜、设计师、动画师、3D 建模师、剪辑师、音效师。现在，这些工作已经可以拆成不同的 AI Agent 来执行。而且不只是生成一段视频。从产品页面提取素材，到自动设计镜头、制作动画、配乐、合成、渲染，最后输出 MP4，都可以逐步自动化。我挑几个特别值得研究的项目，说说怎么把它们组合起来。一、先解决动效设计：Video ShotCrafthttps://github.com/Vincentwei1021/video-shotcraft这个项目很有意思。它不是简单调用视频生成模型，而是让 Agent 根据产品素材，从镜头配方库中选择合适的镜头，再通过 Remotion 编排动画。目前项目提供 124 张镜头配方卡和 150 个动效预览。它的核心思路是：产品截图 + 文案 + 镜头设计 + 动画代码 = 可编辑宣传视频。这和直接用 AI 生成视频有一个很大的区别。生成式视频更像摄影师拍摄，画面好不好有一定随机性。代码动效则更像搭建一套可以反复使用的摄影棚。字体、位置、运动轨迹、颜色、时间轴，都能精确控制。对于需要批量制作商品宣传片的人来说，这种方式非常有价值。二、让 AI 真正操控 3D：Blender MCPhttps://github.com/ahujasid/mcp-for-blender这个项目让 AI Agent 能够通过 MCP 与 Blender 通信。简单理解：你告诉 Agent：创建一个金属质感的产品模型，放在黑色背景中，设置三点布光，使用环绕镜头，最后制作一个 10 秒的展示动画。Agent 可以通过工具接口向 Blender 发送操作指令。底层通过通信协议传递 JSON 指令，Blender 插件接收后执行相应操作，再返回执行结果。甚至可以执行 Python 脚本来创建物体、调整材质、修改灯光和镜头。这意味着什么？过去一个人要学习很长时间 Blender，才能独立制作复杂的产品动画。现在可以让 AI 承担大量重复操作，人负责审美、创意和最终验收。当然，复杂模型依然需要人工检查，Agent 执行的脚本也必须注意安全。三、最值得关注的：HyperFrameshttps://github.com/heygen-com/hyperframes这是我认为整条生产线中最值得重点研究的项目之一。它的思路是：用 HTML、CSS、JavaScript 描述视频画面，再通过渲染引擎输出 MP4。你可以把它理解成：以前用剪辑软件拖动时间轴，现在让 AI 直接编写视频。例如，一个产品广告可以拆成：第 1 个镜头：产品从黑暗中出现。第 2 个镜头：镜头推进，展示产品细节。第 3 个镜头：文字动画展示核心卖点。第 4 个镜头：多个产品画面快速切换。第 5 个镜头：品牌 Logo 和购买引导出现。这些镜头都可以通过代码控制。项目还提供了 Agent Skills，可以让 Claude Code、Codex、Cursor、Gemini CLI 等编程 Agent 参与制作。基础环境需要 Node.js 22.19+ 和 FFmpeg。安装方式：npx skills add heygen-com/hyperframes创建项目：npx hyperframes init my-video进入项目：cd my-video预览：npx hyperframes preview渲染：npx hyperframes render最终得到 MP4 视频。四、自动把产品变成宣传片：Braghttps://github.com/latent-spaces/brag这个项目解决了一个非常实际的问题。很多人花了几天时间用 AI 开发网站，网站做好了，却不知道怎么宣传。Brag 的思路就是让 Agent 自动为项目制作一条发布短片。它负责确定宣传角度、选择展示内容、组织镜头，再交给 HyperFrames 完成动画和渲染。甚至可以通过一条命令启动：/brag最终输出视频、制作方案和社交媒体文案。这就有点意思了。你开发一个产品，AI 不仅可以帮你开发，还能帮你制作产品宣传片。五、如果我是一个人创业，我会怎么组合？我不会一开始就安装 20 个工具。工具越多，不代表效率越高。我会先搭建一个最小可用的视频生产系统。第一步：市场和客户研究。让 Research Agent 每天收集目标行业的热门产品、广告案例和竞争对手素材。例如，专门研究珠宝、美妆、餐饮或者电商产品。第二步：营销策划。让 Marketing Agent 分析产品卖点，研究目标消费者，生成 5 个不同的广告创意。同时生成广告文案、分镜脚本和镜头说明。第三步：素材制作。根据不同需求调用图片生成、视频生成或者 Blender MCP。需要真实产品展示时，优先使用客户提供的产品图片，避免 AI 把商品外观改得面目全非。第四步：动效制作。让 Coding Agent 调用 Video ShotCraft 的镜头配方，或者使用 HyperFrames 编写 HTML 动画。如果需要复杂 3D 场景，再调用 Blender MCP。第五步：声音制作。通过音频生成工具制作背景音乐、音效和配音。注意音乐版权和商业使用授权。第六步：自动合成。利用 HyperFrames 渲染视频，统一处理字幕、镜头衔接、音频和输出规格。第七步：质量检查。让 QA Agent 检查：字幕有没有错别字？产品外观是否一致？镜头有没有黑屏？音画是否同步？视频比例是否符合平台要求？发现问题就返回对应环节修改。最后由人工确认，再交付客户。这里有个关键点：不要让一个 Agent 从头到尾包办所有事情。文案、素材、动效、渲染、检查，最好有明确的任务边界。但是也不要为了追求多智能体而强行拆分。初期完全可以用一个主 Agent 加几个工具完成。六、真正值得研究的是怎么赚钱说实话，我对这些项目最感兴趣的，不是它们能做出多漂亮的动画。而是它们能不能变成一门生意。举个例子：假设你专门服务珠宝商家。传统宣传视频制作需要摄影、布景、模特、灯光、剪辑。现在，你可以把业务重新设计。客户提供：产品照片、品牌 Logo、商品卖点、促销信息。你提供：产品展示动画、节日促销视频、品牌宣传片、短视频广告素材、多个比例的社交媒体版本。一套素材可以拆成多个广告创意。例如：同一款项链，可以制作高级感展示、细节特写、节日礼物推荐、情感故事、促销活动等不同版本。然后将它们分别制作成 9:16、16:9 和 1:1。这里的商业逻辑很重要：你卖的不是 AI 生成视频。你卖的是商家持续获得营销素材的能力。可以先从一个行业、几家客户开始验证。比如，先拿 3 家珠宝店做试点，记录每条视频的制作时间、人工成本、客户修改次数和实际营销效果。再设计三种收费方式：单条视频制作费。每月固定数量的视频套餐。长期营销内容代运营服务。等流程稳定之后，再把客户管理、素材整理、广告脚本、视频制作和交付逐步自动化。收入不一定来自卖工具，也可以来自替客户解决问题。七、但我想提醒一个容易被忽略的问题。AI 视频生产线最难的地方，可能根本不是生成视频。而是三个东西：第一，素材一致性。同一个产品在不同镜头中，外观不能随意变化。第二，商业转化。视频漂亮，不代表消费者愿意购买。第三，交付稳定性。客户要的是按时交付、能修改、能复用，而不是每次生成一条视频都像开盲盒。所以我更看好一种模式：前端用 AI 承担创意、设计和制作，后端用标准化流程控制质量，最终通过人工审核保证交付。这才是真正能够商业化的 AI 视频生产线。以前，一个人想开一家广告制作公司，首先要解决的是招人和设备。现在，可能只需要一个人、一台电脑、一套 Agent 工作流，就有机会承接过去需要一个小团队才能完成的部分业务。当然，这不意味着一个人已经能完全替代专业广告团队。但生产成本和启动门槛确实有机会被重新计算。我一直觉得，AI 时代最值得做的事情，不是每天追着新工具跑。而是找到一个客户愿意持续付钱的需求，然后把 AI 工具组合成一套稳定交付的系统。工具只是零件。真正值钱的是你组装出来的生产线。如果现在让你用 AI 建立一家一人公司，你会选择哪条生产线？视频广告制作、3D 产品设计，还是 AI 营销代运营？https://x.com/double_burger_2/status/2127239413810000052/video/1",
+      "hook": "具名可装 · hyperframes",
+      "category": "AI技能",
+      "url": "https://x.com/zhouzhou420505/status/2127647818932461966",
+      "updated_at": "2026-12-01T06:15:44.000Z",
+      "published_at": "2026-12-01T06:15:44.000Z",
+      "author": "zhouzhou420505",
+      "source": "X Post",
+      "x_url": "https://x.com/zhouzhou420505/status/2127647818932461966",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "hyperframes",
+      "install": "npx skills add heygen-com/hyperframes",
+      "repo": "heygen-com/hyperframes",
+      "github_url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "id": "2127575789659099546",
+      "name": "Blender Skills",
+      "title": "不会 3D 建模也能让 AI 帮你做游戏？GitHub 开源 94 个 Blender Skills，让 Claude Code、Cursor、Codex 直接操作 Blender！\n\n以前想做一个 3D 游戏场景，你可能需要学习 Blender、建模、UV 展开、材质、灯光、动画，甚至还要掌握 Unity 或 Unreal。\n\n现在有个开源项目，可以让 AI Agent 直接调用 Blender，帮你完成其中大量工作。\n\n项目叫 Blender Skills，GitHub：\n\n94 个专业 Skills，175 多份参考资料，采用 MIT 开源许可。\n\n支持 Claude Code、Cursor、Kiro 和 Codex。\n\n它不是一个新的 AI 模型，而是一套专门为 AI Agent 准备的 Blender 专业技能库，配合 MCP，就能让 AI 真正操作电脑上的 Blender。\n\n一、这 94 个 Skills 到底能干什么？\n\n我看了一遍项目的技能目录，覆盖范围相当广。\n\n3D 建模\n\n可以制作人物、角色、怪物、车辆、武器、机械、家具、建筑和游戏场景。\n\n材质与贴图\n\n支持 UV 展开、PBR 材质、纹理制作、表面处理和外观设计。\n\n动画与特效\n\n包括骨骼绑定、角色动画、布料模拟、物理模拟、粒子特效、灯光和渲染。\n\n游戏资产优化\n\n可以根据游戏开发需求处理模型面数、LOD、碰撞体和资产导出。\n\n多种艺术风格\n\n包括 Low Poly、PSX 复古游戏风、Anime 动漫风、Voxel 体素风、Pixel Art 像素风、Isometric 等距视角等。\n\n游戏引擎导出\n\n项目包含 Unity、Unreal Engine 和 Godot 对应的导出技能。\n\n也就是说，它覆盖的不只是建模，还包括从制作到游戏资产交付的多个环节。\n\n二、最值得关注的是 blender-director\n\n这相当于整套技能的总调度。\n\n你不需要每次都自己决定应该调用哪个技能。\n\n例如，你想制作一把科幻步枪，并且要放进 Unreal Engine。\n\nAI 可以按照项目预设的流程组织工作：\n\nblender-director：分析需求、制定制作计划。\n\nhard-surface：制作枪械主体和机械结构。\n\nuv-workflow：展开 UV。\n\nmaterials：制作材质。\n\nasset-optimization：检查模型和资源预算。\n\nexport-pipeline：整理并导出资产。\n\n这就是它与普通 Blender 教程最大的区别：不是告诉你应该点击哪里，而是让 AI 尝试通过工具直接完成操作。\n\n三、它是如何真正操作 Blender 的？\n\n关键技术是 MCP（Model Context Protocol）。\n\n整个流程是：\n\nAI Agent → Blender MCP → Blender 插件 → 本地 Blender 软件。\n\nAI 可以通过 MCP 获取场景信息、创建和修改物体、分配材质、获取视口截图，以及执行 Blender Python 代码。\n\n这样就形成了一个循环：\n\nAI 接收任务 → 制作模型 → 获取截图 → 检查结果 → 修改细节 → 最终导出。\n\n注意：必须安装并连接 Blender MCP，单独安装 94 个 Skills 并不能直接操作 Blender。\n\n四、Windows 电脑如何安装？\n\n下面以 Windows + Cursor / Claude Code 为例。\n\n需要准备：\n\nBlender 3.0 或更新版本。\nGit。\n支持 Skills 和 MCP 的 AI 客户端。\nuv 包管理器。\n能够正常调用的 AI 模型或 API。\n\n第一步：下载 Blender Skills。\n\n打开 PowerShell：\n\ngit clone https://t.co/qcgtds6c6H\n下载完成后，进入目录：\ncd blender-skills\n\n这个仓库已经包含对应的技能目录：\n\nClaude Code 使用：\n.claude/skills/\nCursor 使用：\n\n.cursor/skills/\n\n可以直接把整个仓库作为项目打开，使用仓库自带的技能和 MCP 配置。\n\n如果要安装到自己现有的 Cursor 项目，可以把技能复制过去：\n\nNew-Item -ItemType Directory -Force \".cursor\\skills\"\n\nCopy-Item -Path \".\\blender-skills\\.claude\\skills\\*\" -Destination \".cursor\\skills\\\" -Recurse -Force\n\n注意：这条复制命令需要在你的目标项目目录中执行，并确保 blender-skills 文件夹位于当前目录下。\n\n第二步：安装 Blender MCP。\n\n这里建议使用上游项目最新的安装方式。\n\n先安装 uv：\nwinget install --id=astral-sh.uv -e\n\n安装完成后，重新打开 PowerShell。\n执行：\n\nuvx mcp-for-blender setup\n\n它会检测电脑上的 AI 客户端，提供对应的 MCP 配置，并安装 Blender 插件。\n\n第三步：启动 Blender 插件。\n\n打开 Blender：\n\n进入 Edit → Preferences → Add-ons。\n确认启用了 MCP for Blender 插件。\n打开 3D View 视图。\n\n按 N 键打开右侧侧边栏。\n\n找到 MCP for Blender。\n\n如果服务没有启动，点击 Start MCP Server。\n第四步：重启 AI 客户端。\n完全退出 Cursor、Claude Code 或 Codex，再重新打开。\n\n检查 MCP 面板，确认 Blender 服务已经连接。\n\n第五步：测试是否安装成功。\n\n直接给 AI 发：\n\n请检查当前 Blender MCP 连接状态。\n\n读取当前 Blender 场景信息，\n列出所有物体及其类型。\n\n不要修改或删除任何现有对象。\n\n确认可以正常读取场景后，\n告诉我 MCP 是否连接成功。\n如果 AI 能够读取 Blender 当前场景信息，说明基本连接成功。\n五、给 AI 一段提示词，直接开始制作 3D 游戏资产\n安装完成后，建议先用一个简单项目测试。\n例如制作一个可以放进 Unity 的科幻补给箱。\n直接复制：\n\n请使用 blender-director 技能，\n通过 Blender MCP 直接操作本地 Blender。\n\n帮我制作一个 Low Poly 科幻游戏补给箱。\n\n具体要求：\n\n1. 主体采用低多边形设计。\n2. 加入机械锁、金属边框和能量指示灯。\n3. 使用合理的 PBR 材质。\n4. 模型总面数控制在 1500 个三角面以内。\n5. 使用合理的物体命名和 Collection 分类。\n6. 设置基础灯光和摄影机。\n7. 完成后检查模型结构、面数和材质。\n8. 保存 Blender 工程文件。\n9. 导出 FBX，供 Unity 使用。\n\n执行要求：\n\n先调用 blender-director 制定制作计划，\n再根据任务自动调用专业 Skills。\n\n必须使用 Blender MCP 实际执行操作，\n不要只给我 Blender 操作教程或 Python 代码。\n\n每个主要阶段完成后获取截图，\n检查结果并根据需要修正。\n\n不要删除现有场景中的其他文件或对象。\n执行破坏性操作前先备份。\n\n最后告诉我：\n模型保存位置、面数、材质情况、\n导出文件位置以及检查结果。\n\n如果第一次测试成功，就可以继续尝试制作人物、车辆、建筑、游戏地图和动画。\n\n六、哪些人最适合使用？\n\n独立游戏开发者：\n\n可以让 AI 协助制作游戏道具、场景、角色和低多边形资产。\n\n3D 建模师：\n可以将重复的建模、材质和资产整理工作交给 AI 辅助完成。\n\nAI 视频创作者：\n可以制作 3D 场景、道具和动画，为视频提供素材。\n\n室内设计师：\n\n可以尝试让 AI 搭建空间、布置家具、调整灯光和摄影机。\n完全不懂 Blender 的初学者：\n可以通过自然语言描述需求，让 AI 帮助完成一些基础制作，同时学习建模流程。\n\n七、使用前有几个重要注意事项\n\nBlender Skills 本身免费开源，但 AI Agent 的订阅或 API 调用可能产生费用。\n\n94 个 Skills 是专业工作流和指令，不是 94 个 AI 模型。\n\n必须有真正运行的 Blender 软件和可用的 MCP 连接。\n\nAI 生成的模型不保证达到商业游戏生产标准，拓扑、贴图、骨骼、动画和引擎兼容性仍需检查。\n\nBlender MCP 的 Python 执行工具拥有较高权限，可能执行任意 Python 代码。建议先检查代码，保存 .blend 备份，不要让 Agent 随意删除或覆盖重要文件。\n项目包含的部分外部模型生成和素材下载能力可能需要额外 API Key 或付费服务，不是所有功能都免费。\n八、我的看法\n\n我觉得这个项目值得收藏。\n\n以前，一个人想制作完整的 3D 游戏资产，需要学习很多专业软件和制作流程。\n\n现在可以把部分专业流程交给 AI，让人更多地负责创意、需求和最终审核。\n如果再把 Blender Skills 与 AI 视频生成、音频生成和游戏引擎结合起来，个人开发者就有机会搭建一套自己的 AI 内容生产工作流。\n当然，AI 还不能完全替代专业美术师，但它正在降低进入 3D 创作领域的门槛。\n未来，一个人能不能借助 AI，完成过去需要一个小团队才能完成的 3D 制作工作？\n我觉得这件事值得持续关注。\n项目地址和官方安装文档放在评论区，建议先收藏，感兴趣的兄弟可以自己动手试试。",
+      "summary": "不会 3D 建模也能让 AI 帮你做游戏？GitHub 开源 94 个 Blender Skills，让 Claude Code、Cursor、Codex 直接操作 Blender！\n\n以前想做一个 3D 游戏场景，你可能需要学习 Blender、建模、UV 展开、材质、灯光、动画，甚至还要掌握 Unity 或 Unreal。\n\n现在有个开源项目，可以让 AI Agent 直接调用 Blender，帮你完成其中大量工作。\n\n项目叫 Blender Skills，GitHub：\n\n94 个专业 Skills，175 多份参考资料，采用 MIT 开源许可。\n\n支持 Claude Code、Cursor、Kiro 和 Codex。\n\n它不是一个新的 AI 模型，而是一套专门为 AI Agent 准备的 Blender 专业技能库，配合 MCP，就能让 AI 真正操作电脑上的 Blender。\n\n一、这 94 个 Skills 到底能干什么？\n\n我看了一遍项目的技能目录，覆盖范围相当广。\n\n3D 建模\n\n可以制作人物、角色、怪物、车辆、武器、机械、家具、建筑和游戏场景。\n\n材质与贴图\n\n支持 UV 展开、PBR 材质、纹理制作、表面处理和外观设计。\n\n动画与特效\n\n包括骨骼绑定、角色动画、布料模拟、物理模拟、粒子特效、灯光和渲染。\n\n游戏资产优化\n\n可以根据游戏开发需求处理模型面数、LOD、碰撞体和资产导出。\n\n多种艺术风格\n\n包括 Low Poly、PSX 复古游戏风、Anime 动漫风、Voxel 体素风、Pixel Art 像素风、Isometric 等距视角等。\n\n游戏引擎导出\n\n项目包含 Unity、Unreal Engine 和 Godot 对应的导出技能。\n\n也就是说，它覆盖的不只是建模，还包括从制作到游戏资产交付的多个环节。\n\n二、最值得关注的是 blender-director\n\n这相当于整套技能的总调度。\n\n你不需要每次都自己决定应该调用哪个技能。\n\n例如，你想制作一把科幻步枪，并且要放进 Unreal Engine。\n\nAI 可以按照项目预设的流程组织工作：\n\nblender-director：分析需求、制定制作计划。\n\nhard-surface：制作枪械主体和机械结构。\n\nuv-workflow：展开 UV。\n\nmaterials：制作材质。\n\nasset-optimization：检查模型和资源预算。\n\nexport-pipeline：整理并导出资产。\n\n这就是它与普通 Blender 教程最大的区别：不是告诉你应该点击哪里，而是让 AI 尝试通过工具直接完成操作。\n\n三、它是如何真正操作 Blender 的？\n\n关键技术是 MCP（Model Context Protocol）。\n\n整个流程是：\n\nAI Agent → Blender MCP → Blender 插件 → 本地 Blender 软件。\n\nAI 可以通过 MCP 获取场景信息、创建和修改物体、分配材质、获取视口截图，以及执行 Blender Python 代码。\n\n这样就形成了一个循环：\n\nAI 接收任务 → 制作模型 → 获取截图 → 检查结果 → 修改细节 → 最终导出。\n\n注意：必须安装并连接 Blender MCP，单独安装 94 个 Skills 并不能直接操作 Blender。\n\n四、Windows 电脑如何安装？\n\n下面以 Windows + Cursor / Claude Code 为例。\n\n需要准备：\n\nBlender 3.0 或更新版本。\nGit。\n支持 Skills 和 MCP 的 AI 客户端。\nuv 包管理器。\n能够正常调用的 AI 模型或 API。\n\n第一步：下载 Blender Skills。\n\n打开 PowerShell：\n\ngit clone https://t.co/qcgtds6c6H\n下载完成后，进入目录：\ncd blender-skills\n\n这个仓库已经包含对应的技能目录：\n\nClaude Code 使用：\n.claude/skills/\nCursor 使用：\n\n.cursor/skills/\n\n可以直接把整个仓库作为项目打开，使用仓库自带的技能和 MCP 配置。\n\n如果要安装到自己现有的 Cursor 项目，可以把技能复制过去：\n\nNew-Item -ItemType Directory -Force \".cursor\\skills\"\n\nCopy-Item -Path \".\\blender-skills\\.claude\\skills\\*\" -Destination \".cursor\\skills\\\" -Recurse -Force\n\n注意：这条复制命令需要在你的目标项目目录中执行，并确保 blender-skills 文件夹位于当前目录下。\n\n第二步：安装 Blender MCP。\n\n这里建议使用上游项目最新的安装方式。\n\n先安装 uv：\nwinget install --id=astral-sh.uv -e\n\n安装完成后，重新打开 PowerShell。\n执行：\n\nuvx mcp-for-blender setup\n\n它会检测电脑上的 AI 客户端，提供对应的 MCP 配置，并安装 Blender 插件。\n\n第三步：启动 Blender 插件。\n\n打开 Blender：\n\n进入 Edit → Preferences → Add-ons。\n确认启用了 MCP for Blender 插件。\n打开 3D View 视图。\n\n按 N 键打开右侧侧边栏。\n\n找到 MCP for Blender。\n\n如果服务没有启动，点击 Start MCP Server。\n第四步：重启 AI 客户端。\n完全退出 Cursor、Claude Code 或 Codex，再重新打开。\n\n检查 MCP 面板，确认 Blender 服务已经连接。\n\n第五步：测试是否安装成功。\n\n直接给 AI 发：\n\n请检查当前 Blender MCP 连接状态。\n\n读取当前 Blender 场景信息，\n列出所有物体及其类型。\n\n不要修改或删除任何现有对象。\n\n确认可以正常读取场景后，\n告诉我 MCP 是否连接成功。\n如果 AI 能够读取 Blender 当前场景信息，说明基本连接成功。\n五、给 AI 一段提示词，直接开始制作 3D 游戏资产\n安装完成后，建议先用一个简单项目测试。\n例如制作一个可以放进 Unity 的科幻补给箱。\n直接复制：\n\n请使用 blender-director 技能，\n通过 Blender MCP 直接操作本地 Blender。\n\n帮我制作一个 Low Poly 科幻游戏补给箱。\n\n具体要求：\n\n1. 主体采用低多边形设计。\n2. 加入机械锁、金属边框和能量指示灯。\n3. 使用合理的 PBR 材质。\n4. 模型总面数控制在 1500 个三角面以内。\n5. 使用合理的物体命名和 Collection 分类。\n6. 设置基础灯光和摄影机。\n7. 完成后检查模型结构、面数和材质。\n8. 保存 Blender 工程文件。\n9. 导出 FBX，供 Unity 使用。\n\n执行要求：\n\n先调用 blender-director 制定制作计划，\n再根据任务自动调用专业 Skills。\n\n必须使用 Blender MCP 实际执行操作，\n不要只给我 Blender 操作教程或 Python 代码。\n\n每个主要阶段完成后获取截图，\n检查结果并根据需要修正。\n\n不要删除现有场景中的其他文件或对象。\n执行破坏性操作前先备份。\n\n最后告诉我：\n模型保存位置、面数、材质情况、\n导出文件位置以及检查结果。\n\n如果第一次测试成功，就可以继续尝试制作人物、车辆、建筑、游戏地图和动画。\n\n六、哪些人最适合使用？\n\n独立游戏开发者：\n\n可以让 AI 协助制作游戏道具、场景、角色和低多边形资产。\n\n3D 建模师：\n可以将重复的建模、材质和资产整理工作交给 AI 辅助完成。\n\nAI 视频创作者：\n可以制作 3D 场景、道具和动画，为视频提供素材。\n\n室内设计师：\n\n可以尝试让 AI 搭建空间、布置家具、调整灯光和摄影机。\n完全不懂 Blender 的初学者：\n可以通过自然语言描述需求，让 AI 帮助完成一些基础制作，同时学习建模流程。\n\n七、使用前有几个重要注意事项\n\nBlender Skills 本身免费开源，但 AI Agent 的订阅或 API 调用可能产生费用。\n\n94 个 Skills 是专业工作流和指令，不是 94 个 AI 模型。\n\n必须有真正运行的 Blender 软件和可用的 MCP 连接。\n\nAI 生成的模型不保证达到商业游戏生产标准，拓扑、贴图、骨骼、动画和引擎兼容性仍需检查。\n\nBlender MCP 的 Python 执行工具拥有较高权限，可能执行任意 Python 代码。建议先检查代码，保存 .blend 备份，不要让 Agent 随意删除或覆盖重要文件。\n项目包含的部分外部模型生成和素材下载能力可能需要额外 API Key 或付费服务，不是所有功能都免费。\n八、我的看法\n\n我觉得这个项目值得收藏。\n\n以前，一个人想制作完整的 3D 游戏资产，需要学习很多专业软件和制作流程。\n\n现在可以把部分专业流程交给 AI，让人更多地负责创意、需求和最终审核。\n如果再把 Blender Skills 与 AI 视频生成、音频生成和游戏引擎结合起来，个人开发者就有机会搭建一套自己的 AI 内容生产工作流。\n当然，AI 还不能完全替代专业美术师，但它正在降低进入 3D 创作领域的门槛。\n未来，一个人能不能借助 AI，完成过去需要一个小团队才能完成的 3D 制作工作？\n我觉得这件事值得持续关注。\n项目地址和官方安装文档放在评论区，建议先收藏，感兴趣的兄弟可以自己动手试试。",
+      "hook": "具名可装 · Blender Skills",
+      "category": "AI技能",
+      "url": "https://x.com/Leo_zhang2018/status/2127575789659099546",
+      "updated_at": "2026-12-01T01:29:31.000Z",
+      "published_at": "2026-12-01T01:29:31.000Z",
+      "author": "Leo_zhang2018",
+      "source": "X Post",
+      "x_url": "https://x.com/Leo_zhang2018/status/2127575789659099546",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "Blender Skills"
+    },
+    {
+      "id": "2127561183158825378",
+      "name": "skills-manager",
+      "title": "同时开着 Claude Code 和 Cursor。\nskill 装多了。\n过两天就分不清谁装过，会不会盖掉。\n\n有个开源桌面工具，叫 Skills Manager。\n它把各家里的 skill，收到同一个库里。\n\nhttps://github.com/xingkongliang/skills-manager\n\n仓库发布页里有 Windows 的安装包。\n打开后进全局工作区，把已经装的 skill 收进去。",
+      "summary": "同时开着 Claude Code 和 Cursor。\nskill 装多了。\n过两天就分不清谁装过，会不会盖掉。\n\n有个开源桌面工具，叫 Skills Manager。\n它把各家里的 skill，收到同一个库里。\n\nhttps://github.com/xingkongliang/skills-manager\n\n仓库发布页里有 Windows 的安装包。\n打开后进全局工作区，把已经装的 skill 收进去。",
+      "hook": "具名可装 · skills-manager",
+      "category": "AI技能",
+      "url": "https://x.com/liangzaicom/status/2127561183158825378",
+      "updated_at": "2026-12-01T00:31:28.000Z",
+      "published_at": "2026-12-01T00:31:28.000Z",
+      "author": "liangzaicom",
+      "source": "X Post",
+      "x_url": "https://x.com/liangzaicom/status/2127561183158825378",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "skills-manager",
+      "repo": "xingkongliang/skills-manager",
+      "github_url": "https://github.com/xingkongliang/skills-manager"
+    },
+    {
+      "id": "2126872777819046112",
+      "name": "baoyu-comic",
+      "title": "一个很有意思的 Skill：baoyu-comic。\n\n可以把文章、教程，转化成一套完整的知识漫画。\n\n从内容分析、角色设定、故事编排、漫画分镜，到调用生图工具逐页生成图片，都有一套完整的工作流程。\n\n可选日漫、清线、写实、水墨、粉笔等画风，也可以自定义角色和视觉风格。\n\n创作者可以尝试 3 个用法：\n\n01｜打造自己的知识漫画 IP\n\nbaoyu-comic 支持自定义画风和角色设定，并通过角色参考图，尽可能保持不同漫画页面中的人物一致性。\n\n你可以将自己的个人 IP 形象设定为漫画主角，固定角色、画风、配色和叙事方式。\n\n每一期漫画讲清楚一个知识点，逐渐形成自己的专属知识漫画系列。\n\n——\n\n02｜把写过的文章变成漫画\n\n对于内容创作者来说，过去写过的长文、教程和科普内容，都可以尝试进行漫画化改造。\n\n同一份内容，既可以用文字传递知识，也可以用漫画讲述知识。\n\n不仅丰富了内容的表现形式，还能让已有的内容获得更多二次传播的机会。\n\n——\n\n03｜把复杂知识变成漫画\n\n遇到难以理解的知识、技术文档或者专业概念，可以尝试让 AI 用漫画的形式重新讲解。\n比如：\n\n● AI Agent 是如何工作的？\n● MCP、Skill、Agent 有什么区别？\n● 为什么 AI 会产生幻觉？\n\n通过具体的故事、场景和人物互动，让原本抽象的知识变得更容易理解。\n\n——\n\n另外，这个 Skill 还会保留角色设定、分镜脚本和每一页的生图提示词，方便后续修改和复用。\n\n不过，这个 Skill 本身负责漫画创作流程，实际生图需要搭配图像生成工具。\n\n开源库：https://t.co/RjmwMJAyWO\n\n希望可以帮到你～",
+      "summary": "一个很有意思的 Skill：baoyu-comic。\n\n可以把文章、教程，转化成一套完整的知识漫画。\n\n从内容分析、角色设定、故事编排、漫画分镜，到调用生图工具逐页生成图片，都有一套完整的工作流程。\n\n可选日漫、清线、写实、水墨、粉笔等画风，也可以自定义角色和视觉风格。\n\n创作者可以尝试 3 个用法：\n\n01｜打造自己的知识漫画 IP\n\nbaoyu-comic 支持自定义画风和角色设定，并通过角色参考图，尽可能保持不同漫画页面中的人物一致性。\n\n你可以将自己的个人 IP 形象设定为漫画主角，固定角色、画风、配色和叙事方式。\n\n每一期漫画讲清楚一个知识点，逐渐形成自己的专属知识漫画系列。\n\n——\n\n02｜把写过的文章变成漫画\n\n对于内容创作者来说，过去写过的长文、教程和科普内容，都可以尝试进行漫画化改造。\n\n同一份内容，既可以用文字传递知识，也可以用漫画讲述知识。\n\n不仅丰富了内容的表现形式，还能让已有的内容获得更多二次传播的机会。\n\n——\n\n03｜把复杂知识变成漫画\n\n遇到难以理解的知识、技术文档或者专业概念，可以尝试让 AI 用漫画的形式重新讲解。\n比如：\n\n● AI Agent 是如何工作的？\n● MCP、Skill、Agent 有什么区别？\n● 为什么 AI 会产生幻觉？\n\n通过具体的故事、场景和人物互动，让原本抽象的知识变得更容易理解。\n\n——\n\n另外，这个 Skill 还会保留角色设定、分镜脚本和每一页的生图提示词，方便后续修改和复用。\n\n不过，这个 Skill 本身负责漫画创作流程，实际生图需要搭配图像生成工具。\n\n开源库：https://t.co/RjmwMJAyWO\n\n希望可以帮到你～",
+      "hook": "具名可装 · baoyu-comic",
+      "category": "AI技能",
+      "url": "https://x.com/Morry4AI/status/2126872777819046112",
+      "updated_at": "2026-11-29T02:56:00.000Z",
+      "published_at": "2026-11-29T02:56:00.000Z",
+      "author": "Morry4AI",
+      "source": "X Post",
+      "x_url": "https://x.com/Morry4AI/status/2126872777819046112",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "baoyu-comic"
+    }
+  ]
+}

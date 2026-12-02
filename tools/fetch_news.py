@@ -103,14 +103,14 @@ def extract_skill_repo(story: dict, mapped: dict | None = None) -> str:
         story.get("url"),
     ]
     for c in candidates:
-        s = str(c or "").strip()
+        s = str(c or "").strip().rstrip(".")
         if not s:
             continue
         if re.match(r"^[\w.-]+/[\w.-]+$", s):
             return s
         m = re.search(r"github\.com/([\w.-]+/[\w.-]+)", s, re.I)
         if m:
-            return m.group(1).rstrip(".git")
+            return m.group(1).rstrip(".git").rstrip(".")
         m = re.search(
             r"npx\s+skills(?:@latest)?\s+add\s+(?:https?://github\.com/)?([\w.-]+/[\w.-]+)",
             s,
@@ -126,7 +126,7 @@ def skill_link_fields(story: dict, mapped: dict | None = None, url: str = "") ->
     mapped = mapped or {}
     url = url or str(story.get("url") or "")
     x_url = str(story.get("x_url") or mapped.get("x_url") or "")
-    gh_url = str(story.get("github_url") or mapped.get("github_url") or "")
+    gh_url = str(story.get("github_url") or mapped.get("github_url") or "").strip().rstrip(".")
     if _looks_like_x_url(url):
         x_url = url
     elif not _looks_like_x_url(x_url):
@@ -459,7 +459,7 @@ def _mymemory_translate(en: str) -> str | None:
         "langpair": "en|zh-CN",
     })
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 niceo-ai-news/1.0"})
-    with urllib.request.urlopen(req, timeout=25) as resp:
+    with urllib.request.urlopen(req, timeout=8) as resp:
         data = json.loads(resp.read().decode("utf-8", errors="replace"))
     zh = ((data or {}).get("responseData") or {}).get("translatedText") or ""
     # MyMemory sometimes echoes ENGLISH QUERY IS OVER LIMIT...
@@ -530,7 +530,8 @@ def translate_en_to_zh(en: str, *, limit: int = 450) -> str | None:
     if zh and has_cjk(zh):
         return zh
 
-    for fn in (_mymemory_translate, _gtx_translate):
+    # gtx first: MyMemory often 429s or stalls on a daily batch.
+    for fn in (_gtx_translate, _mymemory_translate):
         try:
             zh = fn(chunk)
             if zh and has_cjk(zh):
