@@ -391,6 +391,20 @@ def has_cjk(s: str | None) -> bool:
     return any("一" <= c <= "鿿" for c in (s or ""))
 
 
+def has_kana(s: str | None) -> bool:
+    return any("\u3040" <= c <= "\u30ff" for c in (s or ""))
+
+
+def needs_zh(s: str | None) -> bool:
+    """True when display text is still English or Japanese, not Chinese."""
+    t = (s or "").strip()
+    if not t:
+        return False
+    if has_kana(t):
+        return True
+    return not has_cjk(t)
+
+
 def github_hook_zh(period: str | None, stars_today: int | None, language: str | None) -> str:
     lang = (language or "").strip()
     n = int(stars_today or 0)
@@ -468,7 +482,7 @@ def _mymemory_translate(en: str) -> str | None:
     return zh.strip()
 
 
-def _gtx_translate(en: str, *, target: str = "zh-CN") -> str | None:
+def _gtx_translate(en: str, *, target: str = "zh-CN", source: str = "en") -> str | None:
     """Unofficial Google gtx endpoint; may 429 — caller should fall back."""
     import urllib.parse
     import urllib.request
@@ -477,7 +491,7 @@ def _gtx_translate(en: str, *, target: str = "zh-CN") -> str | None:
         return None
     params = urllib.parse.urlencode({
         "client": "gtx",
-        "sl": "en",
+        "sl": source,
         "tl": target,
         "dt": "t",
         "q": q,
@@ -521,32 +535,44 @@ def translate_en_to_zh(en: str, *, limit: int = 450) -> str | None:
         en = en[4:].strip()
     if not en:
         return None
-    if has_cjk(en):
+    if not needs_zh(en):
         return en
     chunk = en[:limit]
+    kana = has_kana(chunk)
 
     # Argos offline first (stable for Cloud/day jobs); online APIs as quality upgrade.
-    zh = _argos_translate(chunk)
-    if zh and has_cjk(zh):
-        return zh
+    # Argos here is English→Chinese only, so skip it for Japanese headlines.
+    if not kana:
+        zh = _argos_translate(chunk)
+        if zh and has_cjk(zh) and not has_kana(zh):
+            return zh
 
     # gtx first: MyMemory often 429s or stalls on a daily batch.
-    for fn in (_gtx_translate, _mymemory_translate):
+    # Japanese must use auto-detect; sl=en garbles kana.
+    try:
+        zh = _gtx_translate(chunk, source="auto" if kana else "en")
+        if zh and has_cjk(zh) and not has_kana(zh):
+            time.sleep(0.12)
+            return zh.strip()
+    except Exception:
+        pass
+    if not kana:
         try:
-            zh = fn(chunk)
+            zh = _mymemory_translate(chunk)
             if zh and has_cjk(zh):
                 time.sleep(0.12)
                 return zh.strip()
         except Exception:
             pass
 
-    try:
-        from deep_translator import GoogleTranslator  # type: ignore
-        zh = GoogleTranslator(source="en", target="zh-CN").translate(chunk)
-        if zh and has_cjk(zh):
-            return zh.strip()
-    except Exception:
-        pass
+    if not kana:
+        try:
+            from deep_translator import GoogleTranslator  # type: ignore
+            zh = GoogleTranslator(source="en", target="zh-CN").translate(chunk)
+            if zh and has_cjk(zh) and not has_kana(zh):
+                return zh.strip()
+        except Exception:
+            pass
     return None
 
 
@@ -609,14 +635,14 @@ def translate_news_fields(
 
     en_title, en_sum, en_hook = scrub(en_title), scrub(en_sum), scrub(en_hook)
 
-    if not title:
-        title = en_title if has_cjk(en_title) else (translate_en_to_zh(en_title, limit=220) or en_title or "未命名热点")
-    if not summary:
-        summary = en_sum if has_cjk(en_sum) else (translate_en_to_zh(en_sum, limit=500) or en_sum or "暂无摘要。")
+    if not title or needs_zh(title):
+        title = en_title if not needs_zh(en_title) else (translate_en_to_zh(en_title, limit=220) or en_title or "未命名热点")
+    if not summary or needs_zh(summary):
+        summary = en_sum if not needs_zh(en_sum) else (translate_en_to_zh(en_sum, limit=500) or en_sum or "暂无摘要。")
     if len(summary) > 280:
         summary = summary[:277] + "…"
     if not hook and en_hook:
-        hook = en_hook if has_cjk(en_hook) else (translate_en_to_zh(en_hook, limit=240) or "")
+        hook = en_hook if not needs_zh(en_hook) else (translate_en_to_zh(en_hook, limit=240) or "")
     if len(hook) > 160:
         hook = hook[:157] + "…"
     category = category_zh_for_channel(category, channel)
@@ -629,7 +655,7 @@ def translate_news_fields(
         # mark soft failure without banned [EN] display prefix
         summary = summary if summary else "暂无摘要。"
 
-    if sid not in NEWS_ZH and has_cjk(title) and has_cjk(summary):
+    if sid not in NEWS_ZH and has_cjk(title) and has_cjk(summary) and not has_kana(title + summary):
         persist_news_zh(sid, {
             "title": title,
             "summary": summary,
@@ -710,9 +736,9 @@ def ensure_item_chinese(item: dict[str, Any]) -> dict[str, Any] | None:
     if (
         title.startswith("[EN]")
         or summary.startswith("[EN]")
-        or (title and not has_cjk(title))
-        or (summary and not has_cjk(summary))
-        or (hook and not has_cjk(hook))
+        or needs_zh(title)
+        or needs_zh(summary)
+        or needs_zh(hook)
         or not has_cjk(str(cat or ""))
     ):
         fields = translate_news_fields(sid, title, summary, hook, cat, ch)
