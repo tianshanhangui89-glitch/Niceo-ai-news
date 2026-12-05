@@ -1,0 +1,957 @@
+{
+  "fetched_at": "2026-12-06T07:12:00+08:00",
+  "channel": "skills",
+  "source": "x.search_posts_all+x.getUsersPosts",
+  "filter": "named_installable_only",
+  "count": 38,
+  "data": [
+    {
+      "id": "2129346777015001443",
+      "name": "migrate-post-quantum",
+      "title": "Factory just released an open-source skill to migrate your infrastructure to post-quantum in 30 minutes:\n\n1. run the migrate-post-quantum skill in Codex, Claude Code, or Cursor.\n2. it audits your code, infrastructure, and vendors, then builds a complete cryptographic inventory (CBOM).\n3. prioritizes key exchange to protect against \"harvest now, decrypt later\" attacks.\n4. opens PRs implementing hybrid X25519 + ML-KEM, preserves classical fallback, and monitors CI until all checks pass.\n5. you review and merge. key rotation and production changes stay under your control.\n\nnpx skills add https://t.co/9yqvqaHD6l --skill migrate-post-quantum",
+      "summary": "Factory just released an open-source skill to migrate your infrastructure to post-quantum in 30 minutes:\n\n1. run the migrate-post-quantum skill in Codex, Claude Code, or Cursor.\n2. it audits your code, infrastructure, and vendors, then builds a complete cryptographic inventory (CBOM).\n3. prioritizes key exchange to protect against \"harvest now, decrypt later\" attacks.\n4. opens PRs implementing hybrid X25519 + ML-KEM, preserves classical fallback, and monitors CI until all checks pass.\n5. you review and merge. key rotation and production changes stay under your control.\n\nnpx skills add https://t.co/9yqvqaHD6l --skill migrate-post-quantum",
+      "hook": "具名可装 · migrate-post-quantum",
+      "category": "AI技能",
+      "url": "https://x.com/PaulKlayVC/status/2129346777015001443",
+      "updated_at": "2026-12-05T22:46:47.000Z",
+      "published_at": "2026-12-05T22:46:47.000Z",
+      "author": "PaulKlayVC",
+      "source": "X Post",
+      "x_url": "https://x.com/PaulKlayVC/status/2129346777015001443",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "migrate-post-quantum",
+      "install": "npx skills add https://t.co/9yqvqaHD6l --skill migrate-post-quantum"
+    },
+    {
+      "id": "2129344049601814866",
+      "name": "wechat-article-cover-skill",
+      "title": "npx skills add beatra-ai/wechat-article-cover-skill\nhttps://t.co/HtpgPZFllC",
+      "summary": "npx skills add beatra-ai/wechat-article-cover-skill\nhttps://t.co/HtpgPZFllC",
+      "hook": "具名可装 · wechat-article-cover-skill",
+      "category": "AI技能",
+      "url": "https://x.com/catolu_si/status/2129344049601814866",
+      "updated_at": "2026-12-05T22:35:57.000Z",
+      "published_at": "2026-12-05T22:35:57.000Z",
+      "author": "catolu_si",
+      "source": "X Post",
+      "x_url": "https://x.com/catolu_si/status/2129344049601814866",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "wechat-article-cover-skill",
+      "install": "npx skills add beatra-ai/wechat-article-cover-skill",
+      "repo": "beatra-ai/wechat-article-cover-skill",
+      "github_url": "https://github.com/beatra-ai/wechat-article-cover-skill"
+    },
+    {
+      "id": "2129342554927923434",
+      "name": "logo-design-skill",
+      "title": "「Logo Design Skill: the brief becomes a kit」\n\nLogo Design Skill is not a prompt that asks a model to sketch a mark, but a working method that turns Claude, Gemini CLI, Codex CLI, Cursor or GitHub Copilot into a disciplined identity designer: discovery and briefs, word mapping, mark-type choice, concepting, geometric construction, optical corrections such as overshoot, bone effect and irradiation, colour, typography, lockups, testing, presentation, delivery, redesigns, identity systems.\n\nBehind it sits a reference library of 1,400+ real-world SVG logos, each classified by mark type, technique, geometry, subject, typography, mood and industry, searchable from the command line and browsable in a local gallery; the stated purpose is to study construction, map category conventions and dodge look-alikes, never to copy.\n\nThe front of the thing is a set of dependency-free Python tools: an audit that checks an SVG against logo principles, concept overview sheets, and test sheets running the 16 px pixel test, one colour, reversed, squint, mirror, context and competitor shelf checks, then client presentation boards with industry-specific mockups, PNG renders and a complete favicon, app-icon and web-manifest export.\n\nWhat keeps it from being a mark generator is the checkpoint: the skill writes eight to twelve one-liners, builds three in SVG, shows them as a single overview image with a recommendation and stops, and the kit of colour, lockups, board, icons and guidelines waits until a direction is approved; across 28 fictional briefs, from quiet luxury to fintech and health, four clients picked a different concept than the one recommended, and the skill refined that choice before colouring it.\n\nThe craft layer is where the discipline shows: an early diagonal at 60.8° in a letterform gets caught by the audit before anything is shown, a shared-foot “LL” that reads as “ORVEILE” is dropped, an M-in-a-circle is avoided for sitting too close to a famous transit sign, and a cyan that only reaches 1.5 : 1 on white is kept for dark backgrounds.\n\nPortability is the quiet part: the whole skill is a folder holding a SKILL.md of plain Markdown and plain Python, so any agent that speaks the Agent Skills format can carry it, though it wants a model that can see images, since it renders its own drafts to PNG and inspects them before showing a thing; the library stays a study aid rather than a source of shapes, and the checkpoint is not optional. First the brief is taken apart, then the mark is earned.\n\nSource: GitHub | kaankiziltug/logo-design-skill\n\nhttps://t.co/tGTxmXamPC",
+      "summary": "「Logo Design Skill: the brief becomes a kit」\n\nLogo Design Skill is not a prompt that asks a model to sketch a mark, but a working method that turns Claude, Gemini CLI, Codex CLI, Cursor or GitHub Copilot into a disciplined identity designer: discovery and briefs, word mapping, mark-type choice, concepting, geometric construction, optical corrections such as overshoot, bone effect and irradiation, colour, typography, lockups, testing, presentation, delivery, redesigns, identity systems.\n\nBehind it sits a reference library of 1,400+ real-world SVG logos, each classified by mark type, technique, geometry, subject, typography, mood and industry, searchable from the command line and browsable in a local gallery; the stated purpose is to study construction, map category conventions and dodge look-alikes, never to copy.\n\nThe front of the thing is a set of dependency-free Python tools: an audit that checks an SVG against logo principles, concept overview sheets, and test sheets running the 16 px pixel test, one colour, reversed, squint, mirror, context and competitor shelf checks, then client presentation boards with industry-specific mockups, PNG renders and a complete favicon, app-icon and web-manifest export.\n\nWhat keeps it from being a mark generator is the checkpoint: the skill writes eight to twelve one-liners, builds three in SVG, shows them as a single overview image with a recommendation and stops, and the kit of colour, lockups, board, icons and guidelines waits until a direction is approved; across 28 fictional briefs, from quiet luxury to fintech and health, four clients picked a different concept than the one recommended, and the skill refined that choice before colouring it.\n\nThe craft layer is where the discipline shows: an early diagonal at 60.8° in a letterform gets caught by the audit before anything is shown, a shared-foot “LL” that reads as “ORVEILE” is dropped, an M-in-a-circle is avoided for sitting too close to a famous transit sign, and a cyan that only reaches 1.5 : 1 on white is kept for dark backgrounds.\n\nPortability is the quiet part: the whole skill is a folder holding a SKILL.md of plain Markdown and plain Python, so any agent that speaks the Agent Skills format can carry it, though it wants a model that can see images, since it renders its own drafts to PNG and inspects them before showing a thing; the library stays a study aid rather than a source of shapes, and the checkpoint is not optional. First the brief is taken apart, then the mark is earned.\n\nSource: GitHub | kaankiziltug/logo-design-skill\n\nhttps://t.co/tGTxmXamPC",
+      "hook": "具名可装 · logo-design-skill",
+      "category": "AI技能",
+      "url": "https://x.com/AIchanyi/status/2129342554927923434",
+      "updated_at": "2026-12-05T22:30:01.000Z",
+      "published_at": "2026-12-05T22:30:01.000Z",
+      "author": "AIchanyi",
+      "source": "X Post",
+      "x_url": "https://x.com/AIchanyi/status/2129342554927923434",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "logo-design-skill",
+      "install": "npx skills add kaankiziltug/logo-design-skill",
+      "repo": "kaankiziltug/logo-design-skill",
+      "github_url": "https://github.com/kaankiziltug/logo-design-skill"
+    },
+    {
+      "id": "2129330374094283192",
+      "name": "excalidraw-cli",
+      "title": "@kn_neeraj1 @excalidraw I built an open-source one for exactly this. It runs locally, with no Excalidraw+ or sign-in:\n\nnpx skills add swiftlysingh/excalidraw-cli\n\nThen ask Claude Code to draw the diagram. It writes a .excalidraw file you can open and edit in Excalidraw.\n\nhttps://t.co/M6VUQr7h4i",
+      "summary": "@kn_neeraj1 @excalidraw I built an open-source one for exactly this. It runs locally, with no Excalidraw+ or sign-in:\n\nnpx skills add swiftlysingh/excalidraw-cli\n\nThen ask Claude Code to draw the diagram. It writes a .excalidraw file you can open and edit in Excalidraw.\n\nhttps://t.co/M6VUQr7h4i",
+      "hook": "具名可装 · excalidraw-cli",
+      "category": "AI技能",
+      "url": "https://x.com/swiftlysingh/status/2129330374094283192",
+      "updated_at": "2026-12-05T21:41:36.000Z",
+      "published_at": "2026-12-05T21:41:36.000Z",
+      "author": "swiftlysingh",
+      "source": "X Post",
+      "x_url": "https://x.com/swiftlysingh/status/2129330374094283192",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "excalidraw-cli",
+      "install": "npx skills add swiftlysingh/excalidraw-cli",
+      "repo": "swiftlysingh/excalidraw-cli",
+      "github_url": "https://github.com/swiftlysingh/excalidraw-cli"
+    },
+    {
+      "id": "2129327454972240093",
+      "name": "glisse",
+      "title": "有人把苹果液态玻璃搬进 React 了，还带了一个能改现有页面的 Skill。\n\n项目叫 Glisse 1.0，React 18 就能用：\n- 23 个组件，按钮、开关、弹窗和侧边栏都有\n- 4 种玻璃风格，引入就带样式，不用再配插件\n- Chrome 和 Safari 都说能跑到 120fps\n- 自带 Skill，让 Agent 按这个风格改现有页面\n\n普通网页上的玻璃，大多是 CSS 模糊硬凑。作者是从苹果 macOS 着色器拆起，再用 GLSL 重写，边缘折射和高光参数几乎是按原样还原的。\n\n他还在 Devin 的云端 macOS 虚拟机里搭了验证循环：让独立 Agent 对照 SwiftUI 反复改，挂机跑了大约一周；要拍板时，Bot 会发消息喊他。Devin 验证循环是作者自己的做法，不要写成你的经历。\n\n上手两条命令：\n装组件库：`npm install glisse`\n装 Skill：`npx skills add 0kzh/glisse`\n\nMIT 协议，开源。效果和文档在这：\nhttps://t.co/H4k8uBuSBG\nhttps://t.co/O2cRnoBhRb",
+      "summary": "有人把苹果液态玻璃搬进 React 了，还带了一个能改现有页面的 Skill。\n\n项目叫 Glisse 1.0，React 18 就能用：\n- 23 个组件，按钮、开关、弹窗和侧边栏都有\n- 4 种玻璃风格，引入就带样式，不用再配插件\n- Chrome 和 Safari 都说能跑到 120fps\n- 自带 Skill，让 Agent 按这个风格改现有页面\n\n普通网页上的玻璃，大多是 CSS 模糊硬凑。作者是从苹果 macOS 着色器拆起，再用 GLSL 重写，边缘折射和高光参数几乎是按原样还原的。\n\n他还在 Devin 的云端 macOS 虚拟机里搭了验证循环：让独立 Agent 对照 SwiftUI 反复改，挂机跑了大约一周；要拍板时，Bot 会发消息喊他。Devin 验证循环是作者自己的做法，不要写成你的经历。\n\n上手两条命令：\n装组件库：`npm install glisse`\n装 Skill：`npx skills add 0kzh/glisse`\n\nMIT 协议，开源。效果和文档在这：\nhttps://t.co/H4k8uBuSBG\nhttps://t.co/O2cRnoBhRb",
+      "hook": "具名可装 · glisse",
+      "category": "AI技能",
+      "url": "https://x.com/hbzanclub/status/2129327454972240093",
+      "updated_at": "2026-12-05T21:30:00.000Z",
+      "published_at": "2026-12-05T21:30:00.000Z",
+      "author": "hbzanclub",
+      "source": "X Post",
+      "x_url": "https://x.com/hbzanclub/status/2129327454972240093",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "glisse",
+      "install": "npx skills add 0kzh/glisse",
+      "repo": "0kzh/glisse",
+      "github_url": "https://github.com/0kzh/glisse"
+    },
+    {
+      "id": "2129324921155150199",
+      "name": "diagram-design",
+      "title": "Diagram Design 是一个给编程智能体用的作图技能，按你的品牌色，把图做成一份自包含的 HTML + SVG 文件。它不是 Mermaid、PlantUML 那种跟着文档一起改的源码图，也不是 https://t.co/ieXIjM5PM4 里可以再拖框的编辑器。协议是 MIT。安装用 npx skills add cathrynlavery/diagram-design，Cursor、Claude Code、Codex 这些能读 Agent Skills 的环境都能装。官方构建只从这一个仓库出。这个仓库现在大约 7.95 万 star。\n\n什么概念？一共 54 种图，每种还有浅色、深色和完整编辑风格三个静态变体，用浏览器直接打开就行，不用先编译，也不用外链图片。默认是黑墨加橘红的配色。也可以从网站上把品牌色和字体抽进来，或者把已有的 Mermaid、https://t.co/ieXIjM5PM4、Excalidraw、PlantUML 文件重画一遍，再导出成 PNG 或 SVG。\n\n仓库自己也写了限制：图好不好看，取决于你用的模型，同一句提示词画两次，布局也可能不一样。画出来的也不是能在 Git 里逐行对比的源文件，更没有画布可以再拖。文档要跟着迭代改的话，Mermaid 还是更合适。它针对的是那张准备发出去的图。",
+      "summary": "Diagram Design 是一个给编程智能体用的作图技能，按你的品牌色，把图做成一份自包含的 HTML + SVG 文件。它不是 Mermaid、PlantUML 那种跟着文档一起改的源码图，也不是 https://t.co/ieXIjM5PM4 里可以再拖框的编辑器。协议是 MIT。安装用 npx skills add cathrynlavery/diagram-design，Cursor、Claude Code、Codex 这些能读 Agent Skills 的环境都能装。官方构建只从这一个仓库出。这个仓库现在大约 7.95 万 star。\n\n什么概念？一共 54 种图，每种还有浅色、深色和完整编辑风格三个静态变体，用浏览器直接打开就行，不用先编译，也不用外链图片。默认是黑墨加橘红的配色。也可以从网站上把品牌色和字体抽进来，或者把已有的 Mermaid、https://t.co/ieXIjM5PM4、Excalidraw、PlantUML 文件重画一遍，再导出成 PNG 或 SVG。\n\n仓库自己也写了限制：图好不好看，取决于你用的模型，同一句提示词画两次，布局也可能不一样。画出来的也不是能在 Git 里逐行对比的源文件，更没有画布可以再拖。文档要跟着迭代改的话，Mermaid 还是更合适。它针对的是那张准备发出去的图。",
+      "hook": "具名可装 · diagram-design",
+      "category": "AI技能",
+      "url": "https://x.com/shineyesorno/status/2129324921155150199",
+      "updated_at": "2026-12-05T21:19:56.000Z",
+      "published_at": "2026-12-05T21:19:56.000Z",
+      "author": "shineyesorno",
+      "source": "X Post",
+      "x_url": "https://x.com/shineyesorno/status/2129324921155150199",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "diagram-design",
+      "install": "npx skills add cathrynlavery/diagram-design",
+      "repo": "cathrynlavery/diagram-design",
+      "github_url": "https://github.com/cathrynlavery/diagram-design"
+    },
+    {
+      "id": "2129320534076805367",
+      "name": "pixelcore",
+      "title": "The whole prompt: a rainy Chongqing evening, old buildings stacked up the hill, fog on the river, a monorail passing through an apartment block while people cook and take in laundry, windows lighting up one by one. 15 s vertical video.\n\nnpx skills add xikhar/pixelcore",
+      "summary": "The whole prompt: a rainy Chongqing evening, old buildings stacked up the hill, fog on the river, a monorail passing through an apartment block while people cook and take in laundry, windows lighting up one by one. 15 s vertical video.\n\nnpx skills add xikhar/pixelcore",
+      "hook": "具名可装 · pixelcore",
+      "category": "AI技能",
+      "url": "https://x.com/yangsir_net/status/2129320534076805367",
+      "updated_at": "2026-12-05T21:02:30.000Z",
+      "published_at": "2026-12-05T21:02:30.000Z",
+      "author": "yangsir_net",
+      "source": "X Post",
+      "x_url": "https://x.com/yangsir_net/status/2129320534076805367",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "pixelcore",
+      "install": "npx skills add xikhar/pixelcore",
+      "repo": "xikhar/pixelcore",
+      "github_url": "https://github.com/xikhar/pixelcore"
+    },
+    {
+      "id": "2129319649439551870",
+      "name": "last30days-skill",
+      "title": "Reddit과 X, 유튜브에서 최근 30일 동안 오간\n반응을 참여도가 높은 순으로 모아 주제 브리프로\n정리하는 에이전트 스킬 last30days입니다.\n\n검색 결과 목록이 아니라, 사람들이 실제로\n반응한 글과 댓글, 조회와 투표를 모으는 데\n초점을 둡니다.\n\n출처는 Reddit, Hacker News, Polymarket,\nGitHub, X, YouTube, TikTok 등 15곳이 넘습니다.\n\n출처마다 설정 부담이 다릅니다.\nReddit과 Hacker News, Polymarket, GitHub는 키\n없이 바로 동작합니다.\n\n설정 마법사에서 X와 YouTube, TikTok의 브라우저\n세션을 연결합니다.\n연결에는 30초 안팎이 걸립니다.\n\nClaude Code에서는 /plugin marketplace add\nmvanhorn/last30days-skill 로 마켓플레이스를\n등록한 뒤 /plugin install last30days를\n실행합니다.\n\n스킬을 지원하는 다른 도구 50종 이상에서는 npx\nskills add mvanhorn/last30days-skill -g 한\n줄로 붙일 수 있습니다.\n\n발굴 모드도 따로 있습니다. \"AI 에이전트에서\n뭐가 터지고 있어?\"처럼 범위를 넓게 물으면 최근\n반응을 훑어 카테고리 목록을 만들고, 아직\n주목받기 전인 주제를 먼저 추려 냅니다.\n\n이미 정한 키워드의 반응을 확인하는 용도와,\n후보 주제 자체를 뽑는 용도로 나눠 쓰는\n셈입니다.\n\n정기 큐레이션이나 뉴스레터 소재를 고르는\n사람에게 맞습니다.\n\n검색어를 미리 정해두지 않아도 소스별 반응을 한\n번에 비교할 수 있어, 어떤 주제를 다룰지 정하는\n단계의 시간을 줄이는 데 쓰입니다.\n\n사용 조건은 분명합니다.\n\nX와 YouTube, TikTok은 로그인된 브라우저 세션이\n필요하고, 세션이 만료되면 다시 연결해야\n합니다.\n\n키 없이 동작하는 출처만으로도 브리프는\n만들어지지만, 이 세 곳의 반응은 설정 전까지\n빠집니다.\n\nhttps://t.co/rpvoAbJraS",
+      "summary": "Reddit과 X, 유튜브에서 최근 30일 동안 오간\n반응을 참여도가 높은 순으로 모아 주제 브리프로\n정리하는 에이전트 스킬 last30days입니다.\n\n검색 결과 목록이 아니라, 사람들이 실제로\n반응한 글과 댓글, 조회와 투표를 모으는 데\n초점을 둡니다.\n\n출처는 Reddit, Hacker News, Polymarket,\nGitHub, X, YouTube, TikTok 등 15곳이 넘습니다.\n\n출처마다 설정 부담이 다릅니다.\nReddit과 Hacker News, Polymarket, GitHub는 키\n없이 바로 동작합니다.\n\n설정 마법사에서 X와 YouTube, TikTok의 브라우저\n세션을 연결합니다.\n연결에는 30초 안팎이 걸립니다.\n\nClaude Code에서는 /plugin marketplace add\nmvanhorn/last30days-skill 로 마켓플레이스를\n등록한 뒤 /plugin install last30days를\n실행합니다.\n\n스킬을 지원하는 다른 도구 50종 이상에서는 npx\nskills add mvanhorn/last30days-skill -g 한\n줄로 붙일 수 있습니다.\n\n발굴 모드도 따로 있습니다. \"AI 에이전트에서\n뭐가 터지고 있어?\"처럼 범위를 넓게 물으면 최근\n반응을 훑어 카테고리 목록을 만들고, 아직\n주목받기 전인 주제를 먼저 추려 냅니다.\n\n이미 정한 키워드의 반응을 확인하는 용도와,\n후보 주제 자체를 뽑는 용도로 나눠 쓰는\n셈입니다.\n\n정기 큐레이션이나 뉴스레터 소재를 고르는\n사람에게 맞습니다.\n\n검색어를 미리 정해두지 않아도 소스별 반응을 한\n번에 비교할 수 있어, 어떤 주제를 다룰지 정하는\n단계의 시간을 줄이는 데 쓰입니다.\n\n사용 조건은 분명합니다.\n\nX와 YouTube, TikTok은 로그인된 브라우저 세션이\n필요하고, 세션이 만료되면 다시 연결해야\n합니다.\n\n키 없이 동작하는 출처만으로도 브리프는\n만들어지지만, 이 세 곳의 반응은 설정 전까지\n빠집니다.\n\nhttps://t.co/rpvoAbJraS",
+      "hook": "具名可装 · last30days-skill",
+      "category": "AI技能",
+      "url": "https://x.com/tau_home/status/2129319649439551870",
+      "updated_at": "2026-12-05T20:58:59.000Z",
+      "published_at": "2026-12-05T20:58:59.000Z",
+      "author": "tau_home",
+      "source": "X Post",
+      "x_url": "https://x.com/tau_home/status/2129319649439551870",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "last30days-skill",
+      "install": "npx skills add mvanhorn/last30days-skill",
+      "repo": "mvanhorn/last30days-skill",
+      "github_url": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "id": "2129317488941048166",
+      "name": "papercraft",
+      "title": "Paper Odyssey \n\nOpus 5.5 + three.js + papercraft + fal\n\nAmazing to see the skill reach 3000 stars on github!\n\nTry it: npx skills add xikhar/papercraft https://t.co/cN2FRm04lh",
+      "summary": "Paper Odyssey \n\nOpus 5.5 + three.js + papercraft + fal\n\nAmazing to see the skill reach 3000 stars on github!\n\nTry it: npx skills add xikhar/papercraft https://t.co/cN2FRm04lh",
+      "hook": "具名可装 · papercraft",
+      "category": "AI技能",
+      "url": "https://x.com/xikhar/status/2129317488941048166",
+      "updated_at": "2026-12-05T20:50:24.000Z",
+      "published_at": "2026-12-05T20:50:24.000Z",
+      "author": "xikhar",
+      "source": "X Post",
+      "x_url": "https://x.com/xikhar/status/2129317488941048166",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "papercraft",
+      "install": "npx skills add xikhar/papercraft",
+      "repo": "xikhar/papercraft",
+      "github_url": "https://github.com/xikhar/papercraft"
+    },
+    {
+      "id": "2129299747227738225",
+      "name": "apple-design-skill",
+      "title": "AI 写的页面总有一股模板味？把苹果 123 页设计规范喂给它再改\n\nClaude Code 写出来的页面，第一眼就能认出来：间距、字号、配色全是同一套安全牌。问题不在模型，在它手里没有一套能对照的规范。\n\nGitHub 上一个开源 skill，dickwu/apple-design-skill，把苹果官网 Human Interface Guidelines 整 123 页扒下来做成了 skill，57 个组件页都在里头，还带一份 Liquid Glass 的整理版，现在 6 千多 star。\n\n装法一条命令：\n\nnpx skills add dickwu/apple-design-skill\n\nClaude Code、Codex、Cursor、Antigravity 都能装。装完喊一声 /apple-design，或者丢一句：Review my Flutter app's home screen against Apple's guidelines。\n\n它审的时候不是泛泛夸两句：每条问题写清是什么、违反了哪条规范、再给一个按你框架写的改法。无障碍、深色模式、图标、Apple Pay 校验这些都有专门的审法。\n\n看到 @GaoShanZkk 发的这个，顺手去仓库 README 核对了一遍，命令和审法都按上面写的来。",
+      "summary": "AI 写的页面总有一股模板味？把苹果 123 页设计规范喂给它再改\n\nClaude Code 写出来的页面，第一眼就能认出来：间距、字号、配色全是同一套安全牌。问题不在模型，在它手里没有一套能对照的规范。\n\nGitHub 上一个开源 skill，dickwu/apple-design-skill，把苹果官网 Human Interface Guidelines 整 123 页扒下来做成了 skill，57 个组件页都在里头，还带一份 Liquid Glass 的整理版，现在 6 千多 star。\n\n装法一条命令：\n\nnpx skills add dickwu/apple-design-skill\n\nClaude Code、Codex、Cursor、Antigravity 都能装。装完喊一声 /apple-design，或者丢一句：Review my Flutter app's home screen against Apple's guidelines。\n\n它审的时候不是泛泛夸两句：每条问题写清是什么、违反了哪条规范、再给一个按你框架写的改法。无障碍、深色模式、图标、Apple Pay 校验这些都有专门的审法。\n\n看到 @GaoShanZkk 发的这个，顺手去仓库 README 核对了一遍，命令和审法都按上面写的来。",
+      "hook": "具名可装 · apple-design-skill",
+      "category": "AI技能",
+      "url": "https://x.com/lt5573486353754/status/2129299747227738225",
+      "updated_at": "2026-12-05T19:39:54.000Z",
+      "published_at": "2026-12-05T19:39:54.000Z",
+      "author": "lt5573486353754",
+      "source": "X Post",
+      "x_url": "https://x.com/lt5573486353754/status/2129299747227738225",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "apple-design-skill",
+      "install": "npx skills add dickwu/apple-design-skill",
+      "repo": "dickwu/apple-design-skill",
+      "github_url": "https://github.com/dickwu/apple-design-skill"
+    },
+    {
+      "id": "2129299352015257674",
+      "name": "Game-Dev-Agentic-Skills",
+      "title": "call me crazy but its pretty clear now.\n\nrea + godot-rea just turned every game you own into an open project.\n\n- rea opens the game and maps its code, function by function, with proof for every claim. it rebuilt DX-Ball's sound pan from raw x86 and matched 3,205 of 3,205 original cases.\n- godot-rea takes that map and writes a real Godot 4.7 project from it. the parts it can prove become code. the parts it cant stay \"pass\". no guessing, no invented behavior.\n\nso you dont just get \"the boss has 3 phases\". you get the attack loop, the phase switch and the hitboxes as files you can open, play and change.\nif this lands on your timeline dont scroll past it.\n\nheres the 60-second setup, free and open source:\n\n1. npx rea-agents setup --client antigravity\n\n2. npx skills add thedivergentai/Game-Dev-Agentic-Skills/skills/gdas-reader -g\n   npx skills add thedivergentai/Game-Dev-Agentic-Skills/skills/godot-rea -g\n\n3. pick one part of a game you own. the boss you could never beat. the jump that felt perfect.\n\n4. tell neon: \"use rea to show me exactly how <part> works, with proof. then godot-rea it into a project\"\n\nthats it. thank me later.\n\nfor 20 years the games you loved were sealed boxes.\n\nnow you can open them and rebuild the part you loved tonight.\nsimple as that.",
+      "summary": "call me crazy but its pretty clear now.\n\nrea + godot-rea just turned every game you own into an open project.\n\n- rea opens the game and maps its code, function by function, with proof for every claim. it rebuilt DX-Ball's sound pan from raw x86 and matched 3,205 of 3,205 original cases.\n- godot-rea takes that map and writes a real Godot 4.7 project from it. the parts it can prove become code. the parts it cant stay \"pass\". no guessing, no invented behavior.\n\nso you dont just get \"the boss has 3 phases\". you get the attack loop, the phase switch and the hitboxes as files you can open, play and change.\nif this lands on your timeline dont scroll past it.\n\nheres the 60-second setup, free and open source:\n\n1. npx rea-agents setup --client antigravity\n\n2. npx skills add thedivergentai/Game-Dev-Agentic-Skills/skills/gdas-reader -g\n   npx skills add thedivergentai/Game-Dev-Agentic-Skills/skills/godot-rea -g\n\n3. pick one part of a game you own. the boss you could never beat. the jump that felt perfect.\n\n4. tell neon: \"use rea to show me exactly how <part> works, with proof. then godot-rea it into a project\"\n\nthats it. thank me later.\n\nfor 20 years the games you loved were sealed boxes.\n\nnow you can open them and rebuild the part you loved tonight.\nsimple as that.",
+      "hook": "具名可装 · Game-Dev-Agentic-Skills",
+      "category": "AI技能",
+      "url": "https://x.com/ArchiveExplorer/status/2129299352015257674",
+      "updated_at": "2026-12-05T19:38:20.000Z",
+      "published_at": "2026-12-05T19:38:20.000Z",
+      "author": "ArchiveExplorer",
+      "source": "X Post",
+      "x_url": "https://x.com/ArchiveExplorer/status/2129299352015257674",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "Game-Dev-Agentic-Skills",
+      "install": "npx skills add thedivergentai/Game-Dev-Agentic-Skills",
+      "repo": "thedivergentai/Game-Dev-Agentic-Skills",
+      "github_url": "https://github.com/thedivergentai/Game-Dev-Agentic-Skills"
+    },
+    {
+      "id": "2129298561078583615",
+      "name": "agent-hygiene",
+      "title": "npx skills add vibecodooor/agent-hygiene\n\nRepo (MIT, zero deps, Python stdlib only): https://t.co/gwoX8FjEtq",
+      "summary": "npx skills add vibecodooor/agent-hygiene\n\nRepo (MIT, zero deps, Python stdlib only): https://t.co/gwoX8FjEtq",
+      "hook": "具名可装 · agent-hygiene",
+      "category": "AI技能",
+      "url": "https://x.com/Legendaryy/status/2129298561078583615",
+      "updated_at": "2026-12-05T19:35:12.000Z",
+      "published_at": "2026-12-05T19:35:12.000Z",
+      "author": "Legendaryy",
+      "source": "X Post",
+      "x_url": "https://x.com/Legendaryy/status/2129298561078583615",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "agent-hygiene",
+      "install": "npx skills add vibecodooor/agent-hygiene",
+      "repo": "vibecodooor/agent-hygiene",
+      "github_url": "https://github.com/vibecodooor/agent-hygiene"
+    },
+    {
+      "id": "2129297253546258733",
+      "name": "music-skills",
+      "title": "if you write music prompts with Claude Code, Codex or Cursor, our Music Prompt Engineer skill formats them for each model's boxes and limits. free, MIT licensed:\n\nnpx skills add Vocaler-AI/music-skills\n\nit only writes the text. the audio still comes from your model",
+      "summary": "if you write music prompts with Claude Code, Codex or Cursor, our Music Prompt Engineer skill formats them for each model's boxes and limits. free, MIT licensed:\n\nnpx skills add Vocaler-AI/music-skills\n\nit only writes the text. the audio still comes from your model",
+      "hook": "具名可装 · music-skills",
+      "category": "AI技能",
+      "url": "https://x.com/vocalerai/status/2129297253546258733",
+      "updated_at": "2026-12-05T19:30:00.000Z",
+      "published_at": "2026-12-05T19:30:00.000Z",
+      "author": "vocalerai",
+      "source": "X Post",
+      "x_url": "https://x.com/vocalerai/status/2129297253546258733",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "music-skills",
+      "install": "npx skills add Vocaler-AI/music-skills",
+      "repo": "Vocaler-AI/music-skills",
+      "github_url": "https://github.com/Vocaler-AI/music-skills"
+    },
+    {
+      "id": "2129288656708088047",
+      "name": "cybedefend",
+      "title": "【速報】\nClaude CodeやCodexを「凄腕のセキュリティ監査役」に変えるOSSスキル「CybeDefend」が公開！\nワンコマンドで脆弱性検証から出荷判定まで完結！！\n\nhttps://t.co/fSmScQwVxT\n\nSnykのセルフホスト型オープンソース代替としても注目される「CybeDefend（CybeDefend/cybedefend）」が公開。npx skills add CybeDefend/cybedefend -g で導入し、/cybedefend を叩くだけで、既存のコーディングエージェントが高度なセキュリティ診断と攻撃検証を自律実行できると話題に\n\n・SemgrepやBanditなどのOSSスキャナーとAIエージェントを組み合わせ、従来の静的解析では見逃しがちな「ビジネスロジックの欠陥や権限チェック漏れ」まで深く検出 \n・脆弱性を見つけるだけでなく、再現可能なエクスプロイト（実証攻撃）テストコードを自動生成して実際に検証し、最終的に「SHIP / NOT YET（出荷可否）」を明確に判定 \n※シート制限・スキャン回数制限・テレメトリ送信は一切なし。OWASP Top 10やSOC 2準拠のレポート出力にも対応し、Claude Code / Codex / Cursor / Gemini CLI等で即座に利用可能）",
+      "summary": "【速報】\nClaude CodeやCodexを「凄腕のセキュリティ監査役」に変えるOSSスキル「CybeDefend」が公開！\nワンコマンドで脆弱性検証から出荷判定まで完結！！\n\nhttps://t.co/fSmScQwVxT\n\nSnykのセルフホスト型オープンソース代替としても注目される「CybeDefend（CybeDefend/cybedefend）」が公開。npx skills add CybeDefend/cybedefend -g で導入し、/cybedefend を叩くだけで、既存のコーディングエージェントが高度なセキュリティ診断と攻撃検証を自律実行できると話題に\n\n・SemgrepやBanditなどのOSSスキャナーとAIエージェントを組み合わせ、従来の静的解析では見逃しがちな「ビジネスロジックの欠陥や権限チェック漏れ」まで深く検出 \n・脆弱性を見つけるだけでなく、再現可能なエクスプロイト（実証攻撃）テストコードを自動生成して実際に検証し、最終的に「SHIP / NOT YET（出荷可否）」を明確に判定 \n※シート制限・スキャン回数制限・テレメトリ送信は一切なし。OWASP Top 10やSOC 2準拠のレポート出力にも対応し、Claude Code / Codex / Cursor / Gemini CLI等で即座に利用可能）",
+      "hook": "具名可装 · cybedefend",
+      "category": "AI技能",
+      "url": "https://x.com/codex_lab_/status/2129288656708088047",
+      "updated_at": "2026-12-05T18:55:50.000Z",
+      "published_at": "2026-12-05T18:55:50.000Z",
+      "author": "codex_lab_",
+      "source": "X Post",
+      "x_url": "https://x.com/codex_lab_/status/2129288656708088047",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "cybedefend",
+      "install": "npx skills add CybeDefend/cybedefend",
+      "repo": "CybeDefend/cybedefend",
+      "github_url": "https://github.com/CybeDefend/cybedefend"
+    },
+    {
+      "id": "2129282155012391410",
+      "name": "youtube-agent-skill",
+      "title": "「youtube-agent-skill: eleven skills, no autopilot」\n\nIt is not an autopilot for a YouTube channel but a writers’ room of eleven Claude skills that stops one step short of the upload button. Free and MIT, with no signup and no API key, it carries one idea through 21 hook formulas and a scored hook, lints the title and thumbnail as a single pairing, turns a transcript into an edit decision list, reads a retention export down to the second viewers left and what was being said, cuts the Shorts already hiding inside a long video, and ranks what works in a niche by how far each video beat its own channel’s median rather than by channel size.\n\nBehind the prompts sit six Python 3 tools with no dependencies: https://t.co/aTVkILIoIX scores a hook on five properties, https://t.co/NC45Z72WB7 checks a title and thumbnail for truncation, duplication and vagueness, https://t.co/CXZ9H8n4fL and https://t.co/RIqbuoy5uA work off an .srt transcript, https://t.co/VksrMptKs8 reads the export, and https://t.co/FiS4zCNs7n filters collected outliers by own-channel multiple; paste a single SKILL.md into a chat instead and the modes still run, but the tools go, which is most of the point of /yt-script, /yt-retention and /yt-edit. In front of them is a voice file that every skill reads, copied from templates/voice.md and filled in or generated from three of your own videos, and it matters more here than anywhere else because the words have to be said out loud.\n\nThe sharper editorial move is to treat the click surface as one object rather than two assets, since a title and a thumbnail written separately tend to say the same thing twice: /yt-audit ends with one fix instead of twenty, /yt-plan builds a week around the hours you actually have, and /yt-comment triages the comment section into four piles before drafting replies in your voice and naming the one to pin.\n\nIts honesty about edges is unusual: nothing gets published until you do it, every skill ends in a block you copy plus a question about shipping or changing it, and https://t.co/aTVkILIoIX is a heuristic rather than a predictor, calibrated against 74 real short-form hooks, separating deliberately bad hooks from real ones well and a given creator’s hits from their own misses barely at all, so a low score is a reason to look again and a high score is not a promise. /yt-viral reads public listings only and never logs in as you or touches credentials, tags barely matter by the pack’s own admission, and no skill invents a number it does not have: it asks, or writes the line without one.\n\nFor the creator who already has the takes, the transcript and the retention graph, this is less a growth hack than a writers’ room that argues about the first fifteen seconds; first it hands the material back, then it makes the material earn the next minute.\n\nSource: GitHub | Jakeschincariol/youtube-agent-skill \n\nhttps://t.co/IbgIImILuG",
+      "summary": "「youtube-agent-skill: eleven skills, no autopilot」\n\nIt is not an autopilot for a YouTube channel but a writers’ room of eleven Claude skills that stops one step short of the upload button. Free and MIT, with no signup and no API key, it carries one idea through 21 hook formulas and a scored hook, lints the title and thumbnail as a single pairing, turns a transcript into an edit decision list, reads a retention export down to the second viewers left and what was being said, cuts the Shorts already hiding inside a long video, and ranks what works in a niche by how far each video beat its own channel’s median rather than by channel size.\n\nBehind the prompts sit six Python 3 tools with no dependencies: https://t.co/aTVkILIoIX scores a hook on five properties, https://t.co/NC45Z72WB7 checks a title and thumbnail for truncation, duplication and vagueness, https://t.co/CXZ9H8n4fL and https://t.co/RIqbuoy5uA work off an .srt transcript, https://t.co/VksrMptKs8 reads the export, and https://t.co/FiS4zCNs7n filters collected outliers by own-channel multiple; paste a single SKILL.md into a chat instead and the modes still run, but the tools go, which is most of the point of /yt-script, /yt-retention and /yt-edit. In front of them is a voice file that every skill reads, copied from templates/voice.md and filled in or generated from three of your own videos, and it matters more here than anywhere else because the words have to be said out loud.\n\nThe sharper editorial move is to treat the click surface as one object rather than two assets, since a title and a thumbnail written separately tend to say the same thing twice: /yt-audit ends with one fix instead of twenty, /yt-plan builds a week around the hours you actually have, and /yt-comment triages the comment section into four piles before drafting replies in your voice and naming the one to pin.\n\nIts honesty about edges is unusual: nothing gets published until you do it, every skill ends in a block you copy plus a question about shipping or changing it, and https://t.co/aTVkILIoIX is a heuristic rather than a predictor, calibrated against 74 real short-form hooks, separating deliberately bad hooks from real ones well and a given creator’s hits from their own misses barely at all, so a low score is a reason to look again and a high score is not a promise. /yt-viral reads public listings only and never logs in as you or touches credentials, tags barely matter by the pack’s own admission, and no skill invents a number it does not have: it asks, or writes the line without one.\n\nFor the creator who already has the takes, the transcript and the retention graph, this is less a growth hack than a writers’ room that argues about the first fifteen seconds; first it hands the material back, then it makes the material earn the next minute.\n\nSource: GitHub | Jakeschincariol/youtube-agent-skill \n\nhttps://t.co/IbgIImILuG",
+      "hook": "具名可装 · youtube-agent-skill",
+      "category": "AI技能",
+      "url": "https://x.com/AIchanyi/status/2129282155012391410",
+      "updated_at": "2026-12-05T18:30:00.000Z",
+      "published_at": "2026-12-05T18:30:00.000Z",
+      "author": "AIchanyi",
+      "source": "X Post",
+      "x_url": "https://x.com/AIchanyi/status/2129282155012391410",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "youtube-agent-skill",
+      "install": "npx skills add Jakeschincariol/youtube-agent-skill",
+      "repo": "Jakeschincariol/youtube-agent-skill",
+      "github_url": "https://github.com/Jakeschincariol/youtube-agent-skill"
+    },
+    {
+      "id": "2129281311793975548",
+      "name": "design-taste-frontend",
+      "title": "装法另外一个选择：\nnpx skills add Leonxlnx/taste-skill --skill design-taste-frontend",
+      "summary": "装法另外一个选择：\nnpx skills add Leonxlnx/taste-skill --skill design-taste-frontend",
+      "hook": "具名可装 · design-taste-frontend",
+      "category": "AI技能",
+      "url": "https://x.com/XINDR365/status/2129281311793975548",
+      "updated_at": "2026-12-05T18:26:39.000Z",
+      "published_at": "2026-12-05T18:26:39.000Z",
+      "author": "XINDR365",
+      "source": "X Post",
+      "x_url": "https://x.com/XINDR365/status/2129281311793975548",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "design-taste-frontend",
+      "install": "npx skills add Leonxlnx/taste-skill --skill design-taste-frontend",
+      "repo": "Leonxlnx/taste-skill",
+      "github_url": "https://github.com/Leonxlnx/taste-skill"
+    },
+    {
+      "id": "2129279268068999238",
+      "name": "make-the-film",
+      "title": "Install in one line (Claude Code, Codex, Cursor, Gemini CLI):  npx skills add JamesDimachkie/make-the-film  Runs on CPU for 2D/pixel films. For 3D shaders like this, use a strong GPU + max effort so the agent can iterate fast. \n\nhttps://t.co/4cBykFAXAm",
+      "summary": "Install in one line (Claude Code, Codex, Cursor, Gemini CLI):  npx skills add JamesDimachkie/make-the-film  Runs on CPU for 2D/pixel films. For 3D shaders like this, use a strong GPU + max effort so the agent can iterate fast. \n\nhttps://t.co/4cBykFAXAm",
+      "hook": "具名可装 · make-the-film",
+      "category": "AI技能",
+      "url": "https://x.com/Jimosax/status/2129279268068999238",
+      "updated_at": "2026-12-05T18:18:32.000Z",
+      "published_at": "2026-12-05T18:18:32.000Z",
+      "author": "Jimosax",
+      "source": "X Post",
+      "x_url": "https://x.com/Jimosax/status/2129279268068999238",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "make-the-film",
+      "install": "npx skills add JamesDimachkie/make-the-film",
+      "repo": "JamesDimachkie/make-the-film",
+      "github_url": "https://github.com/JamesDimachkie/make-the-film"
+    },
+    {
+      "id": "2129273699756916862",
+      "name": "cli-hub-meta-skill",
+      "title": "想让 Agent 直接操作 GIMP、Blender 这类现成软件、却没有合适命令行可用的朋友，可以收藏这个：HKUDS 在 GitHub 上放出了 CLI-Anything，目前 7.1 万多个 Star。\n\n它给常见软件补上可供助手调用的命令行接口。目录里已有的，比如",
+      "summary": "想让 Agent 直接操作 GIMP、Blender 这类现成软件、却没有合适命令行可用的朋友，可以收藏这个：HKUDS 在 GitHub 上放出了 CLI-Anything，目前 7.1 万多个 Star。\n\n它给常见软件补上可供助手调用的命令行接口。目录里已有的，比如",
+      "hook": "具名可装 · cli-hub-meta-skill",
+      "category": "AI技能",
+      "url": "https://x.com/cyan02946497642/status/2129273699756916862",
+      "updated_at": "2026-12-05T17:56:24.000Z",
+      "published_at": "2026-12-05T17:56:24.000Z",
+      "author": "cyan02946497642",
+      "source": "X Post",
+      "x_url": "https://x.com/cyan02946497642/status/2129273699756916862",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "cli-hub-meta-skill",
+      "install": "npx skills add HKUDS/CLI-Anything --skill cli-hub-meta-skill",
+      "repo": "HKUDS/CLI-Anything",
+      "github_url": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "id": "2129263782719545406",
+      "name": "gemini-frontend-design",
+      "title": "@ansubkhan It's gemini-frontend-design on GitHub, in Google's official google-gemini/demolab repo. You can install it with npx skills add google-gemini/demolab --skill gemini-frontend-design.",
+      "summary": "@ansubkhan It's gemini-frontend-design on GitHub, in Google's official google-gemini/demolab repo. You can install it with npx skills add google-gemini/demolab --skill gemini-frontend-design.",
+      "hook": "具名可装 · gemini-frontend-design",
+      "category": "AI技能",
+      "url": "https://x.com/BL_utters/status/2129263782719545406",
+      "updated_at": "2026-12-05T17:17:00.000Z",
+      "published_at": "2026-12-05T17:17:00.000Z",
+      "author": "BL_utters",
+      "source": "X Post",
+      "x_url": "https://x.com/BL_utters/status/2129263782719545406",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "gemini-frontend-design",
+      "install": "npx skills add google-gemini/demolab --skill gemini-frontend-design",
+      "repo": "google-gemini/demolab",
+      "github_url": "https://github.com/google-gemini/demolab"
+    },
+    {
+      "id": "2129257910773641551",
+      "name": "reverse-stackrecon",
+      "title": "Your AI agent picks stacks your laptop can't handle.reverse-stackrecon: Agent Skill + CLI + MCP server that checks your machine &amp; picks the right stack (GREEN/YELLOW/RED Fit Score).75+ agents:\nnpx skills add mrcbrbn5361/reverse-stackrecon\nhttps://t.co/tsyekkT2MQ",
+      "summary": "Your AI agent picks stacks your laptop can't handle.reverse-stackrecon: Agent Skill + CLI + MCP server that checks your machine &amp; picks the right stack (GREEN/YELLOW/RED Fit Score).75+ agents:\nnpx skills add mrcbrbn5361/reverse-stackrecon\nhttps://t.co/tsyekkT2MQ",
+      "hook": "具名可装 · reverse-stackrecon",
+      "category": "AI技能",
+      "url": "https://x.com/MiraCBirbeN53/status/2129257910773641551",
+      "updated_at": "2026-12-05T16:53:40.000Z",
+      "published_at": "2026-12-05T16:53:40.000Z",
+      "author": "MiraCBirbeN53",
+      "source": "X Post",
+      "x_url": "https://x.com/MiraCBirbeN53/status/2129257910773641551",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "reverse-stackrecon",
+      "install": "npx skills add mrcbrbn5361/reverse-stackrecon",
+      "repo": "mrcbrbn5361/reverse-stackrecon",
+      "github_url": "https://github.com/mrcbrbn5361/reverse-stackrecon"
+    },
+    {
+      "id": "2129254820598907053",
+      "name": "walter-skills",
+      "title": "if you write anything with Claude Code, add this one line:\n\nnpx skills add walterwritesai/walter-skills\n\nyour drafts stop coming out in the default Claude voice",
+      "summary": "if you write anything with Claude Code, add this one line:\n\nnpx skills add walterwritesai/walter-skills\n\nyour drafts stop coming out in the default Claude voice",
+      "hook": "具名可装 · walter-skills",
+      "category": "AI技能",
+      "url": "https://x.com/mohabbuilds/status/2129254820598907053",
+      "updated_at": "2026-12-05T16:41:23.000Z",
+      "published_at": "2026-12-05T16:41:23.000Z",
+      "author": "mohabbuilds",
+      "source": "X Post",
+      "x_url": "https://x.com/mohabbuilds/status/2129254820598907053",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "walter-skills",
+      "install": "npx skills add walterwritesai/walter-skills",
+      "repo": "walterwritesai/walter-skills",
+      "github_url": "https://github.com/walterwritesai/walter-skills"
+    },
+    {
+      "id": "2129246197546418414",
+      "name": "asta-plugins",
+      "title": "For researchers and developers who want to explore Asta:\n\nGitHub:\nhttps://t.co/wUDYVuCcCf\n\nInstall the skills:\n\nnpx skills add allenai/asta-plugins -g\n\nScientific benchmark:\nhttps://t.co/g3qmELRWgo\n\nOpen source under Apache 2.0.\n\nSome tools require Ai2 authentication.\n\nDefinitely worth exploring if you're interested in AI for Science.",
+      "summary": "For researchers and developers who want to explore Asta:\n\nGitHub:\nhttps://t.co/wUDYVuCcCf\n\nInstall the skills:\n\nnpx skills add allenai/asta-plugins -g\n\nScientific benchmark:\nhttps://t.co/g3qmELRWgo\n\nOpen source under Apache 2.0.\n\nSome tools require Ai2 authentication.\n\nDefinitely worth exploring if you're interested in AI for Science.",
+      "hook": "具名可装 · asta-plugins",
+      "category": "AI技能",
+      "url": "https://x.com/CommunismHaruh1/status/2129246197546418414",
+      "updated_at": "2026-12-05T16:07:07.000Z",
+      "published_at": "2026-12-05T16:07:07.000Z",
+      "author": "CommunismHaruh1",
+      "source": "X Post",
+      "x_url": "https://x.com/CommunismHaruh1/status/2129246197546418414",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "asta-plugins",
+      "install": "npx skills add allenai/asta-plugins",
+      "repo": "allenai/asta-plugins",
+      "github_url": "https://github.com/allenai/asta-plugins"
+    },
+    {
+      "id": "2129244835462955034",
+      "name": "stitch-skills",
+      "title": "@krypto_wurfel 仓库是 google-labs-code/stitch-skills，Apache 2.0，现在大约 16,586 星，和「官方技能库」对得上。README 里的安装方式和你写的一致：`npx skills add google-labs-code/stitch-skills`。但只装 Skill 不够，文档要求先接 Stitch MCP（https://t.co/ZsCVJK9p2G），并在 https://t.co/0cCuOjT2NH",
+      "summary": "@krypto_wurfel 仓库是 google-labs-code/stitch-skills，Apache 2.0，现在大约 16,586 星，和「官方技能库」对得上。README 里的安装方式和你写的一致：`npx skills add google-labs-code/stitch-skills`。但只装 Skill 不够，文档要求先接 Stitch MCP（https://t.co/ZsCVJK9p2G），并在 https://t.co/0cCuOjT2NH",
+      "hook": "具名可装 · stitch-skills",
+      "category": "AI技能",
+      "url": "https://x.com/wang263386/status/2129244835462955034",
+      "updated_at": "2026-12-05T16:01:42.000Z",
+      "published_at": "2026-12-05T16:01:42.000Z",
+      "author": "wang263386",
+      "source": "X Post",
+      "x_url": "https://x.com/wang263386/status/2129244835462955034",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "stitch-skills",
+      "install": "npx skills add google-labs-code/stitch-skills",
+      "repo": "google-labs-code/stitch-skills",
+      "github_url": "https://github.com/google-labs-code/stitch-skills"
+    },
+    {
+      "id": "2129244795705172467",
+      "name": "game-craft",
+      "title": "Live demo (Day 1 · IK &amp; Foot Locking): https://t.co/M88XDhjVWc\nAll 65 interactive demos + open-source agent skill: https://t.co/xCy0hWal7p\nInstall: npx skills add atakankarsli/game-craft",
+      "summary": "Live demo (Day 1 · IK &amp; Foot Locking): https://t.co/M88XDhjVWc\nAll 65 interactive demos + open-source agent skill: https://t.co/xCy0hWal7p\nInstall: npx skills add atakankarsli/game-craft",
+      "hook": "具名可装 · game-craft",
+      "category": "AI技能",
+      "url": "https://x.com/max7dev/status/2129244795705172467",
+      "updated_at": "2026-12-05T16:01:33.000Z",
+      "published_at": "2026-12-05T16:01:33.000Z",
+      "author": "max7dev",
+      "source": "X Post",
+      "x_url": "https://x.com/max7dev/status/2129244795705172467",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "game-craft",
+      "install": "npx skills add atakankarsli/game-craft",
+      "repo": "atakankarsli/game-craft",
+      "github_url": "https://github.com/atakankarsli/game-craft"
+    },
+    {
+      "id": "2129244686422589761",
+      "name": "openfilm",
+      "title": "https://t.co/Ca4YAgzWGr\n\nInstala no seu agente com: npx skills add openfilm/openfilm\n\nTambém tem app pra Mac e Windows. Não precisa de conta.",
+      "summary": "https://t.co/Ca4YAgzWGr\n\nInstala no seu agente com: npx skills add openfilm/openfilm\n\nTambém tem app pra Mac e Windows. Não precisa de conta.",
+      "hook": "具名可装 · openfilm",
+      "category": "AI技能",
+      "url": "https://x.com/silasdado/status/2129244686422589761",
+      "updated_at": "2026-12-05T16:01:07.000Z",
+      "published_at": "2026-12-05T16:01:07.000Z",
+      "author": "silasdado",
+      "source": "X Post",
+      "x_url": "https://x.com/silasdado/status/2129244686422589761",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "openfilm",
+      "install": "npx skills add openfilm/openfilm",
+      "repo": "openfilm/openfilm",
+      "github_url": "https://github.com/openfilm/openfilm"
+    },
+    {
+      "id": "2129243458221035881",
+      "name": "muse-ugc-skills",
+      "title": "Free way to make AI UGC videos that look like real phone footage.\n\nA creator open-sourced the full 7-step workflow + Skills for Meta's free Muse: script to final cut, up to 10-sec clips, 6 videos per message, 9:16 / 720p.\n\nInstall: npx skills add Frio99/muse-ugc-skills -g\n\nFull https://t.co/45Q1tH8jhV",
+      "summary": "Free way to make AI UGC videos that look like real phone footage.\n\nA creator open-sourced the full 7-step workflow + Skills for Meta's free Muse: script to final cut, up to 10-sec clips, 6 videos per message, 9:16 / 720p.\n\nInstall: npx skills add Frio99/muse-ugc-skills -g\n\nFull https://t.co/45Q1tH8jhV",
+      "hook": "具名可装 · muse-ugc-skills",
+      "category": "AI技能",
+      "url": "https://x.com/LhgSkills/status/2129243458221035881",
+      "updated_at": "2026-12-05T15:56:14.000Z",
+      "published_at": "2026-12-05T15:56:14.000Z",
+      "author": "LhgSkills",
+      "source": "X Post",
+      "x_url": "https://x.com/LhgSkills/status/2129243458221035881",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "muse-ugc-skills",
+      "install": "npx skills add Frio99/muse-ugc-skills",
+      "repo": "Frio99/muse-ugc-skills",
+      "github_url": "https://github.com/Frio99/muse-ugc-skills"
+    },
+    {
+      "id": "2129236082969424038",
+      "name": "qiaomu-3d",
+      "title": "I tried the no-Blender route for 3D parts that 向阳乔木 just shipped, and the repo checks out: one command — `npx skills add joeseesun/qiaomu-3d` — installs a skill that bundles the Forma engine and builds a watertight model in 1–20 ms.\n\nSay 'make a 3D paper airplane' and it",
+      "summary": "I tried the no-Blender route for 3D parts that 向阳乔木 just shipped, and the repo checks out: one command — `npx skills add joeseesun/qiaomu-3d` — installs a skill that bundles the Forma engine and builds a watertight model in 1–20 ms.\n\nSay 'make a 3D paper airplane' and it",
+      "hook": "具名可装 · qiaomu-3d",
+      "category": "AI技能",
+      "url": "https://x.com/shanke9527/status/2129236082969424038",
+      "updated_at": "2026-12-05T15:26:56.000Z",
+      "published_at": "2026-12-05T15:26:56.000Z",
+      "author": "shanke9527",
+      "source": "X Post",
+      "x_url": "https://x.com/shanke9527/status/2129236082969424038",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "qiaomu-3d",
+      "install": "npx skills add joeseesun/qiaomu-3d",
+      "repo": "joeseesun/qiaomu-3d",
+      "github_url": "https://github.com/joeseesun/qiaomu-3d"
+    },
+    {
+      "id": "2129220769037324558",
+      "name": "agent-skills",
+      "title": "登录老出 bug、权限没设对，还在让 Cursor 凭印象写？\nSupabase 官方技能包就是来堵这些坑的：装进 Cursor，它会按官方规则帮你做登录、数据库和权限。\n\n怎么装：\n1. 打开 github. com/supabase/agent-skills\n2. 在项目目录跑：`npx skills add supabase/agent-skills`\n3.",
+      "summary": "登录老出 bug、权限没设对，还在让 Cursor 凭印象写？\nSupabase 官方技能包就是来堵这些坑的：装进 Cursor，它会按官方规则帮你做登录、数据库和权限。\n\n怎么装：\n1. 打开 github. com/supabase/agent-skills\n2. 在项目目录跑：`npx skills add supabase/agent-skills`\n3.",
+      "hook": "具名可装 · agent-skills",
+      "category": "AI技能",
+      "url": "https://x.com/LaoJiuCaiAlpha/status/2129220769037324558",
+      "updated_at": "2026-12-05T14:26:05.000Z",
+      "published_at": "2026-12-05T14:26:05.000Z",
+      "author": "LaoJiuCaiAlpha",
+      "source": "X Post",
+      "x_url": "https://x.com/LaoJiuCaiAlpha/status/2129220769037324558",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "agent-skills",
+      "install": "npx skills add supabase/agent-skills",
+      "repo": "supabase/agent-skills",
+      "github_url": "https://github.com/supabase/agent-skills"
+    },
+    {
+      "id": "2129200950577676470",
+      "name": "motion3d-skills",
+      "title": "Built this 20s 1080p60 launch reel with Claude Code + our open-source MIT skill pack — live 60fps Three.js/WebGL2 blueprints + deterministic HTML-to-MP4 video skills (zero API key, zero cloud render bills).\n\nnpx skills add maomyu/motion3d-skills\nclaude mcp add motion3d -- npx -y https://t.co/uxoSfMG8J1",
+      "summary": "Built this 20s 1080p60 launch reel with Claude Code + our open-source MIT skill pack — live 60fps Three.js/WebGL2 blueprints + deterministic HTML-to-MP4 video skills (zero API key, zero cloud render bills).\n\nnpx skills add maomyu/motion3d-skills\nclaude mcp add motion3d -- npx -y https://t.co/uxoSfMG8J1",
+      "hook": "具名可装 · motion3d-skills",
+      "category": "AI技能",
+      "url": "https://x.com/maoyuzala/status/2129200950577676470",
+      "updated_at": "2026-12-05T13:07:19.000Z",
+      "published_at": "2026-12-05T13:07:19.000Z",
+      "author": "maoyuzala",
+      "source": "X Post",
+      "x_url": "https://x.com/maoyuzala/status/2129200950577676470",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "motion3d-skills",
+      "install": "npx skills add maomyu/motion3d-skills",
+      "repo": "maomyu/motion3d-skills",
+      "github_url": "https://github.com/maomyu/motion3d-skills"
+    },
+    {
+      "id": "2129182170761629815",
+      "name": "writing-plans",
+      "title": "AI 写的计划只有“搭建页面、完善功能、测试上线”，看着都对，真交给另一个会话执行，往往还是得从头猜。\n\nobra/superpowers 的 writing-plans，适合把已经确认的需求拆成可检查的实施任务。重点是明确文件、接口和验收，不是把待办清单写得更长。\n\n单项安装到 Codex（Skills CLI 需 Node.js 22.20+）：\nnpx skills add obra/superpowers --skill writing-plans -g -a codex\n\n验证：\nnpx skills list -g -a codex\n\n新开会话后调用。先读 SKILL.md、附带文件和脚本权限；单独装它不等于整个 Superpowers 工作流都安装好了，遇到依赖技能缺失先检查，别假装已经启用。\n\n模板：\n“$writing-plans 根据已确认的需求，为本地读书清单增加 CSV 导出写实施计划。先查现有代码和测试入口。列出修改路径、字段顺序、编码选择和每步验收命令，只写计划，不执行、不提交 Git、不加依赖。”\n\n练习可以只做一件事：导出标题、作者、阅读状态。要求计划覆盖空清单、标题含逗号、字段含双引号，以及中文内容。‘实现 CSV’四个字，远不如这几个输入能把问题讲清楚。\n\n我会拿计划问自己：换一个没看过聊天记录的人，知道该改哪、怎么确认做对了吗？如果还有‘适当处理边界情况’，就让它把具体边界补出来。\n\n还要区分预期结果和实际结果。计划写“测试应通过”，只是验收目标；没有跑命令，就不能写“已通过”。项目里没有对应测试命令，也要标成待确认，不能编一个看起来正规的命令。\n\n技能免费可获取，模型和执行环境可能收费。本帖是文档整理和练习建议，没有真实安装录屏，也不是项目实施完成报告。\n\n#Codex #Skills #开发计划\n来源：\nhttps://t.co/bRhc2s3OLq\nhttps://t.co/vt37SDCVMw",
+      "summary": "AI 写的计划只有“搭建页面、完善功能、测试上线”，看着都对，真交给另一个会话执行，往往还是得从头猜。\n\nobra/superpowers 的 writing-plans，适合把已经确认的需求拆成可检查的实施任务。重点是明确文件、接口和验收，不是把待办清单写得更长。\n\n单项安装到 Codex（Skills CLI 需 Node.js 22.20+）：\nnpx skills add obra/superpowers --skill writing-plans -g -a codex\n\n验证：\nnpx skills list -g -a codex\n\n新开会话后调用。先读 SKILL.md、附带文件和脚本权限；单独装它不等于整个 Superpowers 工作流都安装好了，遇到依赖技能缺失先检查，别假装已经启用。\n\n模板：\n“$writing-plans 根据已确认的需求，为本地读书清单增加 CSV 导出写实施计划。先查现有代码和测试入口。列出修改路径、字段顺序、编码选择和每步验收命令，只写计划，不执行、不提交 Git、不加依赖。”\n\n练习可以只做一件事：导出标题、作者、阅读状态。要求计划覆盖空清单、标题含逗号、字段含双引号，以及中文内容。‘实现 CSV’四个字，远不如这几个输入能把问题讲清楚。\n\n我会拿计划问自己：换一个没看过聊天记录的人，知道该改哪、怎么确认做对了吗？如果还有‘适当处理边界情况’，就让它把具体边界补出来。\n\n还要区分预期结果和实际结果。计划写“测试应通过”，只是验收目标；没有跑命令，就不能写“已通过”。项目里没有对应测试命令，也要标成待确认，不能编一个看起来正规的命令。\n\n技能免费可获取，模型和执行环境可能收费。本帖是文档整理和练习建议，没有真实安装录屏，也不是项目实施完成报告。\n\n#Codex #Skills #开发计划\n来源：\nhttps://t.co/bRhc2s3OLq\nhttps://t.co/vt37SDCVMw",
+      "hook": "具名可装 · writing-plans",
+      "category": "AI技能",
+      "url": "https://x.com/huangcheng943/status/2129182170761629815",
+      "updated_at": "2026-12-05T11:52:42.000Z",
+      "published_at": "2026-12-05T11:52:42.000Z",
+      "author": "huangcheng943",
+      "source": "X Post",
+      "x_url": "https://x.com/huangcheng943/status/2129182170761629815",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "writing-plans",
+      "install": "npx skills add obra/superpowers --skill writing-plans",
+      "repo": "obra/superpowers",
+      "github_url": "https://github.com/obra/superpowers"
+    },
+    {
+      "id": "2129128184717468141",
+      "name": "openscreen-demo",
+      "title": "安装方式👇\n\nWindows：\n\"winget install --source msstore OpenScreen\"\n\nMac：\n\"brew install --cask openscreen\"\n\n还可以给 Codex、Claude Code 安装演示视频制作 Skill：\n\n\"npx skills add getopenscreen/openscreen --skill openscreen-demo -y\"\n\n不想敲命令的朋友，直接下载安装包即可：",
+      "summary": "安装方式👇\n\nWindows：\n\"winget install --source msstore OpenScreen\"\n\nMac：\n\"brew install --cask openscreen\"\n\n还可以给 Codex、Claude Code 安装演示视频制作 Skill：\n\n\"npx skills add getopenscreen/openscreen --skill openscreen-demo -y\"\n\n不想敲命令的朋友，直接下载安装包即可：",
+      "hook": "具名可装 · openscreen-demo",
+      "category": "AI技能",
+      "url": "https://x.com/AISignalLab7/status/2129128184717468141",
+      "updated_at": "2026-12-05T08:18:11.000Z",
+      "published_at": "2026-12-05T08:18:11.000Z",
+      "author": "AISignalLab7",
+      "source": "X Post",
+      "x_url": "https://x.com/AISignalLab7/status/2129128184717468141",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "openscreen-demo",
+      "install": "npx skills add getopenscreen/openscreen --skill openscreen-demo",
+      "repo": "getopenscreen/openscreen",
+      "github_url": "https://github.com/getopenscreen/openscreen"
+    },
+    {
+      "id": "2129124339769643038",
+      "name": "hyperframes",
+      "title": "holyyyyy sh*t, Claude Code can make full videos 🤯\n\nHyperFrames by HeyGen: your AI agent writes HTML, it renders MP4.\n\nanimations, captions, transitions, motion graphics. all by prompt.\n\n95.9k stars. free. one command:\nnpx skills add heygen-com/hyperframes\n\nare video editors https://t.co/fTXL7vH6NE",
+      "summary": "holyyyyy sh*t, Claude Code can make full videos 🤯\n\nHyperFrames by HeyGen: your AI agent writes HTML, it renders MP4.\n\nanimations, captions, transitions, motion graphics. all by prompt.\n\n95.9k stars. free. one command:\nnpx skills add heygen-com/hyperframes\n\nare video editors https://t.co/fTXL7vH6NE",
+      "hook": "具名可装 · hyperframes",
+      "category": "AI技能",
+      "url": "https://x.com/SalimOnChain/status/2129124339769643038",
+      "updated_at": "2026-12-05T08:02:54.000Z",
+      "published_at": "2026-12-05T08:02:54.000Z",
+      "author": "SalimOnChain",
+      "source": "X Post",
+      "x_url": "https://x.com/SalimOnChain/status/2129124339769643038",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "hyperframes",
+      "install": "npx skills add heygen-com/hyperframes",
+      "repo": "heygen-com/hyperframes",
+      "github_url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "id": "2129119759044337863",
+      "name": "opencli",
+      "title": "抖音官方 CLI 上线不到一天就被下掉，靠平台赏饭吃的工具，说没就没。但让 AI 帮你操作各个平台这件事，有个不看平台脸色的解法\n\nOpenCLI，GitHub 上 3.1 万星的开源项目。它干的事是把网站变成命令行，再接上你自己已登录的 Chrome，让 AI Agent 直接用你的登录态去操作：查、发、回复，都能干\n\n覆盖的平台很广：小红书、抖音、B 站的搜索、发布、回复都有现成适配，X、知乎、公众号、Reddit、HackerNews 也在列。没有现成适配的网站也不怕，它还有通用的浏览器操作能力，导航、点击、填表、抓取一条龙，可以让 AI 现场学\n\n装起来就三步：\n1. 装本体：Mac 和 Windows 有现成的 App，或者用命令 npm install -g @jackwener/opencli，需要 Node 20 以上\n2. 给 Chrome 装上它的 Browser Bridge 扩展，跑一次 opencli doctor 确认连通\n3. 把技能装进你的 AI 工具：npx skills add jackwener/opencli，之后直接用中文交代任务就行\n\n提醒一句：它用的就是你自己的登录态，等于你的账号本人在操作。拿主力账号高频自动化之前，先想清楚平台风控这一关，小号先试更稳妥\n\nhttps://t.co/tcdLuCRj3m",
+      "summary": "抖音官方 CLI 上线不到一天就被下掉，靠平台赏饭吃的工具，说没就没。但让 AI 帮你操作各个平台这件事，有个不看平台脸色的解法\n\nOpenCLI，GitHub 上 3.1 万星的开源项目。它干的事是把网站变成命令行，再接上你自己已登录的 Chrome，让 AI Agent 直接用你的登录态去操作：查、发、回复，都能干\n\n覆盖的平台很广：小红书、抖音、B 站的搜索、发布、回复都有现成适配，X、知乎、公众号、Reddit、HackerNews 也在列。没有现成适配的网站也不怕，它还有通用的浏览器操作能力，导航、点击、填表、抓取一条龙，可以让 AI 现场学\n\n装起来就三步：\n1. 装本体：Mac 和 Windows 有现成的 App，或者用命令 npm install -g @jackwener/opencli，需要 Node 20 以上\n2. 给 Chrome 装上它的 Browser Bridge 扩展，跑一次 opencli doctor 确认连通\n3. 把技能装进你的 AI 工具：npx skills add jackwener/opencli，之后直接用中文交代任务就行\n\n提醒一句：它用的就是你自己的登录态，等于你的账号本人在操作。拿主力账号高频自动化之前，先想清楚平台风控这一关，小号先试更稳妥\n\nhttps://t.co/tcdLuCRj3m",
+      "hook": "具名可装 · opencli",
+      "category": "AI技能",
+      "url": "https://x.com/milesfroqx/status/2129119759044337863",
+      "updated_at": "2026-12-05T07:44:42.000Z",
+      "published_at": "2026-12-05T07:44:42.000Z",
+      "author": "milesfroqx",
+      "source": "X Post",
+      "x_url": "https://x.com/milesfroqx/status/2129119759044337863",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "opencli",
+      "install": "npx skills add jackwener/opencli",
+      "repo": "jackwener/opencli",
+      "github_url": "https://github.com/jackwener/opencli"
+    },
+    {
+      "id": "2129109225116958916",
+      "name": "skills",
+      "title": "先说清楚：乱下技能包，和装官方验过的 Skills，不是一回事。\n\nNVIDIA 把 CUDA、机器人、仿真、RAG 这些 SKILL.md 做成官方仓，进 Cursor 一行命令就能装，还带签名和扫描。\n\n怎么装：\n1. 打开 https://t.co/YfcZ5T85s3\n2. Cursor：`npx skills add nvidia/skills --agent cursor`\n3. https://t.co/SkkN2pGM1w",
+      "summary": "先说清楚：乱下技能包，和装官方验过的 Skills，不是一回事。\n\nNVIDIA 把 CUDA、机器人、仿真、RAG 这些 SKILL.md 做成官方仓，进 Cursor 一行命令就能装，还带签名和扫描。\n\n怎么装：\n1. 打开 https://t.co/YfcZ5T85s3\n2. Cursor：`npx skills add nvidia/skills --agent cursor`\n3. https://t.co/SkkN2pGM1w",
+      "hook": "具名可装 · skills",
+      "category": "AI技能",
+      "url": "https://x.com/LaoJiuCaiAlpha/status/2129109225116958916",
+      "updated_at": "2026-12-05T07:02:50.000Z",
+      "published_at": "2026-12-05T07:02:50.000Z",
+      "author": "LaoJiuCaiAlpha",
+      "source": "X Post",
+      "x_url": "https://x.com/LaoJiuCaiAlpha/status/2129109225116958916",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "skills",
+      "install": "npx skills add nvidia/skills",
+      "repo": "nvidia/skills",
+      "github_url": "https://github.com/nvidia/skills"
+    },
+    {
+      "id": "2129093411936383110",
+      "name": "nature-skills",
+      "title": "3️⃣ Nature Skills：按Nature论文标准写的skill合集\n约25个，比如nature-figure科研绘图、论文润色、文献搜索、引用，另有网页版https://t.co/c8w33Ro97h。\n① 安装：\nnpx skills add Yuan1z0825/nature-skills --list\nnpx skills add Yuan1z0825/nature-skills --global --agent codex --skill '*'",
+      "summary": "3️⃣ Nature Skills：按Nature论文标准写的skill合集\n约25个，比如nature-figure科研绘图、论文润色、文献搜索、引用，另有网页版https://t.co/c8w33Ro97h。\n① 安装：\nnpx skills add Yuan1z0825/nature-skills --list\nnpx skills add Yuan1z0825/nature-skills --global --agent codex --skill '*'",
+      "hook": "具名可装 · nature-skills",
+      "category": "AI技能",
+      "url": "https://x.com/vic_ai_ade/status/2129093411936383110",
+      "updated_at": "2026-12-05T06:00:00.000Z",
+      "published_at": "2026-12-05T06:00:00.000Z",
+      "author": "vic_ai_ade",
+      "source": "X Post",
+      "x_url": "https://x.com/vic_ai_ade/status/2129093411936383110",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "nature-skills",
+      "install": "npx skills add Yuan1z0825/nature-skills",
+      "repo": "Yuan1z0825/nature-skills",
+      "github_url": "https://github.com/Yuan1z0825/nature-skills"
+    },
+    {
+      "id": "2129093411416244321",
+      "name": "scientific-agent-skills",
+      "title": "2️⃣ Scientific Agent Skills：约170个科学领域skill\nK-Dense出品，前身是Claude Scientific Skills，涵盖生物信息、化学、数据分析等，任何支持Agent Skills标准的agent都能用，有对应的arXiv论文。\n① 安装：\nnpx skills add K-Dense-AI/scientific-agent-skills\n② 或：\ngh skill install",
+      "summary": "2️⃣ Scientific Agent Skills：约170个科学领域skill\nK-Dense出品，前身是Claude Scientific Skills，涵盖生物信息、化学、数据分析等，任何支持Agent Skills标准的agent都能用，有对应的arXiv论文。\n① 安装：\nnpx skills add K-Dense-AI/scientific-agent-skills\n② 或：\ngh skill install",
+      "hook": "具名可装 · scientific-agent-skills",
+      "category": "AI技能",
+      "url": "https://x.com/vic_ai_ade/status/2129093411416244321",
+      "updated_at": "2026-12-05T06:00:00.000Z",
+      "published_at": "2026-12-05T06:00:00.000Z",
+      "author": "vic_ai_ade",
+      "source": "X Post",
+      "x_url": "https://x.com/vic_ai_ade/status/2129093411416244321",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "scientific-agent-skills",
+      "install": "npx skills add K-Dense-AI/scientific-agent-skills",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "github_url": "https://github.com/K-Dense-AI/scientific-agent-skills"
+    },
+    {
+      "id": "2129061966484263056",
+      "name": "awesome-gamedev-agent-skills",
+      "title": "有人整理了 20 个「丢给 Claude Code / Codex / Antigravity 做游戏」的开源仓库。这是创作者汇编清单，不是 Claude 或谷歌今天发了 20 个官方游戏套件，更不是把链接贴进去就会自动做出完整 3A。\n\n我按仓库 README / GitHub 实时信息拆成五类。Star 以今天 API 为准写「目前约」。许可证各不相同；引擎 MCP 还要本机先有对应编辑器，Skill 包本身装不上 Unity / Unreal / Godot / Blender 本体。\n\n一、游戏开发 Skill / 工作台\n1) Claude Code Game Studios（MIT，目前约 4.2 万⭐）\n49 个岗位 Agent + 75 套流程 Skill。安装是 clone 仓库后在含 `CLAUDE.md` 的根目录开 `claude`，再 `/start` 或 `/prototype`，不是 `npx skills add`。\nhttps://t.co/MTVpfFkNWc\n\n2) Awesome GameDev Agent Skills（Apache-2.0，约 1.3 万⭐）\n79 个跨引擎 Skill + 路由器，覆盖 Godot / Unity / Unreal / three.js / Phaser 等，README 写明在真实引擎版本上核对过。\n```bash\nnpx skills add gamedev-skills/awesome-gamedev-agent-skills\n```\n技能很多时，官方建议只装 router + 你用的引擎包，避免描述被截断。\nhttps://t.co/QVCEr0S22z\n\n3) Godogen（MIT，约 7500⭐）\n面向 Claude Code / Codex / Antigravity 的游戏技能包；引擎与本地资产依赖由 Agent 按需装，图像等付费生成要自备 `OPENAI_API_KEY` 等。\n```bash\nnpx skills add htdt/godogen\n```\nhttps://t.co/XJSjzz9629\n\n4) OhMyGame（Apache-2.0，约 5300⭐）\n一人游戏工作室桌面端（目前提供 Apple silicon Mac 与 Windows x64 安装包），自带画布 / 试玩 / 发网页；不内置模型，接你自己的 Agent 或 API Key（BYOK）。这是独立 App，不是 Skill 包。\nhttps://t.co/kG0SEoRK70\n\n5) Three.js Game Skills（MIT，约 3400⭐）\n10 套网页 3D 游戏 Skill；核心流程可不靠付费 Key，3D/图/音频生成才要 Tripo / Gemini / ElevenLabs 等。\n```bash\nnpx skills add majidmanzarpour/threejs-game-skills --skill '*' -a claude-code -g -y\n```\n把 `claude-code` 换成 `codex` 或 `antigravity` 即可。\nhttps://t.co/chg2xcaysV\n\n6) DSH Game Studio（MIT，约 1100⭐）\n仓库在 ZSeven-W。可进 DeepSeek Harness，也可给 Codex / Claude Code / Antigravity 做独立 MCP 插件；AI 换皮等要图像凭证。网页导出有文档，热帖写的「4MB 微信小游戏」以仓库/INSTALL 为准，不要默认当成无限制一键上架。\n```bash\ngit clone https://t.co/B7wn9GDHpj\ncd dsh-game-studio && npm install\nnpm run setup:claude   # 或 setup / setup:agy / setup:all\n```\nhttps://t.co/YQgF85jx33\n\n二、引擎与建模 MCP（桥接，不是引擎本体）\n7) MCP for Blender（GPL-3.0，约 3.7 万⭐）\n社区插件，README 写明与 Blender 基金会无关。一键脚本会装 uv、配置多款 MCP 客户端并启用 Blender 插件：\n```bash\ncurl -LsSf https://t.co/vOUxJAJdd1 | sh\n```\nhttps://t.co/ilFWJ1FoME\n\n8) Unity MCP（MIT，约 1.6 万⭐）\n官方 README 写的是 48 个 MCP 工具入口（不是热帖里的 50）。需要 Unity 2021.3 LTS–6.x，用 Package Manager 加 git URL 后再 Configure。\nhttps://t.co/GQNvotyUMc\n\n9) Godot AI（MIT，约 3900⭐）\nGodot 4.7+ 编辑器 MCP：46 个工具、120+ 操作。先装 uv，再从 AssetLib/Release 装插件并在码头里 Configure 客户端。\nhttps://t.co/fw2RIJbVff\n\n10) Unreal Engine Skills for Claude Code（MIT，约 2100⭐）\nEpicGames 组织开源。经 MCP 暴露 30+ 官方 toolset；前提是 Unreal Editor 已启用 ModelContextProtocol + AllToolsets，且编辑器在跑。Claude Code：\n```text\n/plugin install unreal-engine-skills-for-claude-code@claude-plugins-official\n```\nhttps://t.co/5PB94Xs22B\n\n三、引擎 / 物理 / 网页框架（给 AI 写代码的地基）\n11) Godot（MIT，约 12.1 万⭐）— 开源 2D/3D 引擎，场景与脚本多为文本，方便 Agent 读改。\n12) three.js（MIT，约 12.0 万⭐）— 网页 3D 库。\n13) Phaser（MIT，约 4.1 万⭐）— HTML5 2D 框架。\n14) Rapier（Apache-2.0，约 6200⭐）— Rust 2D/3D 物理，可上网页 / Godot / Bevy。\n这四项都是装引擎或依赖本身，不是「贴链接就装进助手」。\n\n四、资产、特效与配乐\n15) TRELLIS.2（MIT，约 1.3 万⭐）\n微软开源的约 40 亿参数图生 3D；本地推理要按仓库装 CUDA 等环境，官方计时示例跑在 H100 上，不是浏览器里拖张图就出片。\nhttps://t.co/Bf41klOBjd\n\n16) Blender Skills（MIT，约 5900⭐）\n94 个 Blender 美术向 Skill，需配合 Blender MCP；安装是 clone 后拷到各助手的 skills 目录，仓库没写 `npx skills add`。\nhttps://t.co/XU0ulLbpYQ\n\n17) pixelfx（MIT，约 1.1 万⭐）\n244 种代码像素特效，可导出帧图；Claude Code 可用 marketplace 插件安装。\nhttps://t.co/h0mC80iYr3\n\n18) ACE-Step 1.5（MIT，约 1.6 万⭐）\n本地音乐生成；README 写基础模型可在不到 4GB 显存跑，也支持 Mac（MPS/MLX）；XL（4B DiT）要更高显存。可 `uv` + clone 本地装，或不想装机可去 https://t.co/lwIVyhBjzF（官方写免费、无需本机 GPU）。本地生成次数不另收费，不等于云端商用条款全免读。\nhttps://t.co/73cfBWUo4K\n\n五、自动试玩与二创\n19) Playwright（Apache-2.0，约 10.2 万⭐）\n微软开源的浏览器自动化，可让 Agent 开真浏览器点按、截图验收网页游戏；它是通用测试框架，不是游戏专用 Skill。\nhttps://t.co/pEueynGijZ\n\n20) Universal Modder（MIT，约 1.0 万⭐）\n把 Agent 指向你本机已有的 PC 游戏做 Mod；资源生成常要 fal 等 API Key，并依赖 Git / Python / ffmpeg，做 3D 转精灵还要 Blender。只用于你拥有的游戏，并遵守相应 ToS。\nhttps://t.co/2XxVtSsXOQ\n\n怎么选：先定引擎（Godot / Unity / Unreal / 纯网页），再装对应 MCP 或 Skill；美术配乐按需加 Blender / TRELLIS / ACE-Step；网页验收用 Playwright。不要一次塞满 20 个——助手的技能列表有长度上限，装太多反而更难选对。",
+      "summary": "有人整理了 20 个「丢给 Claude Code / Codex / Antigravity 做游戏」的开源仓库。这是创作者汇编清单，不是 Claude 或谷歌今天发了 20 个官方游戏套件，更不是把链接贴进去就会自动做出完整 3A。\n\n我按仓库 README / GitHub 实时信息拆成五类。Star 以今天 API 为准写「目前约」。许可证各不相同；引擎 MCP 还要本机先有对应编辑器，Skill 包本身装不上 Unity / Unreal / Godot / Blender 本体。\n\n一、游戏开发 Skill / 工作台\n1) Claude Code Game Studios（MIT，目前约 4.2 万⭐）\n49 个岗位 Agent + 75 套流程 Skill。安装是 clone 仓库后在含 `CLAUDE.md` 的根目录开 `claude`，再 `/start` 或 `/prototype`，不是 `npx skills add`。\nhttps://t.co/MTVpfFkNWc\n\n2) Awesome GameDev Agent Skills（Apache-2.0，约 1.3 万⭐）\n79 个跨引擎 Skill + 路由器，覆盖 Godot / Unity / Unreal / three.js / Phaser 等，README 写明在真实引擎版本上核对过。\n```bash\nnpx skills add gamedev-skills/awesome-gamedev-agent-skills\n```\n技能很多时，官方建议只装 router + 你用的引擎包，避免描述被截断。\nhttps://t.co/QVCEr0S22z\n\n3) Godogen（MIT，约 7500⭐）\n面向 Claude Code / Codex / Antigravity 的游戏技能包；引擎与本地资产依赖由 Agent 按需装，图像等付费生成要自备 `OPENAI_API_KEY` 等。\n```bash\nnpx skills add htdt/godogen\n```\nhttps://t.co/XJSjzz9629\n\n4) OhMyGame（Apache-2.0，约 5300⭐）\n一人游戏工作室桌面端（目前提供 Apple silicon Mac 与 Windows x64 安装包），自带画布 / 试玩 / 发网页；不内置模型，接你自己的 Agent 或 API Key（BYOK）。这是独立 App，不是 Skill 包。\nhttps://t.co/kG0SEoRK70\n\n5) Three.js Game Skills（MIT，约 3400⭐）\n10 套网页 3D 游戏 Skill；核心流程可不靠付费 Key，3D/图/音频生成才要 Tripo / Gemini / ElevenLabs 等。\n```bash\nnpx skills add majidmanzarpour/threejs-game-skills --skill '*' -a claude-code -g -y\n```\n把 `claude-code` 换成 `codex` 或 `antigravity` 即可。\nhttps://t.co/chg2xcaysV\n\n6) DSH Game Studio（MIT，约 1100⭐）\n仓库在 ZSeven-W。可进 DeepSeek Harness，也可给 Codex / Claude Code / Antigravity 做独立 MCP 插件；AI 换皮等要图像凭证。网页导出有文档，热帖写的「4MB 微信小游戏」以仓库/INSTALL 为准，不要默认当成无限制一键上架。\n```bash\ngit clone https://t.co/B7wn9GDHpj\ncd dsh-game-studio && npm install\nnpm run setup:claude   # 或 setup / setup:agy / setup:all\n```\nhttps://t.co/YQgF85jx33\n\n二、引擎与建模 MCP（桥接，不是引擎本体）\n7) MCP for Blender（GPL-3.0，约 3.7 万⭐）\n社区插件，README 写明与 Blender 基金会无关。一键脚本会装 uv、配置多款 MCP 客户端并启用 Blender 插件：\n```bash\ncurl -LsSf https://t.co/vOUxJAJdd1 | sh\n```\nhttps://t.co/ilFWJ1FoME\n\n8) Unity MCP（MIT，约 1.6 万⭐）\n官方 README 写的是 48 个 MCP 工具入口（不是热帖里的 50）。需要 Unity 2021.3 LTS–6.x，用 Package Manager 加 git URL 后再 Configure。\nhttps://t.co/GQNvotyUMc\n\n9) Godot AI（MIT，约 3900⭐）\nGodot 4.7+ 编辑器 MCP：46 个工具、120+ 操作。先装 uv，再从 AssetLib/Release 装插件并在码头里 Configure 客户端。\nhttps://t.co/fw2RIJbVff\n\n10) Unreal Engine Skills for Claude Code（MIT，约 2100⭐）\nEpicGames 组织开源。经 MCP 暴露 30+ 官方 toolset；前提是 Unreal Editor 已启用 ModelContextProtocol + AllToolsets，且编辑器在跑。Claude Code：\n```text\n/plugin install unreal-engine-skills-for-claude-code@claude-plugins-official\n```\nhttps://t.co/5PB94Xs22B\n\n三、引擎 / 物理 / 网页框架（给 AI 写代码的地基）\n11) Godot（MIT，约 12.1 万⭐）— 开源 2D/3D 引擎，场景与脚本多为文本，方便 Agent 读改。\n12) three.js（MIT，约 12.0 万⭐）— 网页 3D 库。\n13) Phaser（MIT，约 4.1 万⭐）— HTML5 2D 框架。\n14) Rapier（Apache-2.0，约 6200⭐）— Rust 2D/3D 物理，可上网页 / Godot / Bevy。\n这四项都是装引擎或依赖本身，不是「贴链接就装进助手」。\n\n四、资产、特效与配乐\n15) TRELLIS.2（MIT，约 1.3 万⭐）\n微软开源的约 40 亿参数图生 3D；本地推理要按仓库装 CUDA 等环境，官方计时示例跑在 H100 上，不是浏览器里拖张图就出片。\nhttps://t.co/Bf41klOBjd\n\n16) Blender Skills（MIT，约 5900⭐）\n94 个 Blender 美术向 Skill，需配合 Blender MCP；安装是 clone 后拷到各助手的 skills 目录，仓库没写 `npx skills add`。\nhttps://t.co/XU0ulLbpYQ\n\n17) pixelfx（MIT，约 1.1 万⭐）\n244 种代码像素特效，可导出帧图；Claude Code 可用 marketplace 插件安装。\nhttps://t.co/h0mC80iYr3\n\n18) ACE-Step 1.5（MIT，约 1.6 万⭐）\n本地音乐生成；README 写基础模型可在不到 4GB 显存跑，也支持 Mac（MPS/MLX）；XL（4B DiT）要更高显存。可 `uv` + clone 本地装，或不想装机可去 https://t.co/lwIVyhBjzF（官方写免费、无需本机 GPU）。本地生成次数不另收费，不等于云端商用条款全免读。\nhttps://t.co/73cfBWUo4K\n\n五、自动试玩与二创\n19) Playwright（Apache-2.0，约 10.2 万⭐）\n微软开源的浏览器自动化，可让 Agent 开真浏览器点按、截图验收网页游戏；它是通用测试框架，不是游戏专用 Skill。\nhttps://t.co/pEueynGijZ\n\n20) Universal Modder（MIT，约 1.0 万⭐）\n把 Agent 指向你本机已有的 PC 游戏做 Mod；资源生成常要 fal 等 API Key，并依赖 Git / Python / ffmpeg，做 3D 转精灵还要 Blender。只用于你拥有的游戏，并遵守相应 ToS。\nhttps://t.co/2XxVtSsXOQ\n\n怎么选：先定引擎（Godot / Unity / Unreal / 纯网页），再装对应 MCP 或 Skill；美术配乐按需加 Blender / TRELLIS / ACE-Step；网页验收用 Playwright。不要一次塞满 20 个——助手的技能列表有长度上限，装太多反而更难选对。",
+      "hook": "具名可装 · awesome-gamedev-agent-skills",
+      "category": "AI技能",
+      "url": "https://x.com/cyan02946497642/status/2129061966484263056",
+      "updated_at": "2026-12-05T03:55:03.000Z",
+      "published_at": "2026-12-05T03:55:03.000Z",
+      "author": "cyan02946497642",
+      "source": "X Post",
+      "x_url": "https://x.com/cyan02946497642/status/2129061966484263056",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "awesome-gamedev-agent-skills",
+      "install": "npx skills add gamedev-skills/awesome-gamedev-agent-skills",
+      "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+      "github_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills"
+    },
+    {
+      "id": "2128806936019918949",
+      "name": "find-skills",
+      "title": "@0xjackkk 这个技能在 Vercel 的 vercel-labs/skills 仓库里，官方安装是 `npx skills add vercel-labs/skills --skill find-skills`，目录站是 https://t.co/NyYq4dFHMd。它能帮 Agent 搜索和安装公开技能，不只是 Muse，Claude Code、Cursor",
+      "summary": "@0xjackkk 这个技能在 Vercel 的 vercel-labs/skills 仓库里，官方安装是 `npx skills add vercel-labs/skills --skill find-skills`，目录站是 https://t.co/NyYq4dFHMd。它能帮 Agent 搜索和安装公开技能，不只是 Muse，Claude Code、Cursor",
+      "hook": "具名可装 · find-skills",
+      "category": "AI技能",
+      "url": "https://x.com/wang263386/status/2128806936019918949",
+      "updated_at": "2026-12-04T11:01:39.000Z",
+      "published_at": "2026-12-04T11:01:39.000Z",
+      "author": "wang263386",
+      "source": "X Post",
+      "x_url": "https://x.com/wang263386/status/2128806936019918949",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "find-skills",
+      "install": "npx skills add vercel-labs/skills --skill find-skills",
+      "repo": "vercel-labs/skills",
+      "github_url": "https://github.com/vercel-labs/skills"
+    }
+  ]
+}
