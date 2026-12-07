@@ -33,12 +33,12 @@ BEFORE_TITLES = [
 ]
 
 CHANNEL_COUNTS = {
-    "ai": 396,
-    "world": 508,
-    "startup": 222,
+    "ai": 424,
+    "world": 534,
+    "startup": 258,
     "github": 60,
-    "papers": 1239,
-    "models": 131,
+    "papers": 1321,
+    "models": 132,
     "skills": 567,
 }
 
@@ -116,7 +116,7 @@ class SkillTitleTests(unittest.TestCase):
         for it in data["items"]:
             counts[it.get("channel") or "ai"] = counts.get(it.get("channel") or "ai", 0) + 1
         self.assertEqual(counts, CHANNEL_COUNTS)
-        self.assertEqual(data.get("item_count"), 3123)
+        self.assertEqual(data.get("item_count"), 3296)
         for ch in ("ai", "world", "startup"):
             for it in data["items"]:
                 if it.get("channel") == ch:
