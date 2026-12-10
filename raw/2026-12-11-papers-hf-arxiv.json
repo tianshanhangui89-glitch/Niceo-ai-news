@@ -1,0 +1,2143 @@
+{
+  "fetched_at": "2026-12-11T07:08:36.000+08:00",
+  "channel": "papers",
+  "data": [
+    {
+      "id": "hf-2611.40627",
+      "name": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
+      "title": "论文｜Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
+      "origin_title": "Palimpsest: Spatial Belief Improvement through Self-Evolving Agents",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Palimpsest: Spatial Belief Improvement through Self-Evolving Agents」。AI 摘要：An agent builds and revises an executable spatial world from video observations, improving spatial question answering and recovery of missing objects.",
+      "url": "https://arxiv.org/abs/2611.40627",
+      "arxiv_url": "https://arxiv.org/abs/2611.40627",
+      "updated_at": "2026-11-30T00:00:00.000Z",
+      "author": "Tianjun Gu, Shao Zeng, Ruixin Zhang, Chenghua Gong, Haoran Li, Haonan Wang",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2611.40627",
+      "arxiv_id": "2611.40627",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2611.40627",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.04135",
+      "name": "Behavioral Hijacking of World Models",
+      "title": "论文｜Behavioral Hijacking of World Models",
+      "origin_title": "Behavioral Hijacking of World Models",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Behavioral Hijacking of World Models」。AI 摘要：A two-stage semantic-pixel adversarial attack can hijack video-generative world models into attacker-specified behaviors by perturbing only the initial observation, achieving high targeted success in robotic manipulation and gaming benchmarks.",
+      "url": "https://arxiv.org/abs/2612.04135",
+      "arxiv_url": "https://arxiv.org/abs/2612.04135",
+      "updated_at": "2026-12-02T00:00:00.000Z",
+      "author": "Shaoyang Zhang, Haoran Dai, Zhixin Liu, Boming Zhang, Binghui Wang, Nuno Vasconcelos",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.04135",
+      "arxiv_id": "2612.04135",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.04135",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.14093",
+      "name": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+      "title": "论文｜Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+      "origin_title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Living, Governed Agent Memory in PostgreSQL (post-graph-rag) - Continuous-Time Decaying Signals, Concept Overlays, and Self-Auditing Ontologies」。AI 摘要：Long-lived agent memory fails after indexing, not only during retrieval: sources go stale or get retracted, shared entities bridge conflicting eras, flat entity graphs lose thematic structure, and schemas drift unchecked. Destructive overwrites erase historical recall, while SQL DELETE breaks least-privilege audit databases. post-graph-rag (v1.23-v1.27) adds three strictly additive lifecycle layer",
+      "url": "https://arxiv.org/abs/2612.14093",
+      "arxiv_url": "https://arxiv.org/abs/2612.14093",
+      "updated_at": "2026-12-08T00:00:00.000Z",
+      "author": "Chandan Rajah",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.14093",
+      "arxiv_id": "2612.14093",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.14093",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.12407",
+      "name": "Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models",
+      "title": "论文｜Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models",
+      "origin_title": "Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models」。AI 摘要：Relevance scores separate sound from unsound arguments better than output probabilities in most instruction-tuned large language models, with the advantage largest for smaller models and overlap increasing with model size.",
+      "url": "https://arxiv.org/abs/2612.12407",
+      "arxiv_url": "https://arxiv.org/abs/2612.12407",
+      "updated_at": "2026-12-08T00:00:00.000Z",
+      "author": "Germans Savcisens, Branden Fitelson, Tina Eliassi-Rad",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.12407",
+      "arxiv_id": "2612.12407",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.12407",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.08438",
+      "name": "GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion",
+      "title": "论文｜GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion",
+      "origin_title": "GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion」。AI 摘要：A geometry-aware refinement method for sparse-view 3D Gaussian splatting uses a geometric foundation model’s latent space and warped training views to reduce artifacts and improve rendering fidelity.",
+      "url": "https://arxiv.org/abs/2612.08438",
+      "arxiv_url": "https://arxiv.org/abs/2612.08438",
+      "updated_at": "2026-12-08T00:00:00.000Z",
+      "author": "Tanushree Banerjee, Inbum Park, Pranav Asthana, Abhinav Shrivastava, Matthias Zwicker",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.08438",
+      "arxiv_id": "2612.08438",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.08438",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.14001",
+      "name": "Rare but Sufficient: Extremely Sparse Native Supports in Frozen Vision Representations",
+      "title": "论文｜Rare but Sufficient: Extremely Sparse Native Supports in Frozen Vision Representations",
+      "origin_title": "Rare but Sufficient: Extremely Sparse Native Supports in Frozen Vision Representations",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Rare but Sufficient: Extremely Sparse Native Supports in Frozen Vision Representations」。AI 摘要：Frozen vision foundation models provide dense representations for downstream segmentation, yet these representations are typically used in full. Random-subset analyses reveal diffuse redundancy but leave open whether rare native supports can sustain strong performance at extreme sparsity. We define a support as a fixed dataset-level subset of the original spatial feature maps, physically remove al",
+      "url": "https://arxiv.org/abs/2612.14001",
+      "arxiv_url": "https://arxiv.org/abs/2612.14001",
+      "updated_at": "2026-12-08T00:00:00.000Z",
+      "author": "Anghong Du, Junkai Liu, Le Zhang",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.14001",
+      "arxiv_id": "2612.14001",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.14001",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.14050",
+      "name": "GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion",
+      "title": "论文｜GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion",
+      "origin_title": "GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「GroupMedSAM: Lightweight Text-Guided Medical Image Segmentation via Group Fusion」。AI 摘要：Foundation models such as SAM and MedSAM have exhibited strong out-of-distribution generalization for medical image segmentation; however, their reliance on geometric prompts limits their ability to resolve nested anatomical ambiguities (e.g., discriminating the left ventricle from the surrounding myocardium). Recent text-guided models, including BiomedParse and SAM3, alleviate this limitation but",
+      "url": "https://arxiv.org/abs/2612.14050",
+      "arxiv_url": "https://arxiv.org/abs/2612.14050",
+      "updated_at": "2026-12-08T00:00:00.000Z",
+      "author": "Anghong Du, Nay Aung, Theodoros N. Arvanitis, Colin Watts, Jonathan N. Townend, Richard P. Steeds",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.14050",
+      "arxiv_id": "2612.14050",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.14050",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2611.41556",
+      "name": "Spanner: a Weights-Only Lineage Distance for LLMs Across Architectures and Tokenizers",
+      "title": "论文｜Spanner: a Weights-Only Lineage Distance for LLMs Across Architectures and Tokenizers",
+      "origin_title": "Spanner: a Weights-Only Lineage Distance for LLMs Across Architectures and Tokenizers",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Spanner: a Weights-Only Lineage Distance for LLMs Across Architectures and Tokenizers」。AI 摘要：Open LLMs are heavily remixed, so their lineages are difficult to trace. Existing weight-based model lineage measurements are restricted to models of the same size or tokenizers or do not properly handle model symmetries. Output-based lineage measurements cannot distinguish weight descent from distillation. We introduce Spanner (D), a weights-only pseudometric that projects attention and MLP invar",
+      "url": "https://arxiv.org/abs/2611.41556",
+      "arxiv_url": "https://arxiv.org/abs/2611.41556",
+      "updated_at": "2026-11-30T00:00:00.000Z",
+      "author": "Matthew Ritch",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2611.41556",
+      "arxiv_id": "2611.41556",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2611.41556",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.11711",
+      "name": "Action Decision Models for Computer Use",
+      "title": "论文｜Action Decision Models for Computer Use",
+      "origin_title": "Action Decision Models for Computer Use",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Action Decision Models for Computer Use」。AI 摘要：Action Decision Models learn reusable action preferences from privileged teacher lookahead to improve computer-use task success and support test-time scaling and actor learning.",
+      "url": "https://arxiv.org/abs/2612.11711",
+      "arxiv_url": "https://arxiv.org/abs/2612.11711",
+      "updated_at": "2026-12-07T00:00:00.000Z",
+      "author": "Zixian Ma, Piotr Teterwak, David An, Jiayuan Yan, Qijia He, Xunmei Liu",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.11711",
+      "arxiv_id": "2612.11711",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.11711",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.11940",
+      "name": "Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?",
+      "title": "论文｜Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?",
+      "origin_title": "Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Mind the Floor: How Much of a Temporal Video Benchmark Needs No Video?」。AI 摘要：Temporal video grounding benchmarks largely reward annotation length and boundary spacing rather than video content, enabling frame-free predictors to match or exceed video LLMs and causing label re-annotations to reorder model rankings.",
+      "url": "https://arxiv.org/abs/2612.11940",
+      "arxiv_url": "https://arxiv.org/abs/2612.11940",
+      "updated_at": "2026-12-07T00:00:00.000Z",
+      "author": "Monish Soundar Raj",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.11940",
+      "arxiv_id": "2612.11940",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.11940",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.14961",
+      "name": "AnomCraft: A Data Pipeline and Benchmark for Mask-Free Reference-Guided Anomaly Generation",
+      "title": "论文｜AnomCraft: A Data Pipeline and Benchmark for Mask-Free Reference-Guided Anomaly Generation",
+      "origin_title": "AnomCraft: A Data Pipeline and Benchmark for Mask-Free Reference-Guided Anomaly Generation",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「AnomCraft: A Data Pipeline and Benchmark for Mask-Free Reference-Guided Anomaly Generation」。AI 摘要：Industrial anomaly generation aims to alleviate the scarcity of defective training samples in visual inspection. However, existing methods often rely on defect-specific learning, textual conditioning, or predefined target masks, limiting their ability to accommodate new types of defects and support rich spatial variations. In this paper, we introduce AnomCraft, a unified data pipeline and benchmar",
+      "url": "https://arxiv.org/abs/2612.14961",
+      "arxiv_url": "https://arxiv.org/abs/2612.14961",
+      "updated_at": "2026-12-09T00:00:00.000Z",
+      "author": "Yuanzhi Wang, Ruiqi Li, Shangquan Sun, Xu He, Tianwei Zhang, MingXuan Weng",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.14961",
+      "arxiv_id": "2612.14961",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.14961",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.13385",
+      "name": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+      "title": "论文｜Scaling Looped Language Models: Regularization and Efficiency in Depth",
+      "origin_title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Scaling Looped Language Models: Regularization and Efficiency in Depth」。AI 摘要：Looped language models execute a block of layers more than once with shared weights, which adds computational depth without adding parameters. Controlled studies have so far stopped at tens of billions of parameters. We scale looping to a 700B-parameter mixture-of-experts (MoE) language model built on the HySparse2 architecture: we add a second pass over a 22-layer block of its self-decoder, fine-",
+      "url": "https://arxiv.org/abs/2612.13385",
+      "arxiv_url": "https://arxiv.org/abs/2612.13385",
+      "updated_at": "2026-12-08T00:00:00.000Z",
+      "author": "Boyi Zeng, Jianyu Wei, Bo Yang, Zekang Li, Shijie Cao, Zhouhan Lin",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.13385",
+      "arxiv_id": "2612.13385",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.13385",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.14607",
+      "name": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "title": "论文｜SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "origin_title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation」。AI 摘要：SpatialRT decouples physics from rendering to enable massive concurrent photorealistic embodied simulation, accelerating reinforcement learning, imitation, and world-action model training with zero-shot transfer to Unreal Engine.",
+      "url": "https://arxiv.org/abs/2612.14607",
+      "arxiv_url": "https://arxiv.org/abs/2612.14607",
+      "updated_at": "2026-12-09T00:00:00.000Z",
+      "author": "Xukun Qin, Pingrui Zhang, Haotian Wang, Xianqiang Gao, Zhongrui You, Junli Liu",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.14607",
+      "arxiv_id": "2612.14607",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.14607",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2611.37825",
+      "name": "Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators",
+      "title": "论文｜Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators",
+      "origin_title": "Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Edit the Shoot, Not the Shot: Aesthetic Portrait Reshooting with Video Action Simulators」。AI 摘要：SimShoot improves portrait aesthetics by using a vision-language planner to propose one photographic action at a time, a video diffusion simulator to generate gradual transitions, and a vision-language selector to choose or reject frames in a closed loop.",
+      "url": "https://arxiv.org/abs/2611.37825",
+      "arxiv_url": "https://arxiv.org/abs/2611.37825",
+      "updated_at": "2026-11-27T00:00:00.000Z",
+      "author": "Shen Ou-Yang, Dong Chen, Xianhui Lin, Xiaoming Li",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2611.37825",
+      "arxiv_id": "2611.37825",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2611.37825",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2611.37830",
+      "name": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
+      "title": "论文｜Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
+      "origin_title": "Metric-VLA: Closing the Loop Between 3D Object Pose and Action",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Metric-VLA: Closing the Loop Between 3D Object Pose and Action」。AI 摘要：Metric-VLA closes the loop between 3D object pose and action by converting metric instructions into a goal pose, tracking object motion, and feeding current and residual pose to an action expert, achieving large gains on simulated and real robot benchmarks.",
+      "url": "https://arxiv.org/abs/2611.37830",
+      "arxiv_url": "https://arxiv.org/abs/2611.37830",
+      "updated_at": "2026-11-27T00:00:00.000Z",
+      "author": "Weihang Li, Junwen Huang, Muayad Chalabi, Yuan Feng, Yuming Li, Junsheng Ding",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2611.37830",
+      "arxiv_id": "2611.37830",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2611.37830",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.14592",
+      "name": "ReDefiNER: Rule-Defined Named Entity Recognition",
+      "title": "论文｜ReDefiNER: Rule-Defined Named Entity Recognition",
+      "origin_title": "ReDefiNER: Rule-Defined Named Entity Recognition",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「ReDefiNER: Rule-Defined Named Entity Recognition」。AI 摘要：In real-world entity extraction, the entity types, the span boundaries and the way overlapping types are resolved differ from one application to another, and they keep changing as the requirements change. In this work, we present ReDefiNER, a 0.8B-parameter non-generative model which extracts and labels exact character spans as per a plain-English rulebook consisting of entity types with one-line ",
+      "url": "https://arxiv.org/abs/2612.14592",
+      "arxiv_url": "https://arxiv.org/abs/2612.14592",
+      "updated_at": "2026-12-09T00:00:00.000Z",
+      "author": "Cibe Hariharan Kumaresan, Sethuraman T A",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.14592",
+      "arxiv_id": "2612.14592",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.14592",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2611.37241",
+      "name": "Scene-Graph Steering for Video Diffusion Models",
+      "title": "论文｜Scene-Graph Steering for Video Diffusion Models",
+      "origin_title": "Scene-Graph Steering for Video Diffusion Models",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Scene-Graph Steering for Video Diffusion Models」。AI 摘要：GraphSteer guides text-to-video diffusion generation using scene graphs and cross-attention-based scoring to satisfy multiple object relations without predefined layouts, improving multi-relation accuracy and transferring zero-shot across video generation architectures.",
+      "url": "https://arxiv.org/abs/2611.37241",
+      "arxiv_url": "https://arxiv.org/abs/2611.37241",
+      "updated_at": "2026-11-27T00:00:00.000Z",
+      "author": "Leonardo Stoppani, Donald Shenaj, Davide Bacciu",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2611.37241",
+      "arxiv_id": "2611.37241",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2611.37241",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.09279",
+      "name": "Fisher-Weighted Riemannian Model Merging for Orthogonal Finetuning",
+      "title": "论文｜Fisher-Weighted Riemannian Model Merging for Orthogonal Finetuning",
+      "origin_title": "Fisher-Weighted Riemannian Model Merging for Orthogonal Finetuning",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Fisher-Weighted Riemannian Model Merging for Orthogonal Finetuning」。AI 摘要：Model merging combines several finetuned experts into a single set of weights, but most merging methods assume a Euclidean weight space. In Orthogonal Finetuning (OFT), adapters lie on the Riemannian manifold SO(n), calling for the need of geometrically principled merging methods that give a full geometric treatment to tasks. In this work, we generalize a framework that allows for deriving well-kn",
+      "url": "https://arxiv.org/abs/2612.09279",
+      "arxiv_url": "https://arxiv.org/abs/2612.09279",
+      "updated_at": "2026-12-06T00:00:00.000Z",
+      "author": "Eduardo Terrés-Caballero, Alejandro García-Castellanos",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.09279",
+      "arxiv_id": "2612.09279",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.09279",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.15336",
+      "name": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+      "title": "论文｜Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+      "origin_title": "Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Rethinking Calibration for Vision-Language Model Weight Pruning: Source Selection, Stream Design, and Module-Specific Sensitivity」。AI 摘要：Weight pruning for vision-language models benefits from treating calibration data as an optimization dimension, where module-specific calibration choices exploit cross-modal heterogeneity to improve compressed model quality.",
+      "url": "https://arxiv.org/abs/2612.15336",
+      "arxiv_url": "https://arxiv.org/abs/2612.15336",
+      "updated_at": "2026-12-09T00:00:00.000Z",
+      "author": "Hanyun Cui, Fansen Meng, Yuan Meng, Yufeng Yao, Kangye Ji, Zhi Wang",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.15336",
+      "arxiv_id": "2612.15336",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15336",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.14481",
+      "name": "Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion",
+      "title": "论文｜Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion",
+      "origin_title": "Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Text-to-Image Diffusion Distillation with Conditional Attraction and Marginal Repulsion」。AI 摘要：Conditional Attraction and Marginal Repulsion enables few-step text-to-image generation by combining teacher score differences with marginal repulsion, removing auxiliary diffusion training and per-condition sample sets while improving quality and reducing training time.",
+      "url": "https://arxiv.org/abs/2612.14481",
+      "arxiv_url": "https://arxiv.org/abs/2612.14481",
+      "updated_at": "2026-12-09T00:00:00.000Z",
+      "author": "Lu Wang, Zhenyu Zhou, Can Wang, Chun Chen, Zeyu Zheng, Defang Chen",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.14481",
+      "arxiv_id": "2612.14481",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.14481",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.15426",
+      "name": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+      "title": "论文｜Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+      "origin_title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Conformal Uncertainty Calibration for 3D Gaussian Splatting」。AI 摘要：Conformal prediction is proposed as a unifying method to calibrate uncertainty scores in image space for 3D reconstruction, enabling pixel-wise prediction sets with coverage guarantees and supporting tasks such as active view selection and risk-controlled pruning.",
+      "url": "https://arxiv.org/abs/2612.15426",
+      "arxiv_url": "https://arxiv.org/abs/2612.15426",
+      "updated_at": "2026-12-09T00:00:00.000Z",
+      "author": "Melis Ocal, Alexander Timans, Putri A. van der Linden, Christian A. Naesseth, Eric Nalisnick, Sezer Karaoglu",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.15426",
+      "arxiv_id": "2612.15426",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15426",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.13810",
+      "name": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations",
+      "title": "论文｜Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations",
+      "origin_title": "Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Hy-Embodied-Apexio-1.0: Always-On Perceptual Embodied X-agent for Interactive Operations」。AI 摘要：Autonomous robots operating continuously in open environments must organize behavior around extrinsic and intrinsic goals, deciding when to act, wait, or re-plan. This requires an uninterrupted perception-action loop balancing cognitive capability, responsiveness, and compute cost, avoiding per-step deliberation and fixed schedules that waste idle calls or miss critical events. We present Hy-Embod",
+      "url": "https://arxiv.org/abs/2612.13810",
+      "arxiv_url": "https://arxiv.org/abs/2612.13810",
+      "updated_at": "2026-12-08T00:00:00.000Z",
+      "author": "Weijie Zhou, Yuyang Zhang, Zibo Zhang, Chengwei Zhu, Yufei Huang, Zeyu Huang",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.13810",
+      "arxiv_id": "2612.13810",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.13810",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.11425",
+      "name": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
+      "title": "论文｜Code2LiveDeck: Agentic Generation of Dynamic Presentations",
+      "origin_title": "Code2LiveDeck: Agentic Generation of Dynamic Presentations",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Code2LiveDeck: Agentic Generation of Dynamic Presentations」。AI 摘要：Existing presentation generation systems focus on static slide appearance, overlooking the animations and interactions of live presentations. While recent code-to-video agents use executable programs to create dynamic visuals, they produce non-interactive videos rather than decks that speakers and audiences can control live. We introduce Code2LiveDeck for live HTML presentation generation, transfo",
+      "url": "https://arxiv.org/abs/2612.11425",
+      "arxiv_url": "https://arxiv.org/abs/2612.11425",
+      "updated_at": "2026-12-07T00:00:00.000Z",
+      "author": "Ruize Ma, Haosheng Zuo, Mingyu Pei, Yilei Jiang, Zheng Ma, Jiatong He",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.11425",
+      "arxiv_id": "2612.11425",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.11425",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.13801",
+      "name": "MiniMax Code: Harness Engineering for Agent Efficiency",
+      "title": "论文｜MiniMax Code: Harness Engineering for Agent Efficiency",
+      "origin_title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「MiniMax Code: Harness Engineering for Agent Efficiency」。AI 摘要：Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230 tasks shows that while top-tier scores converge, per-task token cost varies nearly threefold. Because an agent that saves compute by exhausting its user merely shifts the bill into a human attention tax, we formulate whole-system efficiency -- acce",
+      "url": "https://arxiv.org/abs/2612.13801",
+      "arxiv_url": "https://arxiv.org/abs/2612.13801",
+      "updated_at": "2026-12-08T00:00:00.000Z",
+      "author": "MiniMax Code, Bowen Mao, Canyu Cai, Chenhao Zhang, Chunfu Zhou, Dian Li",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.13801",
+      "arxiv_id": "2612.13801",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.13801",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.09588",
+      "name": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
+      "title": "论文｜MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
+      "origin_title": "MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「MFlashKV: LLM Model and Storage Infrastructure Co-Design for High-Performance Sparse Attention Serving」。AI 摘要：Sparse attention makes long-context LLM inference tractable, yet multi-turn agent workflows still accumulate massive KV histories across tool calls and reasoning turns. With relevant blocks shifting dynamically across steps, retaining the full KV state remains essential, quickly exhausting GPU HBM and costly host DRAM. Offloading cold KV to a disaggregated SSD pool offers scalable, low-cost capaci",
+      "url": "https://arxiv.org/abs/2612.09588",
+      "arxiv_url": "https://arxiv.org/abs/2612.09588",
+      "updated_at": "2026-12-06T00:00:00.000Z",
+      "author": "Weiqi Xu, Weiwei Chen, Xunhao Lai, Linxuan Li, Jize Guo, Simin Xiong",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.09588",
+      "arxiv_id": "2612.09588",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.09588",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.05870",
+      "name": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+      "title": "论文｜The Erasure Index: Your Model Still Remembers What It Unlearned",
+      "origin_title": "The Erasure Index: Your Model Still Remembers What It Unlearned",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「The Erasure Index: Your Model Still Remembers What It Unlearned」。AI 摘要：The Erasure Index distinguishes truly removed facts from merely hidden ones by measuring how quickly models relearn forgotten facts relative to learning invented facts, revealing that most apparent unlearning is hiding rather than removal.",
+      "url": "https://arxiv.org/abs/2612.05870",
+      "arxiv_url": "https://arxiv.org/abs/2612.05870",
+      "updated_at": "2026-12-03T00:00:00.000Z",
+      "author": "Anna Borisiuk, Andrey Savchenko, Alexander Panchenko, Elena Tutubalina",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.05870",
+      "arxiv_id": "2612.05870",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.05870",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.14375",
+      "name": "A^2-R1: Aesthetics Censorship Circumvention via Reinforcement Learning",
+      "title": "论文｜A^2-R1: Aesthetics Censorship Circumvention via Reinforcement Learning",
+      "origin_title": "A^2-R1: Aesthetics Censorship Circumvention via Reinforcement Learning",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「A^2-R1: Aesthetics Censorship Circumvention via Reinforcement Learning」。AI 摘要：A reinforcement-learning prompt rewriter enables text-to-image models to generate anti-aesthetic images without negative prompts, improving anti-aesthetic strength and generalizing across styles and generators.",
+      "url": "https://arxiv.org/abs/2612.14375",
+      "arxiv_url": "https://arxiv.org/abs/2612.14375",
+      "updated_at": "2026-12-09T00:00:00.000Z",
+      "author": "Wenqi Guo, Kuan-Hao Huang, Jiayi Xu",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.14375",
+      "arxiv_id": "2612.14375",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.14375",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2609.27461",
+      "name": "Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents",
+      "title": "论文｜Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents",
+      "origin_title": "Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Invisible in Space, Visible in Time: Motion Vision CAPTCHA against GUI Agents」。AI 摘要：Most existing visual CAPTCHAs remain spatially solvable: the required information is exposed by static appearance, local structure, and interface state. This assumption is weakened by advances in multimodal large language models (MLLMs) and Graphical User Interface (GUI) agents, which exhibit strong visual perception, reasoning, and browser interaction capabilities. We propose Motion Vision CAPTCH",
+      "url": "https://arxiv.org/abs/2609.27461",
+      "arxiv_url": "https://arxiv.org/abs/2609.27461",
+      "updated_at": "2026-12-08T00:00:00.000Z",
+      "author": "Zeyu Zhang, Dingyi Rong, Zijian Chen, Zicheng Zhang, Xiongkuo Min, Guangtao Zhai",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2609.27461",
+      "arxiv_id": "2609.27461",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2609.27461",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.14415",
+      "name": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA",
+      "title": "论文｜ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA",
+      "origin_title": "ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「ProofKV: Compiling Complete Evidence Chains into Reusable KV Memory for Structured-Evidence QA」。AI 摘要：ProofKV builds a reusable evidence index to compose complete evidence chains within a KV-byte budget, improving compact long-context question answering over independent token scoring and prompt compression.",
+      "url": "https://arxiv.org/abs/2612.14415",
+      "arxiv_url": "https://arxiv.org/abs/2612.14415",
+      "updated_at": "2026-12-09T00:00:00.000Z",
+      "author": "Xingjian Zhang",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.14415",
+      "arxiv_id": "2612.14415",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.14415",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.14376",
+      "name": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
+      "title": "论文｜AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
+      "origin_title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「AuthorityKV: Preventing Authority Reversals in KV-Cache Compression」。AI 摘要：A training-free rule, AuthorityKV, prevents cache compression from silently reversing instruction authority by prioritizing protected spans and evicting demoted spans, improving system-prompt compliance and injection resistance.",
+      "url": "https://arxiv.org/abs/2612.14376",
+      "arxiv_url": "https://arxiv.org/abs/2612.14376",
+      "updated_at": "2026-12-09T00:00:00.000Z",
+      "author": "Xingjian Zhang",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.14376",
+      "arxiv_id": "2612.14376",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.14376",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.10052",
+      "name": "Training at Long Context via an Adaptive-Size Refreshable Memory",
+      "title": "论文｜Training at Long Context via an Adaptive-Size Refreshable Memory",
+      "origin_title": "Training at Long Context via an Adaptive-Size Refreshable Memory",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Training at Long Context via an Adaptive-Size Refreshable Memory」。AI 摘要：A refreshable memory mechanism re-evaluates key-value pairs at window boundaries to form an adaptive recurrent KV cache, enabling long-context training and inference with accuracy comparable to full memory and improved efficiency.",
+      "url": "https://arxiv.org/abs/2612.10052",
+      "arxiv_url": "https://arxiv.org/abs/2612.10052",
+      "updated_at": "2026-12-06T00:00:00.000Z",
+      "author": "Farid Adilazuarda, Piotr Nawrot, Edoardo M. Ponti",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.10052",
+      "arxiv_id": "2612.10052",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.10052",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.15467",
+      "name": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+      "title": "论文｜MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+      "origin_title": "MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「MixLoop: Mixed-Depth Serving of Looped Language Models via Model-System Co-Design」。AI 摘要：MixLoop enables efficient serving of looped language models across heterogeneous compute budgets by training depth-specific low-rank adapters on a shared recurrent backbone and co-designing scheduling and memory management.",
+      "url": "https://arxiv.org/abs/2612.15467",
+      "arxiv_url": "https://arxiv.org/abs/2612.15467",
+      "updated_at": "2026-12-09T00:00:00.000Z",
+      "author": "Yongjun He, Boran Han, Annan Yu, Yu Huang, Xiyuan Zhang, Bernie Wang",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.15467",
+      "arxiv_id": "2612.15467",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15467",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.07627",
+      "name": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry",
+      "title": "论文｜MaskWM: Object-Centric World Modeling via Mask-Derived Geometry",
+      "origin_title": "MaskWM: Object-Centric World Modeling via Mask-Derived Geometry",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「MaskWM: Object-Centric World Modeling via Mask-Derived Geometry」。AI 摘要：MaskWM is an object-centric world model that represents each tracked object with mask-derived 5D geometry and pooled appearance features, using a causal tracker and Transformer dynamics predictor to improve motion prediction and physical reasoning.",
+      "url": "https://arxiv.org/abs/2612.07627",
+      "arxiv_url": "https://arxiv.org/abs/2612.07627",
+      "updated_at": "2026-12-04T00:00:00.000Z",
+      "author": "Kyungrae Kang, Hyunuk Shin, Dongwon Kim, Suha Kwak",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.07627",
+      "arxiv_id": "2612.07627",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.07627",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.12549",
+      "name": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation",
+      "title": "论文｜WaDi: Weight Direction-aware Distillation for Few-step Visual Generation",
+      "origin_title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「WaDi: Weight Direction-aware Distillation for Few-step Visual Generation」。AI 摘要：A parameter-efficient diffusion distillation framework exploits low-rank directional weight changes via learnable rotations to produce one- and few-step image and video generators with fewer trained parameters.",
+      "url": "https://arxiv.org/abs/2612.12549",
+      "arxiv_url": "https://arxiv.org/abs/2612.12549",
+      "updated_at": "2026-12-08T00:00:00.000Z",
+      "author": "Lei Wang, Dong Xiang, Senmao Li, Yunlong Xi, Yudong Zhu, Ming-Ming Cheng",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.12549",
+      "arxiv_id": "2612.12549",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.12549",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.08720",
+      "name": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal",
+      "title": "论文｜Reading and Writing: Testing Natural Language as a Causal Channel for Refusal",
+      "origin_title": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「Reading and Writing: Testing Natural Language as a Causal Channel for Refusal」。AI 摘要：A pre-registered causal evaluation of a natural language autoencoder write-back channel shows it can move refusal in Qwen2.5-7B-Instruct while not establishing single-reading faithfulness and failing on Gemma-3-12B.",
+      "url": "https://arxiv.org/abs/2612.08720",
+      "arxiv_url": "https://arxiv.org/abs/2612.08720",
+      "updated_at": "2026-12-05T00:00:00.000Z",
+      "author": "Ruqiya Bin Safi",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.08720",
+      "arxiv_id": "2612.08720",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.08720",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.03679",
+      "name": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
+      "title": "论文｜LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
+      "origin_title": "LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training」。AI 摘要：LEAN is a lightweight, goal-aligned context compression framework for retrieval-augmented generation that balances answer quality, compression rate, and latency via supervised warm-up and reinforcement learning.",
+      "url": "https://arxiv.org/abs/2612.03679",
+      "arxiv_url": "https://arxiv.org/abs/2612.03679",
+      "updated_at": "2026-12-02T00:00:00.000Z",
+      "author": "Seungyoon Lee, Seongtae Hong, Sungbin Han, Jungseob Lee, Chanjun Park, Heuiseok Lim",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.03679",
+      "arxiv_id": "2612.03679",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.03679",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.15485",
+      "name": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "title": "论文｜DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "origin_title": "DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「DiFF3R: Distractor-Free Feed-Forward 3D Reconstruction via Cross-View Feature Completion」。AI 摘要：DiFF3R recovers static content occluded by distractors by completing features in a 3D foundation model’s representation space using flow matching and cross-view cues, without requiring masks at inference.",
+      "url": "https://arxiv.org/abs/2612.15485",
+      "arxiv_url": "https://arxiv.org/abs/2612.15485",
+      "updated_at": "2026-12-09T00:00:00.000Z",
+      "author": "Yeji Choi, Paul Hyunbin Cho, Claire Kim, Jaewon Min, Jin Hyeon Kim, Jihye Park",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.15485",
+      "arxiv_id": "2612.15485",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15485",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2611.41415",
+      "name": "StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory",
+      "title": "论文｜StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory",
+      "origin_title": "StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「StreamTAP3D: Streaming 3D Point Tracking with Hybrid Memory」。AI 摘要：StreamTAP3D is a streaming framework that causally tracks 3D points from monocular RGB video with bounded memory, using hybrid long-short-term memory and coupled 2D-3D refinement to remain competitive without future frames.",
+      "url": "https://arxiv.org/abs/2611.41415",
+      "arxiv_url": "https://arxiv.org/abs/2611.41415",
+      "updated_at": "2026-11-30T00:00:00.000Z",
+      "author": "Zhuoyuan Li, Jiahao Lu, Andrea Emir Sevincel, Yanzhe Liang, Chengfeng Zhao, Haiping Wang",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2611.41415",
+      "arxiv_id": "2611.41415",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2611.41415",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.13265",
+      "name": "How Predictable Is Expert Routing in MoE Models?",
+      "title": "论文｜How Predictable Is Expert Routing in MoE Models?",
+      "origin_title": "How Predictable Is Expert Routing in MoE Models?",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「How Predictable Is Expert Routing in MoE Models?」。AI 摘要：Mixture-of-Experts models show high predictability of expert routing for the next token that decays over longer horizons, and using this predictability can reduce decode time when caching experts.",
+      "url": "https://arxiv.org/abs/2612.13265",
+      "arxiv_url": "https://arxiv.org/abs/2612.13265",
+      "updated_at": "2026-12-08T14:26:19.000Z",
+      "author": "Daize Dong, Ximeng Sun, Shwai He, Huanwei Di, Ang Li, Hongyi Wang",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.13265",
+      "arxiv_id": "2612.13265",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.13265",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "hf-2612.15486",
+      "name": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+      "title": "论文｜CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+      "origin_title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+      "summary": "来源：Hugging Face Daily Papers（社区投票）。原题「CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction」。AI 摘要：Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key challenge for feed-forward 3D and 4D reconstruction models. Reconstruction quality is ultimately bounded by representation quality: No decoder can recover fine details that were never captured by the encoder, regardless of query density. We introduce CROSSBOW, an efficient, lightweight ad",
+      "url": "https://arxiv.org/abs/2612.15486",
+      "arxiv_url": "https://arxiv.org/abs/2612.15486",
+      "updated_at": "2026-12-09T00:00:00.000Z",
+      "author": "Jisang Han, Pedro Vélez, Mehdi S. M. Sajjadi, Seungryong Kim, Thiemo Alldieck",
+      "category": "HF Daily Papers",
+      "contexts": {
+        "topics": [
+          "huggingface",
+          "daily-papers"
+        ]
+      },
+      "hook": "HF 日更论文 · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本/社区摘要，请点原文核实。",
+      "source": "Hugging Face",
+      "paper_id": "2612.15486",
+      "arxiv_id": "2612.15486",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15486",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15491",
+      "name": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "title": "论文｜Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "origin_title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "summary": "来源：arXiv cs.AI。原题「Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers」。英文摘要：Contrastive Distillation, which trains a student policy using a reward defined by the log-probability gap between two teacher policies, has recently gained attention as an alternative to On-Policy Distillation. However, prior approaches typically contrast a task-specific, RL-trained teacher with a base policy, limiting scalability to larger teacher models and broader task domains. We instead propo…",
+      "url": "https://arxiv.org/abs/2612.15491",
+      "arxiv_url": "https://arxiv.org/abs/2612.15491",
+      "updated_at": "2026-12-09T18:59:52Z",
+      "author": "Yunjae Won, Hyeonbin Hwang, Minjoon Seo, Seong Joon Oh",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15491",
+      "arxiv_id": "2612.15491",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15491",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15488",
+      "name": "On the science of autonomous research and discovery I",
+      "title": "论文｜On the science of autonomous research and discovery I",
+      "origin_title": "On the science of autonomous research and discovery I",
+      "summary": "来源：arXiv cs.AI。原题「On the science of autonomous research and discovery I」。英文摘要：We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoreti…",
+      "url": "https://arxiv.org/abs/2612.15488",
+      "arxiv_url": "https://arxiv.org/abs/2612.15488",
+      "updated_at": "2026-12-09T18:59:03Z",
+      "author": "Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada, Ethan Lake, Noam Levi, Boris Shigida",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15488",
+      "arxiv_id": "2612.15488",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15488",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15487",
+      "name": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "title": "论文｜AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "origin_title": "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+      "summary": "来源：arXiv cs.AI。原题「AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim」。英文摘要：Frontier coding agents such as GPT-6 Astra can now write a whole room as a Blender program, which makes them a promising route to real-to-sim (Real2Sim) reconstruction from a photo or a video. These agents work in a feedback-refinement loop: they render the scene, compare it with the input and edit the scene program. We systematically study this loop and find a problem in each of its two parts. In…",
+      "url": "https://arxiv.org/abs/2612.15487",
+      "arxiv_url": "https://arxiv.org/abs/2612.15487",
+      "updated_at": "2026-12-09T18:58:34Z",
+      "author": "Congrong Xu, Siyuan Bian, Jun Gao",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15487",
+      "arxiv_id": "2612.15487",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15487",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15475",
+      "name": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+      "title": "论文｜CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+      "origin_title": "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+      "summary": "来源：arXiv cs.AI。原题「CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies」。英文摘要：As the usage of artificial intelligence (AI) models grows, it becomes crucial to quantify and track their ensuing environmental impacts. The CLEER (Closed-model Latent Energy Estimation Range) methodology aims to estimate the energy consumption of closed AI models, expressed as a mean and standard deviation, for both prefill and output tokens. It is based on the following four-stage process: 1) Te…",
+      "url": "https://arxiv.org/abs/2612.15475",
+      "arxiv_url": "https://arxiv.org/abs/2612.15475",
+      "updated_at": "2026-12-09T18:54:52Z",
+      "author": "Nidhal Jegham, Chan Young Koh, Boris Gamazaychikov, Sasha Luccioni",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15475",
+      "arxiv_id": "2612.15475",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15475",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15466",
+      "name": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "title": "论文｜Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "origin_title": "Proof or Hack? Hacks are Contagious, Intelligence is Less So",
+      "summary": "来源：arXiv cs.AI。原题「Proof or Hack? Hacks are Contagious, Intelligence is Less So」。英文摘要：AI systems are starting to solve scientific problems beyond human reach. However, the same capabilities that enable these breakthroughs also enable increasingly sophisticated hacks. Consider the recent candidate proof of the Riemann Hypothesis by Levent Alpöge and Claude: 17 million lines of Lean code that are far beyond the scale of human review. Is it a proof or a hack, and can we tell the diffe…",
+      "url": "https://arxiv.org/abs/2612.15466",
+      "arxiv_url": "https://arxiv.org/abs/2612.15466",
+      "updated_at": "2026-12-09T18:50:10Z",
+      "author": "Hongzhou Lin, Mikhail Belkin",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15466",
+      "arxiv_id": "2612.15466",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15466",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15448",
+      "name": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+      "title": "论文｜Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+      "origin_title": "Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization",
+      "summary": "来源：arXiv cs.AI。原题「Pretraining Generalizable Optimizers for Constrained Multi-Objective Optimization」。英文摘要：Pretrained optimizers have shown promise in learning reusable search strategies across black-box optimization problems. However, existing pretrained optimizers primarily address unconstrained problems, while learning-based approaches to constrained multi-objective optimization problems (CMOPs) remain largely limited to specific search mechanisms. A key challenge in learning generalizable search st…",
+      "url": "https://arxiv.org/abs/2612.15448",
+      "arxiv_url": "https://arxiv.org/abs/2612.15448",
+      "updated_at": "2026-12-09T18:42:44Z",
+      "author": "Weibo Gao, Xingyu Wu, Kay Chen Tan",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15448",
+      "arxiv_id": "2612.15448",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15448",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15445",
+      "name": "Training LLMs to Guide Research by Studying AI Research Papers",
+      "title": "论文｜Training LLMs to Guide Research by Studying AI Research Papers",
+      "origin_title": "Training LLMs to Guide Research by Studying AI Research Papers",
+      "summary": "来源：arXiv cs.AI。原题「Training LLMs to Guide Research by Studying AI Research Papers」。英文摘要：Training language models to make progress on open-ended research problems is difficult because useful feedback is hard to predictably attribute to individual research decisions, such as proposing an idea, developing a method, or designing an experiment. Directly specifying rewards for such intermediate decisions can also become overly prescriptive, narrowing what counts as a promising strategy to …",
+      "url": "https://arxiv.org/abs/2612.15445",
+      "arxiv_url": "https://arxiv.org/abs/2612.15445",
+      "updated_at": "2026-12-09T18:40:59Z",
+      "author": "Yuxiao Qu, David Acuna, Jan Kautz, Ruslan Salakhutdinov, Aviral Kumar",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15445",
+      "arxiv_id": "2612.15445",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15445",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15423",
+      "name": "One-Step Feature Learning in Two-Layer Networks: Polynomial Features",
+      "title": "论文｜One-Step Feature Learning in Two-Layer Networks: Polynomial Features",
+      "origin_title": "One-Step Feature Learning in Two-Layer Networks: Polynomial Features",
+      "summary": "来源：arXiv cs.AI。原题「One-Step Feature Learning in Two-Layer Networks: Polynomial Features」。英文摘要：We analyze the feature matrix of a two-layer network in the proportional regime after one gradient step with weight decay, under both NTK and mean-field scaling, for Gaussian inputs whose covariance has an anisotropic, possibly ill-conditioned bulk plus a rank-one spike. Replacing the activation by a fixed-degree generalized Hermite truncation, we use Wick products to decompose the trained feature…",
+      "url": "https://arxiv.org/abs/2612.15423",
+      "arxiv_url": "https://arxiv.org/abs/2612.15423",
+      "updated_at": "2026-12-09T18:23:06Z",
+      "author": "Ethan Young, Guido Montúfar, Rishi Sonthalia",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15423",
+      "arxiv_id": "2612.15423",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15423",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15419",
+      "name": "When English Says Only \"You\": Script and Social Register in LLM Generation",
+      "title": "论文｜When English Says Only \"You\": Script and Social Register in LLM Generation",
+      "origin_title": "When English Says Only \"You\": Script and Social Register in LLM Generation",
+      "summary": "来源：arXiv cs.AI。原题「When English Says Only \"You\": Script and Social Register in LLM Generation」。英文摘要：Does requesting Latin-script romanization change the address register an LLM chooses when translating English \"you\"? We test eight models from five vendors on seven languages, with 242 message frames in three social contexts. Under the tested prompts, judges label romanized output as more familiar in every language; the instruction's friend cue may contribute. Judge-derived sensitivity does not de…",
+      "url": "https://arxiv.org/abs/2612.15419",
+      "arxiv_url": "https://arxiv.org/abs/2612.15419",
+      "updated_at": "2026-12-09T18:22:03Z",
+      "author": "Madhu Sudhan Rao Beesetty, Surbhi Sharma, Deepa Batlahalli Shivanna",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15419",
+      "arxiv_id": "2612.15419",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15419",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15411",
+      "name": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+      "title": "论文｜From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+      "origin_title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
+      "summary": "来源：arXiv cs.AI。原题「From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail」。英文摘要：Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as \"which lever should I pull, and by how much?\" cannot be answered reliably from historical correlations: a promotion timed around a holiday can look more effective than it really was. We pre…",
+      "url": "https://arxiv.org/abs/2612.15411",
+      "arxiv_url": "https://arxiv.org/abs/2612.15411",
+      "updated_at": "2026-12-09T18:15:47Z",
+      "author": "Sourish Dey",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15411",
+      "arxiv_id": "2612.15411",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15411",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15396",
+      "name": "SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs",
+      "title": "论文｜SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs",
+      "origin_title": "SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs",
+      "summary": "来源：arXiv cs.AI。原题「SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs」。英文摘要：Chain-of-thought (CoT) reasoning in large language models is overwhelmingly produced in English, regardless of the user's language, leaving non-English speakers unable to follow or audit the model's thinking. We present, to the best of our knowledge, the first recipe that yields a cold-start model in which the reasoning language is a per-request controllable parameter at inference time. We show th…",
+      "url": "https://arxiv.org/abs/2612.15396",
+      "arxiv_url": "https://arxiv.org/abs/2612.15396",
+      "updated_at": "2026-12-09T18:06:55Z",
+      "author": "Luis Vasquez-Reina",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15396",
+      "arxiv_id": "2612.15396",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15396",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15395",
+      "name": "Coding Agents Can Hide and Restore Facts in Model Weights",
+      "title": "论文｜Coding Agents Can Hide and Restore Facts in Model Weights",
+      "origin_title": "Coding Agents Can Hide and Restore Facts in Model Weights",
+      "summary": "来源：arXiv cs.AI。原题「Coding Agents Can Hide and Restore Facts in Model Weights」。英文摘要：Coding agents can now edit a language model's weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given only the edited weights, can usually restore them. The first agent makes a model (Qwen, Llama or Gemma, about 1B parameters) stop answering ten of the hundred invented facts it was trained on, using a li…",
+      "url": "https://arxiv.org/abs/2612.15395",
+      "arxiv_url": "https://arxiv.org/abs/2612.15395",
+      "updated_at": "2026-12-09T18:06:25Z",
+      "author": "Avinash Goutham Aluguvelly",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15395",
+      "arxiv_id": "2612.15395",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15395",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15391",
+      "name": "Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization",
+      "title": "论文｜Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization",
+      "origin_title": "Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization",
+      "summary": "来源：arXiv cs.AI。原题「Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization」。英文摘要：Prototypical networks classify a query by its distance to class prototypes, the mean embeddings of a few support examples. Because the embedding is updated after every training episode, each prototype traces a trajectory through the embedding space, and we observe that these trajectories wander rather than settle: projected onto their principal components they form long, looping and jagged paths, …",
+      "url": "https://arxiv.org/abs/2612.15391",
+      "arxiv_url": "https://arxiv.org/abs/2612.15391",
+      "updated_at": "2026-12-09T18:00:19Z",
+      "author": "Mohammed Ayalew Belay, Amirshayan Haghipour",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15391",
+      "arxiv_id": "2612.15391",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15391",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15388",
+      "name": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
+      "title": "论文｜cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
+      "origin_title": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
+      "summary": "来源：arXiv cs.AI。原题「cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents」。英文摘要：Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows, outputs vary from run to run, and decisions cannot be audited. Neurosymbolic AI address these failures by pairing LLMs with explicit representations and symbolic reasoning, and ha…",
+      "url": "https://arxiv.org/abs/2612.15388",
+      "arxiv_url": "https://arxiv.org/abs/2612.15388",
+      "updated_at": "2026-12-09T17:57:29Z",
+      "author": "Shiwali Mohan, Nate Derbinsky",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15388",
+      "arxiv_id": "2612.15388",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15388",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15384",
+      "name": "How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition",
+      "title": "论文｜How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition",
+      "origin_title": "How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition",
+      "summary": "来源：arXiv cs.AI。原题「How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition」。英文摘要：Partial spoof detection is harder than full-utterance detection because only a small part of the signal is manipulated. At the same time, the rest stays bonafide, so a detector needs to decide both whether an utterance is manipulated and where it happens. Existing systems do well on PartialSpoof, but newer datasets use more realistic attacks (LLM-guided word replacement, modern multilingual TTS, n…",
+      "url": "https://arxiv.org/abs/2612.15384",
+      "arxiv_url": "https://arxiv.org/abs/2612.15384",
+      "updated_at": "2026-12-09T17:54:42Z",
+      "author": "Yash Sukhdeve, Ajan Ahmed, Masudul H. Imtiaz",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15384",
+      "arxiv_id": "2612.15384",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15384",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15379",
+      "name": "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
+      "title": "论文｜FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
+      "origin_title": "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
+      "summary": "来源：arXiv cs.AI。原题「FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs」。英文摘要：The rapid deployment of Large Language Models (LLMs) in safety-critical applications places stringent demands on memory efficiency, energy consumption, and reliability. Low-precision quantization, particularly 4-bit floating-point (FP4) formats, has emerged as an effective approach for reducing memory and computational costs while maintaining high model accuracy. However, the fault resilience of F…",
+      "url": "https://arxiv.org/abs/2612.15379",
+      "arxiv_url": "https://arxiv.org/abs/2612.15379",
+      "updated_at": "2026-12-09T17:52:40Z",
+      "author": "Swastik Bhattacharya, Dipali Jain, Amisha Srivastava, Shamik Kundu, Sanjay Das, Samit Shahnawaz Miftah",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15379",
+      "arxiv_id": "2612.15379",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15379",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15369",
+      "name": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+      "title": "论文｜Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+      "origin_title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+      "summary": "来源：arXiv cs.AI。原题「Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups」。英文摘要：Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, and its accuracy on tasks with distributed information rises without answer labels. We ask what such a multi-agent system learns. We rebuild the RCI chain of He et al. (2026) with a…",
+      "url": "https://arxiv.org/abs/2612.15369",
+      "arxiv_url": "https://arxiv.org/abs/2612.15369",
+      "updated_at": "2026-12-09T17:46:54Z",
+      "author": "Di Zhu, Zihan Chen, Lei Nico Zheng",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15369",
+      "arxiv_id": "2612.15369",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15369",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15367",
+      "name": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+      "title": "论文｜CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+      "origin_title": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+      "summary": "来源：arXiv cs.AI。原题「CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents」。英文摘要：Long-horizon agents must decide what to retain before they know which parts of an evolving trajectory will matter. Existing long-context and memory evaluations often reveal the query during evidence selection or score only the final outcome, making it difficult to distinguish state unavailability, failed readout, and incorrect state-to-action execution. We introduce CATCH (Counterfactual Assessmen…",
+      "url": "https://arxiv.org/abs/2612.15367",
+      "arxiv_url": "https://arxiv.org/abs/2612.15367",
+      "updated_at": "2026-12-09T17:45:27Z",
+      "author": "Jinhao Chen, Xinyu Li, Qinyi Jiang, Tianyu Wo",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15367",
+      "arxiv_id": "2612.15367",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15367",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15364",
+      "name": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
+      "title": "论文｜DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
+      "origin_title": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
+      "summary": "来源：arXiv cs.AI。原题「DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation」。英文摘要：Large Language Models (LLMs) Retrieval-Augmented Generation (RAG) grounds LLMs in domain-specific knowledge bases, but introduces severe security vulnerabilities along the document supply chain. Existing security studies often evaluate isolated attack techniques, rely on rigid binary metrics, or assume unrealistic privileges such as access to model weights or pipeline code. To address these limita…",
+      "url": "https://arxiv.org/abs/2612.15364",
+      "arxiv_url": "https://arxiv.org/abs/2612.15364",
+      "updated_at": "2026-12-09T17:44:29Z",
+      "author": "Renugadevi N, Vignesh Kumar Kembu, Antonino Nocera, Mitul Bhavesh Sheth, Vinod P",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15364",
+      "arxiv_id": "2612.15364",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15364",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15362",
+      "name": "Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation",
+      "title": "论文｜Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation",
+      "origin_title": "Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation",
+      "summary": "来源：arXiv cs.AI。原题「Quantum Reservoir Computing as a Denoiser for Diffusion-Based Quantum-State Reconstruction and Image Generation」。英文摘要：Diffusion models have emerged as an alternative for generating quantum-state ensembles and synthetic images. They rely on progressively corrupting the data and training a neural-network denoiser to guide the reverse process. We propose a denoiser based on quantum reservoir computing, in which a fixed reservoir extracts features from the noisy input and the diffusion time step, and a trained classi…",
+      "url": "https://arxiv.org/abs/2612.15362",
+      "arxiv_url": "https://arxiv.org/abs/2612.15362",
+      "updated_at": "2026-12-09T17:44:03Z",
+      "author": "Giovanni S. Franco, Felipe Mahlow, Rafael Simões do Carmo, Pedro M. Prado, Renato Dias de Souza, Felipe Fernandes Fanchini",
+      "category": "cs.AI",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.AI"
+        ]
+      },
+      "hook": "arXiv cs.AI · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15362",
+      "arxiv_id": "2612.15362",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15362",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15470",
+      "name": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "title": "论文｜Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "origin_title": "Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use",
+      "summary": "来源：arXiv cs.LG。原题「Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use」。英文摘要：Turning generalist vision-language models into native robot-use agents via online reinforcement learning promises to unify reasoning and physical control without demonstrations or bespoke action heads. Yet existing end-to-end RL pipelines concatenate every past frame and thought into one growing transcript, spending 33k H100 GPU-hours on LIBERO while hitting 256k context limits, whereas distillati…",
+      "url": "https://arxiv.org/abs/2612.15470",
+      "arxiv_url": "https://arxiv.org/abs/2612.15470",
+      "updated_at": "2026-12-09T18:51:44Z",
+      "author": "Xvyuan Liu, Honglin Zhang, Zhiheng Zheng, Zhaolu Wang, Zhuohang Li, Jingbo Xu",
+      "category": "cs.LG",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.LG"
+        ]
+      },
+      "hook": "arXiv cs.LG · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15470",
+      "arxiv_id": "2612.15470",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15470",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15449",
+      "name": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+      "title": "论文｜Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+      "origin_title": "Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection",
+      "summary": "来源：arXiv cs.LG。原题「Time-Domain Similarity Search on a Reconfigurable CAM with Latch-Based Top-1 and Fixed-Radius Selection」。英文摘要：Similarity search includes pairwise distance computation followed by top candidate selection, is critical in any classification tasks spanning classical machine learning to advanced large language model. In this work, we present an energy efficient, fast and scalable time-domain similarity search engine with three contributions. First, a reconfigurable chunk interconnect supports variable vector d…",
+      "url": "https://arxiv.org/abs/2612.15449",
+      "arxiv_url": "https://arxiv.org/abs/2612.15449",
+      "updated_at": "2026-12-09T18:43:20Z",
+      "author": "Md Mizanur Rahaman Nayan, Azad J Naeemi",
+      "category": "cs.LG",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.LG"
+        ]
+      },
+      "hook": "arXiv cs.LG · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15449",
+      "arxiv_id": "2612.15449",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15449",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15433",
+      "name": "Can Language Models Learn from Failures Alone at Test Time?",
+      "title": "论文｜Can Language Models Learn from Failures Alone at Test Time?",
+      "origin_title": "Can Language Models Learn from Failures Alone at Test Time?",
+      "summary": "来源：arXiv cs.LG。原题「Can Language Models Learn from Failures Alone at Test Time?」。英文摘要：Test-time training (TTT), where language models (LMs) undergo parameter updates during inference, has emerged as a promising approach for adapting LMs to individual problems. Prior work on problem-specific TTT often operates in hill-climbing settings, where candidate solutions can be evaluated with a fine-grained scalar reward. This paper asks: how far can test-time training go when learning only …",
+      "url": "https://arxiv.org/abs/2612.15433",
+      "arxiv_url": "https://arxiv.org/abs/2612.15433",
+      "updated_at": "2026-12-09T18:33:24Z",
+      "author": "Songtao Wang, Quang Hieu Pham, Xi Ye",
+      "category": "cs.LG",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.LG"
+        ]
+      },
+      "hook": "arXiv cs.LG · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15433",
+      "arxiv_id": "2612.15433",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15433",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15428",
+      "name": "$π^2$-Flow: Analyzing and Improving $π$-Flow",
+      "title": "论文｜$π^2$-Flow: Analyzing and Improving $π$-Flow",
+      "origin_title": "$π^2$-Flow: Analyzing and Improving $π$-Flow",
+      "summary": "来源：arXiv cs.LG。原题「$π^2$-Flow: Analyzing and Improving $π$-Flow」。英文摘要：Few-step distillation of diffusion models is widely performed with distribution matching distillation (DMD), which achieves high visual quality at the cost of sample diversity. Recently, $π$-Flow has emerged as a promising alternative that preserves diversity by training a velocity policy to imitate the teacher along student-generated trajectories, yet it still lags behind DMD in visual quality, e…",
+      "url": "https://arxiv.org/abs/2612.15428",
+      "arxiv_url": "https://arxiv.org/abs/2612.15428",
+      "updated_at": "2026-12-09T18:29:36Z",
+      "author": "Yong-Hyun Park, Guande He, Jiatao Gu, Xun Huang",
+      "category": "cs.LG",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.LG"
+        ]
+      },
+      "hook": "arXiv cs.LG · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15428",
+      "arxiv_id": "2612.15428",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15428",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15424",
+      "name": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "title": "论文｜OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "origin_title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents",
+      "summary": "来源：arXiv cs.LG。原题「OmniSyntax: Code as a Unified Multimodal Representation for Agents」。英文摘要：Multimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without a…",
+      "url": "https://arxiv.org/abs/2612.15424",
+      "arxiv_url": "https://arxiv.org/abs/2612.15424",
+      "updated_at": "2026-12-09T18:24:07Z",
+      "author": "Yuanhao Ban, Hengguang Zhou, Jiaqi Feng, Xiaohuan Pei, Justin Cui, Cho-Jui Hsieh",
+      "category": "cs.LG",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.LG"
+        ]
+      },
+      "hook": "arXiv cs.LG · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15424",
+      "arxiv_id": "2612.15424",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15424",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15417",
+      "name": "A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning",
+      "title": "论文｜A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning",
+      "origin_title": "A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning",
+      "summary": "来源：arXiv cs.LG。原题「A Spatially Structured Field-to-LLM Interface for Scientific Numerical Reasoning」。英文摘要：Numerical simulations represent physical quantities as spatial fields, whose analysis often requires retrieving values and comparing different locations or regions. Large language models (LLMs) offer a natural-language interface for such queries, but connecting their token-based computation to numerical fields requires preserving both scalar values and spatial relationships. We introduce a spatial…",
+      "url": "https://arxiv.org/abs/2612.15417",
+      "arxiv_url": "https://arxiv.org/abs/2612.15417",
+      "updated_at": "2026-12-09T18:19:53Z",
+      "author": "Yixuan Wang, Yujie Tang, Guannan He",
+      "category": "cs.LG",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.LG"
+        ]
+      },
+      "hook": "arXiv cs.LG · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15417",
+      "arxiv_id": "2612.15417",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15417",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15405",
+      "name": "On the Physical Emulability of RIS-Assisted Over-the-Air Neural Computation",
+      "title": "论文｜On the Physical Emulability of RIS-Assisted Over-the-Air Neural Computation",
+      "origin_title": "On the Physical Emulability of RIS-Assisted Over-the-Air Neural Computation",
+      "summary": "来源：arXiv cs.LG。原题「On the Physical Emulability of RIS-Assisted Over-the-Air Neural Computation」。英文摘要：Wireless physical neural networks (WPNNs) exploit wireless propagation to perform neural computations directly in the analog domain. However, the fundamental interplay between physical channel programmability, neural network emulation fidelity, and inference reliability remains poorly understood. This letter investigates a reconfigurable intelligent surface (RIS)-assisted WPNN incorporating analog…",
+      "url": "https://arxiv.org/abs/2612.15405",
+      "arxiv_url": "https://arxiv.org/abs/2612.15405",
+      "updated_at": "2026-12-09T18:13:21Z",
+      "author": "Mohamed Seif, Radwa Sultan",
+      "category": "cs.LG",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.LG"
+        ]
+      },
+      "hook": "arXiv cs.LG · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15405",
+      "arxiv_id": "2612.15405",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15405",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15377",
+      "name": "SpectroBench: Can Vision-Language Models Read and Draw Voice?",
+      "title": "论文｜SpectroBench: Can Vision-Language Models Read and Draw Voice?",
+      "origin_title": "SpectroBench: Can Vision-Language Models Read and Draw Voice?",
+      "summary": "来源：arXiv cs.LG。原题「SpectroBench: Can Vision-Language Models Read and Draw Voice?」。英文摘要：Vision-language models, or VLMs, now do far more than describe images. They draw pictures and are starting to generate video. We ask whether this visual skill extends to a signal that is normally heard rather than seen, audio. Any audio clip can be turned into a picture called a spectrogram. Time runs from left to right, pitch runs from bottom to top, and loud parts are dark, so every speech sound…",
+      "url": "https://arxiv.org/abs/2612.15377",
+      "arxiv_url": "https://arxiv.org/abs/2612.15377",
+      "updated_at": "2026-12-09T17:51:22Z",
+      "author": "Jie Chu, Ying Wen, Muning Wen",
+      "category": "cs.LG",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.LG"
+        ]
+      },
+      "hook": "arXiv cs.LG · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15377",
+      "arxiv_id": "2612.15377",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15377",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15402",
+      "name": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
+      "title": "论文｜MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
+      "origin_title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
+      "summary": "来源：arXiv cs.CL。原题「MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing」。英文摘要：Cross-lingual representation alignment aims to improve large language model (LLM) performance in low-resource languages by encoding semantically equivalent inputs similarly across languages. This approach is motivated by the observed correlation between performance gaps relative to English and differences in middle-layer representations. Common alignment objectives, such as distance-based and cont…",
+      "url": "https://arxiv.org/abs/2612.15402",
+      "arxiv_url": "https://arxiv.org/abs/2612.15402",
+      "updated_at": "2026-12-09T18:11:18Z",
+      "author": "Ruoxi Liu, Philipp Koehn",
+      "category": "cs.CL",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.CL"
+        ]
+      },
+      "hook": "arXiv cs.CL · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15402",
+      "arxiv_id": "2612.15402",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15402",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15368",
+      "name": "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
+      "title": "论文｜HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
+      "origin_title": "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
+      "summary": "来源：arXiv cs.CL。原题「HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs」。英文摘要：Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified, partially tainted by unfinished proofs, and flattened into isolated files. We introduce HyperLean, a unified multi-corpus Lean 4 AND-OR proof hypergraph, stratified dataset index…",
+      "url": "https://arxiv.org/abs/2612.15368",
+      "arxiv_url": "https://arxiv.org/abs/2612.15368",
+      "updated_at": "2026-12-09T17:46:31Z",
+      "author": "Lin Yao",
+      "category": "cs.CL",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.CL"
+        ]
+      },
+      "hook": "arXiv cs.CL · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15368",
+      "arxiv_id": "2612.15368",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15368",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15303",
+      "name": "Can a Language Model Lose Its Global Workspace Without Changing Its Behavior?",
+      "title": "论文｜Can a Language Model Lose Its Global Workspace Without Changing Its Behavior?",
+      "origin_title": "Can a Language Model Lose Its Global Workspace Without Changing Its Behavior?",
+      "summary": "来源：arXiv cs.CL。原题「Can a Language Model Lose Its Global Workspace Without Changing Its Behavior?」。英文摘要：Recent research revealed signs of a global workspace within Claude. Global workspace theory says this is where information enters consciousness. In humans, it judges consciousness from brain activity, and experiments test these judgments using reports. Imagine part of the brain changes, but the reports do not. Once the judgment flips, it treats two people indistinguishable under any test different…",
+      "url": "https://arxiv.org/abs/2612.15303",
+      "arxiv_url": "https://arxiv.org/abs/2612.15303",
+      "updated_at": "2026-12-09T16:59:34Z",
+      "author": "Xin Zhang, Na Wang, Victor S. Sheng",
+      "category": "cs.CL",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.CL"
+        ]
+      },
+      "hook": "arXiv cs.CL · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15303",
+      "arxiv_id": "2612.15303",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15303",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15282",
+      "name": "How blind is blind review? Evaluating techniques for deanonymizing reviews",
+      "title": "论文｜How blind is blind review? Evaluating techniques for deanonymizing reviews",
+      "origin_title": "How blind is blind review? Evaluating techniques for deanonymizing reviews",
+      "summary": "来源：arXiv cs.CL。原题「How blind is blind review? Evaluating techniques for deanonymizing reviews」。英文摘要：In this work, we perform authorship attribution on a dataset of paper reviews to reveal reviewer identities. We use a combination of analyzing citations in the review, review embeddings, and LLM queries in order to identify the true reviewer from a list of over 9,000 candidate reviewers in the NLP space. We are able to correctly identify the reviewer for up to 19.76% of reviews. Most steps of our …",
+      "url": "https://arxiv.org/abs/2612.15282",
+      "arxiv_url": "https://arxiv.org/abs/2612.15282",
+      "updated_at": "2026-12-09T16:47:37Z",
+      "author": "Anna Gerchanovsky, Michael K. Reiter",
+      "category": "cs.CL",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.CL"
+        ]
+      },
+      "hook": "arXiv cs.CL · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15282",
+      "arxiv_id": "2612.15282",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15282",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15280",
+      "name": "What's in a Sign Token? Designing Motion Tokens for Multilingual Sign Language Generation",
+      "title": "论文｜What's in a Sign Token? Designing Motion Tokens for Multilingual Sign Language Generation",
+      "origin_title": "What's in a Sign Token? Designing Motion Tokens for Multilingual Sign Language Generation",
+      "summary": "来源：arXiv cs.CL。原题「What's in a Sign Token? Designing Motion Tokens for Multilingual Sign Language Generation」。英文摘要：Token-based Sign Language Generation (SLG) translates text into discrete codes of 3D sign motion with a language model, so the tokens bound what it can sign. Detailed tokens keep the handshapes and facial expressions that carry meaning but are hard to predict from text, whereas coarse tokens are easy to predict but lose this detail. We argue that a good sign token is not the one that reconstructs …",
+      "url": "https://arxiv.org/abs/2612.15280",
+      "arxiv_url": "https://arxiv.org/abs/2612.15280",
+      "updated_at": "2026-12-09T16:44:42Z",
+      "author": "Alexandre Symeonidis-Herzig, Ozge Mercanoglu Sincan, Richard Bowden",
+      "category": "cs.CL",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.CL"
+        ]
+      },
+      "hook": "arXiv cs.CL · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15280",
+      "arxiv_id": "2612.15280",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15280",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15271",
+      "name": "Cooperation Bench: Tools Are Easy, People Are Hard",
+      "title": "论文｜Cooperation Bench: Tools Are Easy, People Are Hard",
+      "origin_title": "Cooperation Bench: Tools Are Easy, People Are Hard",
+      "summary": "来源：arXiv cs.CL。原题「Cooperation Bench: Tools Are Easy, People Are Hard」。英文摘要：An agent can get every tool call right and still fail the job. Large language model (LLM) agents are starting to take on office work for enterprises, such as reading mail, updating records, and drafting documents, yet existing benchmarks mostly grade whether an agent can handle its tools. This work is done with other people, and that is the hard part: asking the colleague who knows, waiting for th…",
+      "url": "https://arxiv.org/abs/2612.15271",
+      "arxiv_url": "https://arxiv.org/abs/2612.15271",
+      "updated_at": "2026-12-09T16:37:57Z",
+      "author": "Razvan-Gabriel Dumitru, Tu Trinh, Edgar Arakelyan, Kelvin Luu, Rohit Agarwal, Andrew Liu",
+      "category": "cs.CL",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.CL"
+        ]
+      },
+      "hook": "arXiv cs.CL · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15271",
+      "arxiv_id": "2612.15271",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15271",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15249",
+      "name": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+      "title": "论文｜HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+      "origin_title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+      "summary": "来源：arXiv cs.CL。原题「HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses」。英文摘要：Recursive self-improvement allows agents to automate part of harness design by revising the software that governs how they act. Testing candidate edits across tasks requires repeated model calls and environment interactions. A world model could reduce this cost by predicting edit effects before execution. Yet one-step scores can undervalue edits that enable later gains, and a fixed model may lose …",
+      "url": "https://arxiv.org/abs/2612.15249",
+      "arxiv_url": "https://arxiv.org/abs/2612.15249",
+      "updated_at": "2026-12-09T16:27:07Z",
+      "author": "Jiakang Yu, Yun Chen, Jian Yang, Pinyan Lu, Guanhua Chen",
+      "category": "cs.CL",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.CL"
+        ]
+      },
+      "hook": "arXiv cs.CL · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15249",
+      "arxiv_id": "2612.15249",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15249",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15217",
+      "name": "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs",
+      "title": "论文｜OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs",
+      "origin_title": "OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs",
+      "summary": "来源：arXiv cs.CL。原题「OTKnow: Measuring Closed-Book Factual Knowledge of Operational Technology Devices in LLMs」。英文摘要：Before LLM-based agents can safely operate and configure operational technology (OT) devices, we need to measure their baseline knowledge about those devices from their training data alone. Existing benchmarks use closely related methodology or apply to a similar domain, but none of those reviewed combine closed-book recall of actionable OT device facts (settings, commands, point maps) with an ora…",
+      "url": "https://arxiv.org/abs/2612.15217",
+      "arxiv_url": "https://arxiv.org/abs/2612.15217",
+      "updated_at": "2026-12-09T16:05:04Z",
+      "author": "Gary Hahn, Samuel Hildebrand, Patience Yockey, Ethan Holland, Aaron Werth, Raymond Borges Hink",
+      "category": "cs.CL",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.CL"
+        ]
+      },
+      "hook": "arXiv cs.CL · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15217",
+      "arxiv_id": "2612.15217",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15217",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15190",
+      "name": "PacìMT: Advancing Machine Translation for Underserved Eastern Lombard",
+      "title": "论文｜PacìMT: Advancing Machine Translation for Underserved Eastern Lombard",
+      "origin_title": "PacìMT: Advancing Machine Translation for Underserved Eastern Lombard",
+      "summary": "来源：arXiv cs.CL。原题「PacìMT: Advancing Machine Translation for Underserved Eastern Lombard」。英文摘要：Eastern Lombard has almost no parallel data and no translation system of its own, and current LLMs do not write it reliably. We build Pac{ì}MT, the first Italian-to-Eastern Lombard machine translation models, from few, readily available data from dictionaries, sayings, a Gospel translation, and 27k untranslated sentences. We compare eight LLMs with seven prompting strategies, and four model types …",
+      "url": "https://arxiv.org/abs/2612.15190",
+      "arxiv_url": "https://arxiv.org/abs/2612.15190",
+      "updated_at": "2026-12-09T15:50:56Z",
+      "author": "Edoardo Signoroni, Pavel Rychlý",
+      "category": "cs.CL",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.CL"
+        ]
+      },
+      "hook": "arXiv cs.CL · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15190",
+      "arxiv_id": "2612.15190",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15190",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15189",
+      "name": "CoSTA: Conversation State-Aware Routing for Multi-Turn Assistants",
+      "title": "论文｜CoSTA: Conversation State-Aware Routing for Multi-Turn Assistants",
+      "origin_title": "CoSTA: Conversation State-Aware Routing for Multi-Turn Assistants",
+      "summary": "来源：arXiv cs.CL。原题「CoSTA: Conversation State-Aware Routing for Multi-Turn Assistants」。英文摘要：Language-model routing must match model capabilities to task demands that may be unclear from the latest user message in multi-turn conversations. We introduce CoSTA (Conversation State-aware Tier Assignment), which uses a fine-tuned open-weight router to select one of four ordered model tiers before the assistant generates its response. Inputs include the current user message, summaries of earlie…",
+      "url": "https://arxiv.org/abs/2612.15189",
+      "arxiv_url": "https://arxiv.org/abs/2612.15189",
+      "updated_at": "2026-12-09T15:50:26Z",
+      "author": "Bhavyaa Goyal, Kartik Basavaraj Angadi, Wiktor Sobanski, Sourav Verma, Hooman Sedghamiz, Knarig Arabshian",
+      "category": "cs.CL",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.CL"
+        ]
+      },
+      "hook": "arXiv cs.CL · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15189",
+      "arxiv_id": "2612.15189",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15189",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15175",
+      "name": "vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms",
+      "title": "论文｜vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms",
+      "origin_title": "vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms",
+      "summary": "来源：arXiv cs.CL。原题「vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms」。英文摘要：Contrastive Language-Image Pre-training (CLIP) compares L2-normalized features, discarding their pre-normalized norms from cross-modal matching. These discarded norms, however, may still be informative; we observe that retrieval failures anchored by low-norm images tend to drift toward weakly related captions, whereas those anchored by high-norm images still describe similar scenes. As a modeling …",
+      "url": "https://arxiv.org/abs/2612.15175",
+      "arxiv_url": "https://arxiv.org/abs/2612.15175",
+      "updated_at": "2026-12-09T15:42:50Z",
+      "author": "Shota Sato, Hajime Kiyama, Tosho Hirasawa, Mamoru Komachi",
+      "category": "cs.CL",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.CL"
+        ]
+      },
+      "hook": "arXiv cs.CL · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15175",
+      "arxiv_id": "2612.15175",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15175",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15137",
+      "name": "Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice",
+      "title": "论文｜Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice",
+      "origin_title": "Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice",
+      "summary": "来源：arXiv cs.CL。原题「Atlas-Patent: Developing a High-Fidelity Search Agent for Patent Practice」。英文摘要：We introduce Atlas-Patent, a high-fidelity agentic search system that we developed and deployed to support complex, constraint-driven searches in patent practice. Here, fidelity goes beyond conventional retrieval precision: it refers to faithful adherence to user-specified constraints, judgments grounded in the original source text, and verifiable supporting evidence. In this report, we trace the …",
+      "url": "https://arxiv.org/abs/2612.15137",
+      "arxiv_url": "https://arxiv.org/abs/2612.15137",
+      "updated_at": "2026-12-09T15:21:39Z",
+      "author": "Inhyuk Cho, Ji Yong Cho, Sungik Choi, Jaeyeon Kihm, Geon-Hyeong Kim, Jaeyoung Kim",
+      "category": "cs.CL",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.CL"
+        ]
+      },
+      "hook": "arXiv cs.CL · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15137",
+      "arxiv_id": "2612.15137",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15137",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15133",
+      "name": "Knowledge Access Control for Large Language Models: Foundations, Frameworks, and Techniques",
+      "title": "论文｜Knowledge Access Control for Large Language Models: Foundations, Frameworks, and Techniques",
+      "origin_title": "Knowledge Access Control for Large Language Models: Foundations, Frameworks, and Techniques",
+      "summary": "来源：arXiv cs.CL。原题「Knowledge Access Control for Large Language Models: Foundations, Frameworks, and Techniques」。英文摘要：Large language models (LLMs) encode knowledge in shared parameters and may access external resources at inference time, complicating the identification and delineation of protected objects. Knowledge access control (KAC) governs access to this knowledge and the use of model capabilities according to subject permissions and runtime context. We develop an end-to-end analytical framework spanning aut…",
+      "url": "https://arxiv.org/abs/2612.15133",
+      "arxiv_url": "https://arxiv.org/abs/2612.15133",
+      "updated_at": "2026-12-09T15:19:43Z",
+      "author": "Yi Sun, Yu Zheng, Zhengya Wu, Kun Ding, Xinjian Ma, Wenning Hao",
+      "category": "cs.CL",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.CL"
+        ]
+      },
+      "hook": "arXiv cs.CL · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15133",
+      "arxiv_id": "2612.15133",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15133",
+      "_channel": "papers",
+      "_pretranslated": true
+    },
+    {
+      "id": "arxiv-2612.15124",
+      "name": "A Survey on Representing Linguistic Style: Challenges and Opportunities",
+      "title": "论文｜A Survey on Representing Linguistic Style: Challenges and Opportunities",
+      "origin_title": "A Survey on Representing Linguistic Style: Challenges and Opportunities",
+      "summary": "来源：arXiv cs.CL。原题「A Survey on Representing Linguistic Style: Challenges and Opportunities」。英文摘要：Although representation learning has transformed semantic modeling in NLP, representations of linguistic style remain underexplored--partly due to conflicting definitions of style within and beyond NLP or unclear immediate advantages of separate style representations. In this survey, we provide an overview of style conceptualizations in NLP and (socio-)linguistics and suggest a definition of style…",
+      "url": "https://arxiv.org/abs/2612.15124",
+      "arxiv_url": "https://arxiv.org/abs/2612.15124",
+      "updated_at": "2026-12-09T15:10:33Z",
+      "author": "Anna Wegmann, Cristina Aggazzotti, Rafael Rivera Soto, Dong Nguyen",
+      "category": "cs.CL",
+      "contexts": {
+        "topics": [
+          "arxiv",
+          "cs.CL"
+        ]
+      },
+      "hook": "arXiv cs.CL · 可开 alphaXiv 讨论",
+      "disclaimer": "预印本，未经同行评审；请点原文核实。",
+      "source": "arXiv",
+      "paper_id": "2612.15124",
+      "arxiv_id": "2612.15124",
+      "alphaxiv_url": "https://www.alphaxiv.org/abs/2612.15124",
+      "_channel": "papers",
+      "_pretranslated": true
+    }
+  ],
+  "meta": {
+    "hf": "https://huggingface.co/api/daily_papers",
+    "arxiv": "https://export.arxiv.org/api/query",
+    "alphaxiv_pattern": "https://www.alphaxiv.org/abs/<id>"
+  }
+}
