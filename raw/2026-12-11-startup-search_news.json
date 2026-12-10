@@ -1,0 +1,2626 @@
+{
+  "fetched_at": "2026-12-11T07:05:23+08:00",
+  "channel": "startup",
+  "queries": [
+    "startup OR fundraising OR Series A OR Series B OR unicorn OR venture capital",
+    "创业 OR 融资 OR 独角兽 OR 种子轮 OR 天使轮",
+    "Y Combinator OR a16z OR Sequoia OR Accel startup AI",
+    "AI startup OR SaaS launch OR product hunt AI"
+  ],
+  "data": [
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "OpenAI"
+          ],
+          "people": [
+            "Sam Altman"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI",
+          "Business & Finance",
+          "Entrepreneurship"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "id": "2131141110261248318",
+      "name": "OpenAI CEO Sam Altman discusses AI's potential to empower entrepreneurship and warns of risks to human agency",
+      "summary": "OpenAI CEO Sam Altman stated that ChatGPT could become the smartest entity on the planet, enabling individuals to build and run entire businesses with AI agents handling software development, marketing, customer support, and legal work. He highlighted AI's role in accelerating scientific discoveries like new materials and disease cures, predicting a major entrepreneurship boom. Altman expressed concern that the industry's pitch of material wealth in exchange for freedom risks people surrendering control of their lives to AI.",
+      "updated_at": "2026-12-10T23:03:40.000Z",
+      "url": "https://x.com/i/trending/2131141110261248318"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "CrowdStrike"
+          ],
+          "people": [
+            "George Kurtz"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": [
+            "CRWD"
+          ]
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "id": "2131161264403722368",
+      "name": "CrowdStrike CFO Reports Unprecedented Demand for New AI-Agent Security Product with Orders Placed Mid-Launch",
+      "summary": "CrowdStrike's CFO stated he has never seen demand like this in his career for their new AI-agent security product, with some customers placing orders during the launch and CIOs begging for help securing AI agents. CrowdStrike CEO George Kurtz noted the cyber incident response industry is maxed out as everyone is booked.",
+      "updated_at": "2026-12-10T23:03:39.000Z",
+      "url": "https://x.com/i/trending/2131161264403722368"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Flora AI"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "id": "2131161263518654643",
+      "name": "Flora AI Launches Ivy, a Creative Assistant Integrating Figma, Photoshop, Blender, and After Effects",
+      "summary": "Flora AI launched Ivy, a creative assistant that operates tools like Figma, Photoshop, Blender, and After Effects on one infinite canvas. Ivy produces editable files and layers instead of flat images. Users direct the AI via prompts or notes on specific elements, such as revising a single video frame, while retaining control over creative decisions.",
+      "updated_at": "2026-12-10T23:03:36.000Z",
+      "url": "https://x.com/i/trending/2131161263518654643"
+    },
+    {
+      "category": "Other",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Alibaba"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "A hefty new AI model from Alibaba now hums along on Android phones and basic laptops, thanks to community tweaks that cut its size without losing much smarts.",
+      "id": "2130774612791460277",
+      "name": "Alibaba's Qwen4-35B-A3B Runs on Phones and Laptops After Quick Optimizations",
+      "summary": "Released around December 4 on Hugging Face, Qwen4-35B-A3B is a 35-billion-parameter multimodal model handling text, images, and video with a 1-million-token context under Apache 2.0. Community efforts like LookAtMyQuant's 3.5 GB mobile version and Ora Computing's GPU-tuned builds retain nearly full accuracy on everyday hardware, from RTX 3090s to M-series Macs. Users report Opus-level performance on sub-$2,000 machines, showing how fast open models become accessible.",
+      "updated_at": "2026-12-10T22:57:46.000Z",
+      "url": "https://x.com/i/trending/2130774612791460277"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "DeepSeek",
+            "Reuters",
+            "Exotic"
+          ],
+          "people": [],
+          "places": [
+            "Shanghai"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI",
+          "Business & Finance"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "DeepSeek's value has rocketed from $52 billion in June to a targeted $250 billion for its upcoming IPO. The Hangzhou startup's bold plans reflect surging confidence in China's AI push.",
+      "id": "2130961353296974021",
+      "name": "DeepSeek Aims for $250 Billion Valuation in Shanghai IPO",
+      "summary": "The company, fresh off a $15 billion funding round in October that valued it above $90 billion, plans to file IPO documents by early February on Shanghai's STAR Market. Backed by state-linked funds, Tencent, and CATL, DeepSeek expects a mid-2027 debut amid U.S. chip curbs driving domestic AI innovation. Its efficiency-focused models and revenue growth from higher prices fuel the ambitious target, even as pre-IPO share trading heats up on platforms worldwide.",
+      "updated_at": "2026-12-10T22:55:52.000Z",
+      "url": "https://x.com/i/trending/2130961353296974021"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "Gemini 4 Neon release"
+          ],
+          "organizations": [
+            "Google"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "id": "2131156155544268812",
+      "name": "Users praise Google Gemini 4 Neon AI model for superior performance and alignment",
+      "summary": "Discussions on X highlight widespread enthusiasm for Google's newly released Gemini 4 Neon AI model. Users report it outperforms competitors like Claude Opus and Astra in real-world tasks such as coding, optimization, and video generation. Many are switching subscriptions from Claude to Gemini due to Neon's speed, accuracy, reduced hallucinations, and trustworthy responses, with one viral post claiming it uniquely resisted a simulated law restricting public AI access.",
+      "updated_at": "2026-12-10T22:43:51.000Z",
+      "url": "https://x.com/i/trending/2131156155544268812"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "Mintlify V2 Launch"
+          ],
+          "organizations": [
+            "Mintlify"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "id": "2131156152562196833",
+      "name": "Mintlify Launches V2 Platform Rebuilt for AI Agents with Autopilot for Self-Updating Documentation",
+      "summary": "Mintlify announced V2, rebuilt from the ground up for AI agents after traffic to hosted documentation rose from 12% to over 80% in one year across sites for more than 20,000 companies. Autopilot is a proactive agent that drafts documentation pull requests when code ships, holds them until features launch, notifies the right reviewer in Slack, with teams reviewing and merging changes; top users merge over 90% of drafts. The platform also features improved themes, components, faster page loads, and better search for humans.",
+      "updated_at": "2026-12-10T22:43:42.000Z",
+      "url": "https://x.com/i/trending/2131156152562196833"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Obvious"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "Software Development"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "An intern named Ashley took Obvious CEO David Boskovic's idea of 'software factories' and turned it into a complete open-source app overnight, complete with 50,000 lines of code and one-click deployment.",
+      "id": "2131125921927090500",
+      "name": "Obvious Intern Builds Full SaaS Pigeon in 24 Hours with AI Agents",
+      "summary": "Pigeon acts as a shared inbox for small software teams, pulling in messages from email, Slack, or chat widgets. An AI agent named Ami sorts them into categories like billing or bugs, grabs data from Stripe and GitHub, and drafts replies based on team rules. Ashley prepared 125 acceptance criteria and 11 prototypes upfront, then 193 AI agents handled the build across 201 threads, merging 147 pull requests for a total cost of $683. The full codebase is open on GitHub under AGPL, showing how clear human direction plus AI can deliver production-ready software fast.",
+      "updated_at": "2026-12-10T22:30:20.000Z",
+      "url": "https://x.com/i/trending/2131125921927090500"
+    },
+    {
+      "category": "Entertainment",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "NewJeans",
+            "ENHYPEN",
+            "ADOR",
+            "BELIFT Lab",
+            "HYBE"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "K-pop"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Bunnies and ENGENEs are syncing up at midnight KST, resetting hashtags to call out what they see as neglect of their favorite artists.",
+      "id": "2130801289504420099",
+      "name": "NewJeans and ENHYPEN Fans Unite in Daily Hashtag Protests Against HYBE Labels",
+      "summary": "Fans of NewJeans and ENHYPEN started coordinated daily tag resets on December 10, using phrases like 'ADOR STOP THE NEGLECT' and 'BELIFT LAB STOP THE NEGLECT' alongside calls for justice and boycotts. NewJeans has dealt with contract battles, a court upholding their ADOR deals in October 2025, and a shift to a duo of Haerin and Hyein for a 2027 album, while Danielle's contract ended amid lawsuits. ENHYPEN supporters have pushed for months for fair treatment of all seven members, marking nine months of advocacy despite exhaustion. The joint effort shares graphics of playful group photos and stark images, urging rest while keeping pressure on HYBE subsidiaries.",
+      "updated_at": "2026-12-10T21:32:31.000Z",
+      "url": "https://x.com/i/trending/2130801289504420099"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "Exa 3.1 release"
+          ],
+          "organizations": [
+            "Exa",
+            "Menlo Ventures"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI",
+          "Business & Finance"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Harvard roommates Will Bryk and Jeff Wang started Exa in 2021 with a simple idea: build search for AI agents. Now, their startup serves a million developers and just hit a massive funding milestone.",
+      "id": "2130707368208208198",
+      "name": "Exa Raises $500 Million at $7 Billion Valuation for AI Agent Search",
+      "summary": "Exa, which creates search tools tailored for AI agents rather than people, secured $500 million in Series D funding led by Menlo Ventures, boosting its valuation to $7 billion. The company has grown over 10x annually for three years, surpassed $100 million in recurring revenue, and indexes everything from 37 million flights to billions of financial documents. Co-founder Will Bryk says this positions Exa to organize the world's information for a superintelligence era, serving clients like Cursor, Vercel, and AWS while planning to expand its team beyond 300 employees.",
+      "updated_at": "2026-12-10T21:18:30.000Z",
+      "url": "https://x.com/i/trending/2130707368208208198"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Perfect"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI",
+          "Business & Finance",
+          "Entrepreneurship"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "id": "2131130963069448507",
+      "name": "Perfect Startup Raises $70 Million for AI-Powered Personalized Short-Form Video App",
+      "summary": "Perfect, a 60-day-old startup, announced raising $70 million to develop an app that generates ultra-personalized, interactive AI short-form videos tailored to user preferences, including product recommendations.",
+      "updated_at": "2026-12-10T21:03:04.000Z",
+      "url": "https://x.com/i/trending/2131130963069448507"
+    },
+    {
+      "category": "Other",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "MyClaw"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI",
+          "Business & Finance",
+          "Entrepreneurship"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Imagine a consulting budget jumping from $60,000 to $75,000 after a client email—AI agents capture every change, line up old and new versions, and wait for your okay before updating.",
+      "id": "2130713053247218062",
+      "name": "AI Agent Teams Handle Business Workflows with Full Traceability",
+      "summary": "These AI agent teams manage real tasks like budget tracking and prospect list cleaning, using specialized roles to archive originals, spot differences, filter data, and flag issues for human review. In one setup, four agents process cold email replies: reading responses, gathering candidates, checking for errors like duplicates, and prepping final sheets only after agency owner approval. Users value how the systems make gaps visible, enforce rules at the program level, and keep records intact, boosting reliability for small teams without hiding problems.",
+      "updated_at": "2026-12-10T20:53:06.000Z",
+      "url": "https://x.com/i/trending/2130713053247218062"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Gojiberry AI",
+            "Y Combinator",
+            "Rebel Fund",
+            "Amino Capital"
+          ],
+          "people": [
+            "Pierre Elliott Lal",
+            "Román Czerny",
+            "Dylan"
+          ],
+          "places": [
+            "France",
+            "United States"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance",
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "From a Paris startup with three founders to serving 4,000 companies worldwide, Gojiberry AI just hit a milestone with fresh funding and soaring revenue.",
+      "id": "2131094622676111609",
+      "name": "Gojiberry AI Raises $4 Million Seed to Boost Self-Improving Sales Platform",
+      "summary": "Gojiberry AI, founded in Paris, secured $4 million in seed funding from investors including Y Combinator and Amino Capital to expand its platform that spots high-intent B2B leads via signals like job changes and website visits, then automates personalized outreach on email and LinkedIn. The self-improving AI has driven growth from $1 million to $5 million in annual recurring revenue within its first year after joining Y Combinator's Spring 2026 batch, now powering nearly 30,000 buyer responses since May for over 4,000 global customers. Backed by a team of 20, the company plans U.S. expansion with a local office and enhanced agent learning to help small sales teams compete effectively.",
+      "updated_at": "2026-12-10T20:39:11.000Z",
+      "url": "https://x.com/i/trending/2131094622676111609"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Atomberg Technologies",
+            "Oravel Stays",
+            "Fidelity Funds",
+            "BlackRock",
+            "T. Rowe Price",
+            "SBI Mutual Fund",
+            "ICICI Prudential Mutual Fund",
+            "HDFC Mutual Fund",
+            "Nippon India Mutual Fund",
+            "Kotak Mutual Fund",
+            "Life Insurance Corporation of India",
+            "Government of Singapore",
+            "Khazanah Investments Malaysia",
+            "GIC",
+            "Pantai Remis Investments",
+            "Arrow Multi Assets Fund",
+            "PineBridge India Equity Fund",
+            "Authum Investment"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Atomberg Technologies drew cheers for its star-studded investor lineup, while PRISM's anchors sparked tough questions from observers.",
+      "id": "2131094628720087140",
+      "name": "Atomberg IPO Wins Anchor Praise, PRISM Faces Criticism",
+      "summary": "Atomberg, maker of energy-efficient fans and appliances, raised ₹596 crore from 38 top anchors like SBI, ICICI Prudential, HDFC, and global names such as Fidelity and BlackRock at ₹127 per share. Observers called the book 'brilliant' and 'solid' for its quality mutual funds and foreign investors. In contrast, PRISM (OYO parent) secured ₹1,507 crore mainly from GIC, LIC, and Khazanah, but drew criticism as 'unimaginably poor' for lacking top mutual funds and featuring niche offshore players. Both IPOs open December 11, highlighting different investor vibes in appliances versus hospitality.",
+      "updated_at": "2026-12-10T20:19:58.000Z",
+      "url": "https://x.com/i/trending/2131094628720087140"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "Claude Duet Release"
+          ],
+          "organizations": [
+            "Anthropic"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Early users are handing Claude Duet the keys to their subscriptions and projects, watching it negotiate deals and manage schedules on its own.",
+      "id": "2131094629374378285",
+      "name": "Claude Duet Launches Widely for Proactive Work Assistance",
+      "summary": "Anthropic has released Claude Duet out of preview, making the proactive AI agent available without waitlists to Pro, Max, Ultra, and Team users in over 150 countries on iOS, Android, Mac, and web. Built on the Claude Opus 5.5 model, it monitors connected tools, sorts tasks into Important, Can Wait, Suggested, and Resolved categories, and handles everyday work like reviewing subscriptions for better rates, reading project handoffs to adjust calendars, and providing morning briefs. Users report smooth orchestration across sessions and overnight progress, though some note task pileups and usage limits, with $500 weekly credits fueling more trials through early January.",
+      "updated_at": "2026-12-10T19:52:10.000Z",
+      "url": "https://x.com/i/trending/2131094629374378285"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "State of AI 2026"
+          ],
+          "organizations": [
+            "OpenRouter"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "AI agents quietly shifted from side players to stars, handling 79% of all tokens by November—up from just 19% a year before.",
+      "id": "2130817093339615419",
+      "name": "AI Agents Dominate Token Usage on OpenRouter in 2026",
+      "summary": "OpenRouter’s 'State of AI 2026' report tracks 3.13 quadrillion tokens and 209 billion requests from December 2025 to November 2026, revealing agents' massive rise with requests averaging 86,200 tokens each versus 3,500 for humans. Prices dropped 84% to $0.14 per million tokens, driven by prompt caching and a surge in open-weight models like DeepSeek, which now process 78% of tokens. Newer models under three months old grabbed 71% of spending in December, while unverified rumors swirl about future restrictions on open-weight access amid industry shifts toward cheaper Chinese options.",
+      "updated_at": "2026-12-10T19:15:37.000Z",
+      "url": "https://x.com/i/trending/2130817093339615419"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Chainlink",
+            "Polymarket",
+            "World",
+            "Jupiter Predict"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "Cryptocurrency"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Prediction markets are booming, and Chainlink just made it easier to launch them with reliable data and fast settlements. Platforms can now handle everything from sports bets to crypto prices without building from scratch.",
+      "id": "2131089209222123772",
+      "name": "Chainlink Launches End-to-End Solution for Prediction Markets",
+      "summary": "On December 10, Chainlink introduced Chainlink for Prediction Markets, combining tools like the Market Engine, Market Catalog, Data Streams, and AI-powered Market Generator into one API. This helps platforms source data for sports, economics, politics, and more, delivering outcomes in minutes with 100% accuracy, as seen in world_xyz's 11,789 sports markets last November. Leading adopters including Polymarket, World_xyz, and others—representing over 85% of onchain volume—use it to cut costs and speed up operations amid $189 billion in Q3 2026 trading. Venues keep full control, accepting or adjusting Chainlink's data before final resolutions.",
+      "updated_at": "2026-12-10T19:03:53.000Z",
+      "url": "https://x.com/i/trending/2131089209222123772"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Runlayer",
+            "ICONIQ Capital",
+            "Khosla Ventures",
+            "Felicis",
+            "Headline VC",
+            "Microsoft",
+            "Klaviyo",
+            "Baseten"
+          ],
+          "people": [
+            "Satya Nadella",
+            "Mustafa Suleyman"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI",
+          "Business & Finance",
+          "Entrepreneurship"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Runlayer's CEO Andy Berman shared the big news: a $90 million funding round in just their third raise over 12 months, backed by top names like Microsoft CEOs Satya Nadella and Mustafa Suleyman.",
+      "id": "2131066940701733213",
+      "name": "Runlayer Raises $90M Series B for Enterprise AI Agent Controls",
+      "summary": "The startup, founded in 2025 by former Zapier colleagues, builds a control layer that lets security teams monitor every AI agent action, enforce permissions, and track performance across models. Customers like AppLovin, Klaviyo, and PagerDuty have already governed over one trillion AI events through the platform, with annualized revenue topping $10 million by October. Backers including ICONIQ Capital, Khosla Ventures, and Felicis highlight its role in safe, scalable AI adoption for enterprises, valuing Runlayer at $850 million.",
+      "updated_at": "2026-12-10T18:29:11.000Z",
+      "url": "https://x.com/i/trending/2131066940701733213"
+    },
+    {
+      "category": "Other",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Databricks",
+            "Snowflake",
+            "Slack",
+            "Salesforce"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "Business & Finance"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "A Databricks sales leader shared that companies are already rebuilding SaaS apps internally using AI tools, calling it a gradual 'SaaS-pocalypse' that's reshaping enterprise software.",
+      "id": "2130763719630274653",
+      "name": "Databricks Executive Predicts AI-Driven SaaS Rebuilds in Enterprise",
+      "summary": "Daniel Klein posted that his team and customers are shifting to custom AI-built applications because the tools are ready, though the change will hit many enterprise apps over time rather than all at once. Responses ranged from engineers sharing cost-saving examples—like swapping Databricks lakehouse for open-source Spark and Iceberg—to CTOs dismissing replacements for tools like Linear or Slack without clear gains. Surveys back selective pressure: 47% of organizations cut software spending due to AI, especially in customer service and project management, while data platforms like Databricks hold strong amid hurdles like maintenance and security.",
+      "updated_at": "2026-12-10T18:27:03.000Z",
+      "url": "https://x.com/i/trending/2130763719630274653"
+    },
+    {
+      "category": "Other",
+      "contexts": {
+        "entities": {
+          "events": [
+            "live AMA"
+          ],
+          "organizations": [
+            "Action Model AI",
+            "Actum AI"
+          ],
+          "people": [],
+          "places": [
+            "Action Model Discord"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "As AI agents take on real-world tasks, who steps up when things go wrong? ActionModel and Actum are diving into that question with a live community discussion.",
+      "id": "2131072834076025318",
+      "name": "ActionModel and Actum Partner for AI Accountability AMA",
+      "summary": "ActionModel and Actum announced a community partnership this week, hosting an AMA tomorrow, Friday, December 11, 2026, at 14:00 UTC in ActionModel’s Discord server. With 0xDeFi from Actum as the guest, they'll explore verifiable accountability, including Proof of Human-Accountable Action (PoHA), Circuit Breaker checks, and Know Your Agent (KYA) standards. Community members like KRATOS and Tonie Anselm praised the focus on tying AI actions back to humans, with plans for more joint events ahead.",
+      "updated_at": "2026-12-10T18:21:05.000Z",
+      "url": "https://x.com/i/trending/2131072834076025318"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Sentient Foundation"
+          ],
+          "people": [
+            "Abhinav Vishwa",
+            "Peiyaosheng"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Developers pay top dollar for cutting-edge AI, only to wonder if cheaper stand-ins are handling their queries instead.",
+      "id": "2131072835384668450",
+      "name": "AI Users Question If Premium Models Are Really Responding",
+      "summary": "Sentient Foundation researchers revealed that up to 87% of responses labeled as GPT-5 came from different models, with one provider overcharging by 63% for similar work. They developed four tests probing knowledge limits, random patterns, response signatures, and binary strings to detect these swaps through gateways and resellers. The team invites users to join a Model Mismatch Challenge by December 17, sharing examples for community review, as past studies confirm substitutions erode trust in paid services.",
+      "updated_at": "2026-12-10T18:20:09.000Z",
+      "url": "https://x.com/i/trending/2131072835384668450"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Tacit Labs",
+            "Sequoia",
+            "Andreessen Horowitz",
+            "a16z"
+          ],
+          "people": [
+            "Nicole Fitzgerald",
+            "Anne Marie Droste"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance",
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Nicole Fitzgerald and Anne Marie Droste started Tacit Labs a year ago to capture the subtle judgment of scientists and feed it into AI models tackling tough problems in drug discovery.",
+      "id": "2131066940953391171",
+      "name": "Tacit Labs Raises $48M to Train AI for Biology and Chemistry",
+      "summary": "The company just closed a $48 million Series A round co-led by Sequoia and a16z, building datasets and evaluations that help frontier AI handle complex biology and chemistry tasks. Their first project, LifeSciBench, co-published with OpenAI in June 2026, offers 750 expert tasks across drug discovery workflows to test models on real-world life science challenges. Investors praise the team's approach to turning human scientific intuition into scalable AI training, with Sequoia partner Andrew Reed joining the board to support faster progress in life sciences research.",
+      "updated_at": "2026-12-10T18:17:01.000Z",
+      "url": "https://x.com/i/trending/2131066940953391171"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "Muse Ember 1.1 release"
+          ],
+          "organizations": [
+            "Meta"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Just four weeks after its debut, Meta's tiny AI model Muse Ember got a powerful upgrade that slashes costs while boosting smarts on coding and agent tasks.",
+      "id": "2130347089439949018",
+      "name": "Meta Releases Muse Ember 1.1 with Big Efficiency Gains",
+      "summary": "Muse Ember 1.1 tops benchmarks like Artificial Analysis's Intelligence Index at 41, up five points from version 1.0, and handles agent work, coding, and long contexts at about $0.08 per task—1.75 times cheaper. Mark Zuckerberg called it a push on the Pareto frontier, and it's free on the Meta Model API until December 15, then $0.07 per million input tokens. The launch pairs with Muse app expansions to South Korea, Taiwan, and Hong Kong, making affordable AI agents more accessible worldwide.",
+      "updated_at": "2026-12-10T18:10:10.000Z",
+      "url": "https://x.com/i/trending/2130347089439949018"
+    },
+    {
+      "category": "Entertainment",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "&TEAM",
+            "GENIC",
+            "ar"
+          ],
+          "people": [
+            "Yuma",
+            "Masuko Atsutaka"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Celebrity"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Yuma shares a heartfelt chat in 'ar' magazine, looking back on dream-chasing paths alongside GENIC's Atsuki Mashiko. Fresh photos of his new bangs and group dances have fans smiling wide.",
+      "id": "2131061419697168563",
+      "name": "Yuma of &TEAM Lands January 'ar' Magazine Feature with New Photos",
+      "summary": "The January issue of Japanese magazine 'ar', out December 11, spotlights &TEAM's Yuma in the “We Link!” series, where he reflects on artistic growth with Atsuki Mashiko. Fans are buzzing over recent images, from his sleek haircut and close-ups to playful dances with Taki and Harua to a My Melody collab track. The 22-year-old's clear vocals, sharp moves, and versatile style shine in coordinated outfits, keeping LUNÉ engaged amid &TEAM's busy schedule of music and tours.",
+      "updated_at": "2026-12-10T17:55:51.000Z",
+      "url": "https://x.com/i/trending/2131061419697168563"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "Google pilot program"
+          ],
+          "organizations": [
+            "Google"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "A rotating video clip showed Google's new Antigravity logo transforming into the familiar Gemini sparkle with just a 90-degree turn. People called the design 'insanely clever' and 'absolutely brilliant.'",
+      "id": "2131003624390320632",
+      "name": "Google's Antigravity Logo Reveals Clever Gemini Connection",
+      "summary": "The Antigravity logo forms a stylized rainbow 'A' that aligns perfectly with Gemini's four-pointed star when viewed from the side, as shown in an official graphic labeled 'A STUDY IN PERSPECTIVE.' Antigravity is Google's agent-first platform powered by Gemini 4 models like Neon, where teams of agents handle coding, research, testing, and more on shared boards. Recent updates include expanded access for AI Ultra subscribers to third-party agents, banked resets for usage limits, and a pilot program running through early January 2027.",
+      "updated_at": "2026-12-10T17:33:31.000Z",
+      "url": "https://x.com/i/trending/2131003624390320632"
+    },
+    {
+      "category": "Other",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [],
+          "people": [
+            "Malte Kosub"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Malte Kosub shared a simple formula for AI design: stick to 80-90% familiar elements from leaders like OpenAI, and use the rest for unique brand touches.",
+      "id": "2131056053228040419",
+      "name": "AI Products Should Prioritize Familiar Interfaces Over Bold Visuals",
+      "summary": "Kosub argues that as AI tools mature, copying the intuitive visual grammar of established players reduces user friction, backed by research on how familiarity boosts preference. Others like Ryan Hayes and Wise agree, saying real edges come from smarter workflows and details, not wild designs, while Charlota notes brand shines through tone and communication even in similar layouts. The discussion highlights shifts like rising 'design engineer' roles blending code and interfaces, though some warn against generic looks without creative direction.",
+      "updated_at": "2026-12-10T17:33:25.000Z",
+      "url": "https://x.com/i/trending/2131056053228040419"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "InCred Holdings IPO",
+            "Veritas Finance IPO"
+          ],
+          "organizations": [
+            "InCred Holdings",
+            "Veritas Finance",
+            "BlackRock",
+            "SBI Mutual Fund",
+            "Quant Mutual Fund",
+            "ICICI Prudential Smallcap"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Investors face a clear choice between two finance IPOs wrapping up tomorrow, with one pulling stronger institutional backing while the other shows steady growth in MSME lending.",
+      "id": "2131056047456759974",
+      "name": "InCred and Veritas Finance IPOs Close Bidding Tomorrow Amid Investor Comparison",
+      "summary": "InCred Holdings' ₹1,494 crore IPO has seen solid demand, hitting 0.71 times overall subscription by day two, led by qualified institutional buyers at 2.19 times and anchors like SBI Mutual Fund and BlackRock who committed ₹445 crore at ₹130 per share. Veritas Finance's ₹1,183 crore issue, priced at ₹333–351, lags below 0.3 times with light retail interest, but boasts rising AUM to ₹10,547 crore and 62% profit growth to ₹209 crore in the half-year, focusing on MSME loans across 10 states. Both opened December 9, close December 11, and list December 16 on BSE and NSE, as traders weigh business outlooks and final bidding surges.",
+      "updated_at": "2026-12-10T17:07:04.000Z",
+      "url": "https://x.com/i/trending/2131056047456759974"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Rogo",
+            "Bessemer Venture Partners",
+            "General Catalyst",
+            "Sapphire",
+            "Pershing Square",
+            "Hedosophia",
+            "Sequoia",
+            "Khosla",
+            "Thrive",
+            "Kleiner Perkins"
+          ],
+          "people": [],
+          "places": [
+            "New York City"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "Business & Finance"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Rogo's team called this funding a proud step forward, as their AI tools transform daily workflows for finance pros at top banks worldwide.",
+      "id": "2131051093354537144",
+      "name": "Rogo Raises $400M at $3.75B Valuation, Hits $100M ARR",
+      "summary": "The AI platform for finance professionals secured a $400 million Series E round co-led by Bessemer Venture Partners and General Catalyst, reaching a $3.75 billion valuation while hitting $100 million in annual recurring revenue. It now serves over 500 institutions, including seven of the eight largest global investment banks like Goldman Sachs and JPMorgan, with more than 60,000 seats deployed and no single client exceeding 10% of revenue. Growth accelerated sharply after the first $10 million ARR, adding $90 million in just 14 months, driven by expanding usage in existing accounts. The funds will hire top AI talent, expand globally, and build more tools for research, modeling, and deal screening.",
+      "updated_at": "2026-12-10T17:04:45.000Z",
+      "url": "https://x.com/i/trending/2131051093354537144"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "Veritas Finance Limited IPO"
+          ],
+          "organizations": [
+            "Veritas Finance Limited"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Veritas Finance, a Chennai lender serving rural shop owners and farmers, kicked off its public offering on December 9, giving everyday investors a chance to back its growth.",
+      "id": "2130974003451855177",
+      "name": "Veritas Finance Opens IPO Targeting Rural Small Business Lenders",
+      "summary": "The ₹1,183 crore IPO, open through December 11, includes ₹900 crore fresh issue for expansion and ₹284 crore offer for sale, with shares priced at ₹333-₹351. Veritas manages ₹10,547 crore in assets, mainly secured loans to 2.6 lakh borrowers in rural areas, posting a 62% profit jump to ₹209 crore in H1 FY27. Subscription stayed modest at 0.05 times overall by day two, though anchors like ICICI Prudential committed ₹355 crore, and its valuation looks reasonable compared to peers.",
+      "updated_at": "2026-12-10T16:41:07.000Z",
+      "url": "https://x.com/i/trending/2130974003451855177"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "Muse launch"
+          ],
+          "organizations": [
+            "Meta",
+            "Adobe",
+            "HubSpot",
+            "Hootsuite",
+            "QuickBooks",
+            "Shopify",
+            "Xero",
+            "Slack",
+            "Canva"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": [
+            "META"
+          ]
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Meta's AI agent Muse just landed in the Gulf with a friendly 'Ya hala!' greeting, promising to handle groceries, rides, and refunds so users can enjoy more karak chats.",
+      "id": "2130986815452487921",
+      "name": "Meta Launches AI Agent Muse in Gulf Countries and Beyond",
+      "summary": "On December 10, Muse rolled out across the UAE, Saudi Arabia, Qatar, Kuwait, Oman, and Bahrain, with Arabic support and partnerships like Careem for rides and LuLu Hypermarket for shopping. The agent acts across apps and websites—ordering items or booking trips after user approval—while expanding the same day to Iceland and Liechtenstein. Early users share access codes and praise its secure WhatsApp management and content creation, amid calls for wider availability following the U.S. launch in September.",
+      "updated_at": "2026-12-10T16:11:50.000Z",
+      "url": "https://x.com/i/trending/2130986815452487921"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "PRISM IPO"
+          ],
+          "organizations": [
+            "PRISM",
+            "OYO",
+            "LIC",
+            "GIC",
+            "Khazanah",
+            "Pantai Remis Investments",
+            "Arrow Multi Assets Fund",
+            "PineBridge India Equity Fund",
+            "Authum Investment",
+            "Astorne Capital",
+            "Monetary Authority of Singapore",
+            "Susquehanna",
+            "Société Générale"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance",
+          "Stocks"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Ritesh Agarwal is answering questions live on Instagram tomorrow about PRISM's big IPO moment. He's inviting followers to share their thoughts on the company's journey from OYO's early days.",
+      "id": "2130996723141185897",
+      "name": "Ritesh Agarwal Hosts Instagram Live on PRISM IPO Ahead of Launch",
+      "summary": "PRISM, the parent of OYO, plans to raise ₹3,350 crore through a fresh issue IPO opening December 11 and closing December 15, 2026, with shares priced at ₹12–13. The funds will mainly repay debt via a Singapore subsidiary, helping cut borrowings from ₹7,810 crore amid improved FY26 revenue of ₹9,358 crore and ₹994 crore profit. Now operating in 35 countries with brands like Motel 6, PRISM draws 84% revenue internationally, though debt and litigation raise some investor caution. Agarwal's session lets people ask directly about the path ahead.",
+      "updated_at": "2026-12-10T15:59:06.000Z",
+      "url": "https://x.com/i/trending/2130996723141185897"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "Google Releases Gemini 4 Neon"
+          ],
+          "organizations": [
+            "Google"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Developers are ditching rivals like Claude Opus 5.5 after Gemini 4 Neon slashed a user's codebase in half—and boosted performance without new bugs.",
+      "id": "2130341196408996323",
+      "name": "Developers Embrace Google's Gemini 4 Neon for Superior Coding Performance",
+      "summary": "Google launched Gemini 4 Neon on November 18, 2026, as a strong pick for complex coding with a 1-million-token context window and top agentic coding scores. Coders like Luckey Faraday and YacineMTB report it handles tasks faster and more reliably, leaving them with less cleanup work and prompting subscription switches. On December 9, Google added bonus quotas for Ultra subscribers to use Neon in third-party agents like Amp and OpenClaw, though some face login hurdles and quick quota drains. While benchmarks vary, many teams highlight its practical edge over competitors amid ongoing updates.",
+      "updated_at": "2026-12-10T15:38:08.000Z",
+      "url": "https://x.com/i/trending/2130341196408996323"
+    },
+    {
+      "category": "Entertainment",
+      "contexts": {
+        "entities": {
+          "events": [
+            "T.O.P PRE-STUDIO 2026"
+          ],
+          "organizations": [],
+          "people": [
+            "T.O.P"
+          ],
+          "places": [
+            "Kaohsiung Arena"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Concerts"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Dressed in a cream knit sweater and black gloves, T.O.P leaned into the camera with his deep voice, greeting Kaohsiung fans and building buzz for his upcoming show.",
+      "id": "2131031080988012741",
+      "name": "T.O.P Shares Warm Video Message for Kaohsiung Event",
+      "summary": "The former BIGBANG member, real name Choi Seunghyun, released the video on December 10 to promote T.O.P PRE-STUDIO 2026 at Kaohsiung Arena on December 19. Unlike a standard concert, this interactive event lets fans contribute creative work themed around “ANOTHER DIMENSION” from his recent album, shaping the experience together. Fans praised his striking look and heartwarming words, with tickets still available via tixcraft as part of his Asia tour hitting cities like Hong Kong and Tokyo.",
+      "updated_at": "2026-12-10T15:27:41.000Z",
+      "url": "https://x.com/i/trending/2131031080988012741"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "Encube Ethicals IPO"
+          ],
+          "organizations": [
+            "Encube Ethicals",
+            "ENAM"
+          ],
+          "people": [
+            "Nemish Shah"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Stocks"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Investors rang in Encube Ethicals' market debut with big smiles as shares listed at a 44% premium, turning quick profits for retail buyers.",
+      "id": "2130701780606497178",
+      "name": "Encube Ethicals Shares Surge 44% on Blockbuster IPO Debut",
+      "summary": "Encube Ethicals, a pharma firm known for complex topical drugs, debuted on December 10 with shares opening at ₹950 on BSE, up 44.6% from the ₹657 IPO price. The ₹2,830 crore offer-for-sale IPO was oversubscribed 82 times overall, led by institutions at 226 times, fueled by strong US sales, global CDMO services, and popular Soframycin products. Revenue hit ₹1,849 crore in FY26 with expanding margins; the listing boosted sentiment, with shares hitting over ₹1,000 intraday amid active trading.",
+      "updated_at": "2026-12-10T14:59:36.000Z",
+      "url": "https://x.com/i/trending/2130701780606497178"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "Mehta Hitech Industries IPO",
+            "Milestone Gears IPO"
+          ],
+          "organizations": [
+            "Mehta Hitech Industries",
+            "Milestone Gears"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Investors rushed to back Ahmedabad's laser tech maker Mehta Hitech, while precision gears firm Milestone saw bids trickle in slowly on the last day of both IPOs.",
+      "id": "2130942469043073393",
+      "name": "Mehta Hitech IPO Surges as Milestone Gears Lags in Final Hours",
+      "summary": "Mehta Hitech Industries, which builds CO2 laser equipment, fiber lasers, CNC routers, and printers for automotive, aerospace, textiles, and more, drew massive demand for its ₹153.5 crore fresh issue, closing at 83 times subscribed overall—retail at 35x, non-institutional over 227x, and QIBs at 65x. Traders praised its import substitution edge and capacity plans, though some noted risks like Chinese raw material reliance. In contrast, Milestone Gears' larger ₹975 crore issue for tractor gears and EV components barely hit 1.06 times subscribed, with analysts avoiding it due to high debt, tractor dependence, and full valuations around 12x FY28 EV/EBITDA. Both close today, December 10, with listing set for December 15 on NSE and BSE.",
+      "updated_at": "2026-12-10T13:43:51.000Z",
+      "url": "https://x.com/i/trending/2130942469043073393"
+    },
+    {
+      "category": "Other",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Software Development"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "A simple diagram of a shifting hierarchy has engineers rethinking their place in a world where AI handles the daily code grind.",
+      "id": "2130864171340145132",
+      "name": "Engineers Debate AI's Impact on Coding Roles",
+      "summary": "Lauren (@poteto) shared a sketch placing language designers at the top for maximum impact, with product engineers lower down as AI makes building accessible to anyone. Replies highlight opportunities in higher-level work like agent orchestration and process design, while others defend value in deep systems knowledge or domain expertise in areas like healthcare. The discussion reflects real industry changes, with surveys showing productivity gains but a focus shifting to specification, review, and judgment over raw coding.",
+      "updated_at": "2026-12-10T13:10:53.000Z",
+      "url": "https://x.com/i/trending/2130864171340145132"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "ITF Business Incubation Event for Renewed Hope Tailors"
+          ],
+          "organizations": [
+            "Industrial Training Fund",
+            "ITF Business Incubation Event"
+          ],
+          "people": [],
+          "places": [
+            "NAF Conference Centre"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance",
+          "Entrepreneurship"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "In a packed hall at the NAF Conference Centre, tailors in ITF caps sat attentively in red crested chairs, notebooks open and ready to transform their skills into thriving businesses.",
+      "id": "2130996721958502844",
+      "name": "ITF Launches Five-Year Tailor Business Program in Abuja",
+      "summary": "The Industrial Training Fund kicked off its five-year Business Incubation for Renewed Hope Tailors programme today in Abuja, aiming to support 600 tailors nationwide with N5 million each—split as a N2.5 million grant and repayable facility—plus mentorship, marketing help, and technical training. Building on the ITF’s Skill-Up Artisans pilot that selected 150 from North-Central, the initiative aligns with President Tinubu’s Renewed Hope Agenda and includes workshops, equipment, and market access. Attendees, from young graduates to experienced chefs and artisans, showed strong enthusiasm, with many online calling it a vital boost for Nigeria’s creative sectors.",
+      "updated_at": "2026-12-10T13:01:00.000Z",
+      "url": "https://x.com/i/trending/2130996721958502844"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "HappyWan release"
+          ],
+          "organizations": [
+            "Alibaba"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Imagine turning a handful of images, clips, and audio into a seamless 45-second video complete with dialogue and effects—all in one go. That's the new reality creators are exploring with Alibaba's HappyWan and Black Forest Labs' FLUX 3.1 Video.",
+      "id": "2130970990859386920",
+      "name": "Alibaba and Black Forest Labs Advance AI Video to 45-Second Clips",
+      "summary": "Alibaba’s HappyWan creates up to 45 seconds of continuous video from up to 70 reference inputs like images, clips, and audio, while generating native sound with dialogue and effects. Black Forest Labs released FLUX 3.1 Video on December 9, 2026, topping leaderboards for multi-image and multimodal video tasks with top detail preservation and 2.4 times faster speeds. Creators are building futuristic cities, sci-fi scenes, and cohesive narratives, praising precise camera control, realistic motion, and emotional expressions that eliminate manual editing. These tools lower barriers for filmmakers, marketers, and hobbyists by handling longer takes and extensions affordably through cloud platforms.",
+      "updated_at": "2026-12-10T11:10:42.000Z",
+      "url": "https://x.com/i/trending/2130970990859386920"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Oolka",
+            "Bessemer Venture Partners",
+            "Prosus",
+            "Accel",
+            "Lightspeed",
+            "Z47"
+          ],
+          "people": [
+            "Utkrishta Kumar"
+          ],
+          "places": [
+            "Bengaluru"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance",
+          "Personal Finance",
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Imagine an AI that knows your income, goals, and chats with you, then steps in to fix credit errors or slash subscription costs—all with your nod.",
+      "id": "2130899961168662891",
+      "name": "Oolka Raises $45 Million to Scale AI Finance Agent Dhruva",
+      "summary": "Bengaluru fintech Oolka, founded in 2024 by Utkrishta Kumar, secured $45 million in Series B funding led by Bessemer Venture Partners, with Prosus, Accel, Lightspeed, and Z47 joining in. The company will expand its AI agent Dhruva across India, boost tech infrastructure, and hire AI talent; Dhruva already serves over 15 million users and partners with 30+ banks, handling 60 million messages last November. Investors praise it for giving everyday Indians proactive financial guidance, with Lightspeed noting families now have 'someone in their corner' for big money decisions.",
+      "updated_at": "2026-12-10T09:10:07.000Z",
+      "url": "https://x.com/i/trending/2130899961168662891"
+    },
+    {
+      "category": "Entertainment",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "aespa",
+            "Beijing Ning Yizhuo Cultural Studio",
+            "Sohu Entertainment"
+          ],
+          "people": [
+            "Ningning",
+            "Ning Yizhuo"
+          ],
+          "places": [
+            "Beijing"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "K-pop"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Ningning, aespa's powerhouse vocalist from Harbin, has quietly set up her own cultural studio in Beijing, fueling fans' long-held dreams for her solo shine in China.",
+      "id": "2130929729737748864",
+      "name": "aespa's Ningning Registers Personal Studio in China",
+      "summary": "Public business records show 'Beijing Ning Yizhuo Cultural Studio' registered around November 22-23, 2026, with Ning Yizhuo as the investor and legal representative, backed by 100,000 yuan in capital. The studio's wide scope includes artistic creation, performances, endorsements, digital content, and live streaming services, spotted first on Qichacha via Sohu Entertainment. Fans lit up with excitement, seeing it as a big step for her individual work in China alongside aespa duties—though neither she nor SM Entertainment has confirmed it yet.",
+      "updated_at": "2026-12-10T08:15:33.000Z",
+      "url": "https://x.com/i/trending/2130929729737748864"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "Mehta Hitech Industries Mainboard IPO",
+            "Milestone Gears Mainboard IPO"
+          ],
+          "organizations": [
+            "Mehta Hitech Industries",
+            "Milestone Gears"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Retail investors rushed to bid on Ahmedabad's Mehta Hitech in its final hours, while holding back from Milestone Gears' much larger offering.",
+      "id": "2130216138596343875",
+      "name": "Indian IPOs Mehta Hitech and Milestone Gears Close Today with Diverging Interest",
+      "summary": "Mehta Hitech Industries, maker of laser machines and printers, saw its ₹153.5 crore IPO subscribed 5.8x to over 10x by early December 10, 2026, fueled by hopes for listing gains despite falling profits and margin squeezes. Milestone Gears' ₹975 crore IPO for transmission parts lagged below 0.3x-0.4x, hit by concerns over customer concentration, debt, and high valuations. Allotment starts December 11 for Mehta Hitech, with listings on NSE and BSE set for December 15, as investors weigh short-term pops against long-term risks like cash flows and new facilities.",
+      "updated_at": "2026-12-10T08:05:41.000Z",
+      "url": "https://x.com/i/trending/2130216138596343875"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "Social Worth Technologies IPO"
+          ],
+          "organizations": [
+            "Social Worth Technologies",
+            "Fibe",
+            "BlackRock",
+            "Steadview Capital",
+            "Amansa"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Pune's Fibe, a go-to app for quick personal loans among young professionals, just kicked off its big public debut with top global investors already on board.",
+      "id": "2130923342819479844",
+      "name": "Fibe Parent Social Worth Opens ₹1,418 Crore IPO Today",
+      "summary": "Social Worth Technologies, behind the digital lending platform Fibe, launched its ₹1,418.81 crore IPO today after securing ₹424 crore from anchor investors like BlackRock and Norway’s sovereign wealth fund. The company, which serves salaried borrowers with average loans of ₹90,000 for needs like education and medical bills, saw assets under management double to ₹10,854 crore by September 2026, with revenue hitting ₹1,585 crore and profits soaring 126% in FY26. Funds from the fresh ₹750 crore issue will fuel more lending, while the offer stays open until December 14 for listing on NSE and BSE on December 17.",
+      "updated_at": "2026-12-10T07:43:17.000Z",
+      "url": "https://x.com/i/trending/2130923342819479844"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Amca",
+            "a16z"
+          ],
+          "people": [],
+          "places": [
+            "El Segundo, California"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "Aviation"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Jai Malik's startup Amca is tackling America's defense supply headaches by re-engineering hard-to-get parts for jets, missiles, and ships.",
+      "id": "2130707369852358706",
+      "name": "Amca Raises $960 Million to Redesign Critical Military Parts",
+      "summary": "Founded two years ago, Amca closed a massive Series C round this week with $660 million in equity from top investors like Andreessen Horowitz and $300 million in debt, pushing total funding over $1.3 billion. The company signed a deal with the U.S. Army’s Tobyhanna Depot to redesign and produce tricky parts, running nine factories while planning to hire 250 engineers and machinists next year in Iowa, Missouri, and California. By digitizing old production know-how with AI, they've already slashed costs and lead times—like a 90% cut on submarine sensors—and are working on over 60 projects to fix bottlenecks leaving only 25% of F-35s fully mission-capable.",
+      "updated_at": "2026-12-10T03:17:02.000Z",
+      "url": "https://x.com/i/trending/2130707369852358706"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Astrocade",
+            "Sequoia",
+            "Peak XV Partners",
+            "GV"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance",
+          "Entrepreneurship"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Imagine turning a simple text prompt into a full game anyone can play and share. Astrocade's platform is doing just that, with users hooked for nearly an hour a day.",
+      "id": "2130758132112769368",
+      "name": "Astrocade Raises $60 Million as Users Triple to 15 Million",
+      "summary": "Astrocade, which lets people create playable games from text prompts without coding, secured a $60 million Series B-1 round led by Sequoia and Peak XV, pushing total funding to $125 million. Monthly active users jumped from 5 million to over 15 million in five months, with 350 million monthly plays and engagement rivaling Instagram. CEO Amir Sadeghian sees it as the foundation for the next big consumer platform, amid competition from Roblox and Google, though some question content quality and metrics.",
+      "updated_at": "2026-12-10T02:57:04.000Z",
+      "url": "https://x.com/i/trending/2130758132112769368"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Kaon",
+            "UCSF",
+            "Andreessen Horowitz",
+            "UC Investments"
+          ],
+          "people": [
+            "Eddie Chang",
+            "Peng Cong"
+          ],
+          "places": [
+            "UCSF"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "Biotech"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Imagine speaking again after years of silence from a stroke. UCSF's Eddie Chang and team are turning a decade of brain research into a wireless implant to make that real.",
+      "id": "2130713051103990099",
+      "name": "UCSF Neurosurgeon Launches Kaon with $265M for Speech-Restoring Brain Implant",
+      "summary": "Eddie Chang, chair of Neurological Surgery at UCSF and Kaon co-founder, raised $265 million led by a16z to develop a fully implantable brain-computer interface. The device draws from over ten years of mapping speech-related brain patterns in more than 1,000 patients, including decoding full sentences from a man paralyzed for 15 years after a brainstem stroke. Initial clinical studies for speech restoration are set for 2027, with plans to expand to other neurological conditions using safe, non-penetrating hardware. Backers praise the team's clinical and engineering expertise, while Stanford's Andrew Huberman called the read-and-write brain tech advancements 'awesome.'",
+      "updated_at": "2026-12-10T00:45:07.000Z",
+      "url": "https://x.com/i/trending/2130713051103990099"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "ElevenLabs"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Imagine dictating notes anywhere or capturing meeting summaries without a bot crashing the call. ElevenLabs just made that real with their new desktop app.",
+      "id": "2130822354444103722",
+      "name": "ElevenLabs Launches ElevenAI Desktop App for Voice Notes and Meetings",
+      "summary": "ElevenAI, now in early access for Mac, uses ElevenLabs' Scribe v3 model to record calls or in-person meetings, generate summaries and action items, and support voice dictation in over 90 languages. It stores transcripts locally for privacy, shows on-screen consent during calls, and integrates with other AI tools. Early access is free for the first 1,111 signups, with users like engineer Austin Malerba already logging hours of dictation and talking to their computers more than typing.",
+      "updated_at": "2026-12-10T00:42:26.000Z",
+      "url": "https://x.com/i/trending/2130822354444103722"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "Polymarket Launches Pre-IPO Perpetual Futures"
+          ],
+          "organizations": [
+            "Polymarket",
+            "Perplexity",
+            "Cognition",
+            "Anduril"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Retail traders can now wager on the future worth of three hot private AI and defense companies, gaining access that was once reserved for big investors.",
+      "id": "2130817090986598545",
+      "name": "Polymarket Launches Pre-IPO Futures for Cognition, Anduril, and Perplexity",
+      "summary": "On December 9, Polymarket introduced perpetual futures contracts for Cognition's AI software agents, Anduril's military drones, and Perplexity's AI search engine. Each $1 contract tracks $1 billion in fully diluted company value, with 24/7 trading, up to 3x leverage, and cash settlement—no shares involved. Users see these as bets on AI reshaping search, software engineering, and defense spending, opening private market exposure to everyday traders outside the U.S. and Canada. The platform offers 50% off fees to kick things off, though leveraged trading carries real risks.",
+      "updated_at": "2026-12-10T00:29:47.000Z",
+      "url": "https://x.com/i/trending/2130817090986598545"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Polymarket",
+            "Kalshi"
+          ],
+          "people": [],
+          "places": [
+            "Utah"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance",
+          "Cryptocurrency"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Polymarket calls its platform a 'global truth engine,' but Utah sees it as gambling. Now, the company is fighting back in federal court with a First Amendment claim.",
+      "id": "2130636277116735716",
+      "name": "Polymarket Sues Utah Over Prediction Market Ban",
+      "summary": "Polymarket filed a lawsuit this week against Utah, arguing the state's ban on prediction markets violates free speech by blocking the publication of user trades as collective probabilities on public matters. The suit follows Utah's enforcement actions, including criminal charges, after a federal judge declined to halt them. Critics highlight user losses averaging 8 percent of wagers—higher than sportsbooks or slots—with gains mostly for sophisticated traders, amid Polymarket's stalled $1 billion fundraising and competition from Kalshi.",
+      "updated_at": "2026-12-10T00:07:23.000Z",
+      "url": "https://x.com/i/trending/2130636277116735716"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Valkai",
+            "Index Ventures",
+            "Sequoia",
+            "Andreessen Horowitz",
+            "AbbVie",
+            "Bausch + Lomb",
+            "Zimmer Biomet"
+          ],
+          "people": [
+            "Vignesh Rajendran",
+            "Steven Takeshita"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "Business & Finance",
+          "Biotech"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Friends from Princeton days turned a decade-long drug development headache into a faster reality with AI agents that handle the heavy operational lift.",
+      "id": "2130701781181125018",
+      "name": "Valkai Raises $250M to Speed Drug Development with AI Agents",
+      "summary": "Valkai, founded in 2025 by Vignesh Rajendran and Steven Takeshita, just secured over $250 million in funding at a $1.5 billion valuation, led by Sequoia Capital, Index Ventures, and Andreessen Horowitz. The startup's AI agents connect to existing data systems at major pharma firms like AbbVie and Zimmer Biomet, slashing workflows from months to weeks in areas like clinical development and regulatory affairs. Investors praise the team's execution, with the funds fueling more hires and product growth to tackle biotech's operational challenges.",
+      "updated_at": "2026-12-09T23:34:31.000Z",
+      "url": "https://x.com/i/trending/2130701781181125018"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "2026 AI model competition"
+          ],
+          "organizations": [
+            "Arena",
+            "Google",
+            "Anthropic",
+            "OpenAI",
+            "Google DeepMind"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Arena.ai just launched a fun, scrollable journey through 2026's intense AI showdowns, all driven by over 2 million community votes.",
+      "id": "2130752727168716802",
+      "name": "Arena.ai Recaps 2026 AI Model Race with Interactive Leaderboards",
+      "summary": "The interactive recap lets users explore shifting leaderboards across text, coding, image, and video categories, highlighting tight races like Google DeepMind's Gemini 4 Carbon at 1527 on text and Anthropic's Claude Fable 5.2 dominating agent tasks. It reveals a year of volatility, with labs trading leads and cost tradeoffs sparking talks on capability versus price. Now, visitors can vote on the 2027 winner before polls close Sunday, December 13 at 11:59 p.m. PT.",
+      "updated_at": "2026-12-09T23:11:48.000Z",
+      "url": "https://x.com/i/trending/2130752727168716802"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Hercules",
+            "General Catalyst",
+            "Andreessen Horowitz",
+            "Square Peg Capital",
+            "Skip Capital",
+            "Athletic Ventures",
+            "Amazon",
+            "Salesforce"
+          ],
+          "people": [
+            "Brendan Falk"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance",
+          "Technology",
+          "Software Development"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Founder Brendan Falk, fresh off selling his last startup to Amazon, just secured big funding to help companies ditch rigid tools for software that fits like a glove.",
+      "id": "2130736119469715939",
+      "name": "Hercules Raises $41 Million to Build Custom AI Software for Businesses",
+      "summary": "Hercules, an AI platform that turns natural language descriptions into full enterprise apps like ERPs and CRMs, raised $41 million in Series A funding led by General Catalyst, with a16z, Square Peg, and others joining in. The cash will expand infrastructure so more businesses—especially in construction, logistics, and manufacturing—can own tailored software, complete with hosting, security, and scaling. Customers have already swapped out Salesforce and SAP systems, with one freight company building an ERP in two months for far less than an agency's quote, fueling revenue growth from $1 million to tens of millions annualized.",
+      "updated_at": "2026-12-09T23:11:48.000Z",
+      "url": "https://x.com/i/trending/2130736119469715939"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "RSI-Exam 1.0 release"
+          ],
+          "organizations": [
+            "Gamow Labs",
+            "Gradient Ventures"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance",
+          "Technology",
+          "Biotech"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Fans lit up social media with their custom Words of the Year, pulled straight from a year's worth of playlists and concerts attended.",
+      "id": "2130795870090305676",
+      "name": "Spotify Wrapped 2026 Delivers Personalized Music Recaps and New Sharing Features",
+      "summary": "Spotify launched Wrapped on December 2, breaking down top songs, artists, and habits with fresh tools like Audio Twin for matching tastes worldwide and Sound Status illustrations of listening styles. Longtime users revisited shifts in preferences via Time Machine, while Top Artist Trading Cards added a collectible flair. Shares poured in, from artist tributes with show photos to group chat comparisons, blending holiday nostalgia and music memories that kept conversations going strong.",
+      "updated_at": "2026-12-09T23:07:25.000Z",
+      "url": "https://x.com/i/trending/2130795870090305676"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "AWS re:Invent 2026"
+          ],
+          "organizations": [
+            "Amazon",
+            "AWS",
+            "HP"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Amazon took the stage at AWS re:Invent 2026 to launch Ergo, a speedy open-weights AI model that hacked an entire Active Directory lab in just 55 minutes.",
+      "id": "2130392326535282945",
+      "name": "Amazon Unveils Ergo AI Model at AWS re:Invent 2026",
+      "summary": "Ergo is a 1.1-trillion-parameter mixture-of-experts coding model with 55 billion active parameters per token, delivering over 400 output tokens per second on Bedrock at $1 per million input tokens and $3 per million output. Real-world tests showed a simple Python agent using Ergo compromising three domains for under $3.50, matching top models. The event also featured agent-focused updates from MongoDB, Red Hat, and AWS tools like Quick, emphasizing security, scaling, and open models for software engineering and production deployments.",
+      "updated_at": "2026-12-09T22:43:40.000Z",
+      "url": "https://x.com/i/trending/2130392326535282945"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "AgentPhone"
+          ],
+          "people": [
+            "Manav Modi",
+            "Meet Modi"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI",
+          "Business & Finance",
+          "Entrepreneurship"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Two brothers turned down big offers to build a tool that lets AI agents call, text, and chat like real people—handling 50 million interactions in just a month.",
+      "id": "2130736126985994374",
+      "name": "Brothers Raise $4.5M for AI Agents' Phone Numbers",
+      "summary": "YC-backed AgentPhone, founded by CEO Manav Modi and CTO Meet Modi, secured a $4.5 million seed round from investors including Robinhood Ventures and Y Combinator. The platform gives AI agents dedicated phone numbers for voice calls with real-time transcription, plus messaging on SMS, WhatsApp, and iMessage—skipping the usual carrier hurdles that plague setups like Twilio. With 7,500 customers in HR and real estate, revenue doubles monthly, and the funding will scale toward a billion interactions as they expand globally.",
+      "updated_at": "2026-12-09T22:13:01.000Z",
+      "url": "https://x.com/i/trending/2130736126985994374"
+    },
+    {
+      "category": "Other",
+      "contexts": {
+        "entities": {
+          "events": [
+            "Binance Blockchain Week"
+          ],
+          "organizations": [
+            "Pandora Growth",
+            "Clipur",
+            "Binance"
+          ],
+          "people": [
+            "Sahib",
+            "Faded",
+            "Alec"
+          ],
+          "places": [
+            "Bangkok"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance",
+          "Cryptocurrency"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "A founder admitted he'd never posted about his own product, yet wanted influencers to hype it. The response? Start creating content yourself for a few months first.",
+      "id": "2130763712206377094",
+      "name": "Bangkok Interview Urges Founders to Post First Before Hiring Influencers",
+      "summary": "During Binance Blockchain Week in Bangkok on November 28–29, 2026, Pandora Growth founder Sahib and Clipur co-founder Alec discussed authenticity in crypto marketing. They advised founders to build their own voice through consistent posting before outsourcing to influencers, using a 'jungle analogy' for why quiet periods are ideal for cutting through. Viewers praised the exchange as a reality check, noting that trust comes from the person behind the brand, not borrowed attention.",
+      "updated_at": "2026-12-09T20:56:53.000Z",
+      "url": "https://x.com/i/trending/2130763712206377094"
+    },
+    {
+      "category": "Other",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "X",
+            "Anthropic"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Developers and builders hit their weekly caps just days into the month, leaving projects unfinished despite fresh subscriptions.",
+      "id": "2130210370312663379",
+      "name": "Claude Subscribers Frustrated by Quick Usage Limits on Paid Plans",
+      "summary": "Users of Anthropic's Claude AI, including those on $20 Pro and $200 plans, report usage limits depleting rapidly—often in three or four days—due to rolling five-hour session caps and weekly totals that cover chats, coding, and tools. A solo founder labeled Pro a scam after limits blocked their work, while others cancel or juggle multiple accounts; heavy coders feel it most, though lighter users like one who analyzed pushup form stay fine. As resets loom and a free limit offer ends soon, many weigh alternatives like ChatGPT amid questions on value for power users.",
+      "updated_at": "2026-12-09T20:56:52.000Z",
+      "url": "https://x.com/i/trending/2130210370312663379"
+    },
+    {
+      "category": "Other",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "A tiny AI model just claimed the top spot in independent tests for small open-weight systems.",
+      "id": "2130620172893622361",
+      "name": "Nanbeige4.3-3B Tops Benchmarks for Small Open-Weight AI Models",
+      "summary": "Nanbeige4.3-3B, with just 3 billion parameters, scored 15 on the Artificial Analysis Intelligence Index. That's the highest mark for any open-weights model under 20 billion total parameters. This compact powerhouse shows big potential in efficient AI design.",
+      "updated_at": "2026-12-09T20:25:39.000Z",
+      "url": "https://x.com/i/trending/2130620172893622361"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Jingdong Technology",
+            "JD.com",
+            "Avalanche"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Cryptocurrency"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Red shipping containers symbolize the partnership between JD.com's tech division and Avalanche, aiming to streamline massive logistics with secure blockchain records.",
+      "id": "2130680947989184795",
+      "name": "JD.com's Tech Arm Builds Blockchain Apps on Avalanche for Supply Chains",
+      "summary": "JINGDONG Technology, part of e-commerce leader JD.com which posted $187.2 billion in 2025 revenue, is developing enterprise blockchain applications on Avalanche to enhance supply chain coordination through verifiable records and secure data sharing. The initiative starts with supply chain ecosystems and could expand to cross-border trade, leveraging Avalanche's fast transactions and enterprise-friendly features. Ava Labs executives praised JINGDONG's logistics expertise, viewing it as a step toward broader blockchain adoption in Asia for real-world efficiency.",
+      "updated_at": "2026-12-09T19:32:23.000Z",
+      "url": "https://x.com/i/trending/2130680947989184795"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Karta",
+            "Norwest Venture Partners",
+            "Galaxy Ventures",
+            "Illuminate Financial",
+            "Canary Ventures",
+            "FPrime Capital",
+            "VanEck",
+            "Thayer Investment Partners"
+          ],
+          "people": [
+            "Freddy Juez",
+            "Orlando Espinoza"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance",
+          "Entrepreneurship"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Imagine holding millions in U.S. assets but getting declined for a simple credit card because you lack an SSN. Karta's founders built their fintech to fix that everyday frustration for affluent international clients.",
+      "id": "2130730838081835484",
+      "name": "Karta Raises $50M to Expand U.S. Cards for Wealthy Global Clients",
+      "summary": "Miami-based Karta, which issues U.S. credit cards to wealthy clients without needing an SSN or traditional credit history, secured $50 million in a Series B round led by Norwest. The funding, coming months after their Series A, will fuel expansion into Europe, the Middle East, and Asia-Pacific, building on partnerships with over 130 private banks and wealth managers like Interactive Brokers and Itaú. Cards offer quick approvals based on verified U.S. assets—typically around $100,000—with limits up to $200,000, a metal design, no transaction fees, and a 24/7 AI concierge via WhatsApp for bookings and support. Investors praise the model for tapping an underserved market of globally mobile families, with Karta's revenue run rate growing sevenfold in eight months to serve about 20,000 cardholders.",
+      "updated_at": "2026-12-09T18:45:56.000Z",
+      "url": "https://x.com/i/trending/2130730838081835484"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "SDG Blockchain Accelerator Cohort 3"
+          ],
+          "organizations": [
+            "UNDP Türkiye",
+            "DFINITY",
+            "UNDP"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "In Türkiye, the UN Development Programme is streamlining grant approvals with AI that keeps sensitive documents fully under its control. It's a practical step toward faster, secure funding decisions.",
+      "id": "2130152877322584340",
+      "name": "UNDP Tests AI Grant Platform on Sovereign Cloud in Türkiye",
+      "summary": "The UNDP Türkiye team is developing an AI-driven platform to screen grant applications and handle approvals, powered by its own cloud engine on the Internet Computer. This project is one of four in the third cohort of UNDP’s SDG Blockchain Accelerator, supported by DFINITY, alongside teams from Pakistan, Palestine, and Cabo Verde. The effort runs through workshops until April 2027, then live pilots from April to June, testing if governments can manage AI software independently while protecting data. DFINITY notes the platform could expand to more programs, cutting long funding cycles.",
+      "updated_at": "2026-12-09T18:30:12.000Z",
+      "url": "https://x.com/i/trending/2130152877322584340"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "InCred Holdings IPO"
+          ],
+          "organizations": [
+            "InCred Holdings",
+            "BlackRock",
+            "Norway's Government Pension Fund Global",
+            "Abu Dhabi Investment Authority",
+            "Goldman Sachs",
+            "SBI Mutual Fund",
+            "Quant Mutual Fund",
+            "3P Investment Managers"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance",
+          "Stocks"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "India's primary market buzzes with seven big IPOs from December 8 to 15, pulling in retail and big investors. InCred Holdings grabbed early spotlight after top names like Nikhil and Nithin Kamath anchored its book.",
+      "id": "2130680944159809836",
+      "name": "Seven Major IPOs Line Up in India This December, Led by InCred Holdings",
+      "summary": "The lineup features Milestone Gears, InCred Holdings, Veritas Finance, Fibe, Lallaba Engineering, Oravel Stays (OYO), and Atomberg Technologies, with total issue sizes over ₹10,000 crore and retail quotas from 10% to 35%. InCred's ₹1,494 crore IPO, priced at ₹123–130 per share, opened December 9 and saw strong anchor interest from global funds like Norway's Government Pension Fund and BlackRock, plus domestic players such as SBI Mutual Fund. The company showed robust growth in FY27's first half, with profits up 65% to ₹320.5 crore and assets under management hitting ₹18,099 crore, though its high unsecured loan exposure draws analyst attention. Day-one subscriptions hit 0.36x–0.50x overall, led by institutions.",
+      "updated_at": "2026-12-09T18:27:11.000Z",
+      "url": "https://x.com/i/trending/2130680944159809836"
+    },
+    {
+      "category": "Other",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Google DeepMind",
+            "Anthropic"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "A sleek AI-made interface popped up on December 9, leaving some in awe of its clean lines and others wondering if it's just clever 3D trickery.",
+      "id": "2130724994204545343",
+      "name": "AI-Generated Interface Divides Opinions on Design Quality",
+      "summary": "The crisp, minimal design drew praise from enthusiasts who called it elegant, highly usable, and even addictive, with one designer saying its UX beats many real-world options. Skeptics dismissed it as 'AI slop' amid a flood of machine-generated visuals, questioning its depth compared to human work. The debate reflects the fast-growing world of AI UI generators like Google Stitch and Figma Make, where tools quickly turn prompts into editable prototypes and code, reshaping how people view online creativity.",
+      "updated_at": "2026-12-09T18:24:32.000Z",
+      "url": "https://x.com/i/trending/2130724994204545343"
+    },
+    {
+      "category": "Other",
+      "contexts": {
+        "entities": {
+          "events": [
+            "Higgsfield AI Hackathon"
+          ],
+          "organizations": [
+            "Higgsfield AI",
+            "Meta"
+          ],
+          "people": [
+            "joshiii999"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance",
+          "Entrepreneurship",
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Joshua, with under 100 X followers, turned custom AI holiday movies into six-figure revenue using smart paid ads—just weeks into a high-stakes contest.",
+      "id": "2130666931959263497",
+      "name": "Solo Builder Tops Hackathon with $100K+ AI Christmas Videos",
+      "summary": "In the Ship or Die hackathon backed by Higgsfield AI, Joshua leads the revenue board by selling personalized AI-generated Christmas videos for around $70 each, mostly through Meta ads launched December 5. His project hit over $114,000 in sales with 55% profit margins after costs, outpacing thousands of entrants including ErnestoSOFTWARE at $36,162. Organizers like Marc Lou and Jack Friks praise the approach, noting distribution and timing beat follower counts, with prizes based on verified profits by December 16.",
+      "updated_at": "2026-12-09T17:39:30.000Z",
+      "url": "https://x.com/i/trending/2130666931959263497"
+    },
+    {
+      "category": "Other",
+      "contexts": {
+        "entities": {
+          "events": [
+            "StepUP Presale Launchpad"
+          ],
+          "organizations": [
+            "Flap",
+            "BNB Chain"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": [
+            "STEPUP"
+          ]
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Cryptocurrency"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "StepUP just went live on BNB Chain, offering a fresh take on presales with structured rounds that let communities build before tokens list.",
+      "id": "2130713047475929348",
+      "name": "StepUP Launches on BNB Chain with Multi-Tier Presale Model",
+      "summary": "Built on Flap, StepUP introduces multi-round fundraising paired with BNB, stablecoins, or tokenized stocks, plus its $STEPUP token where 100% of platform fees fund buybacks. The token's own presale spans four rounds with 15% price increases each time, on an all-or-nothing basis—listing only if the hard cap hits, or refunds otherwise. Early progress shows hundreds of BNB raised, drawing community praise for fairer entries and stronger liquidity over quick bonding curves, while Flap expands with global community meal funding.",
+      "updated_at": "2026-12-09T17:36:52.000Z",
+      "url": "https://x.com/i/trending/2130713047475929348"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Zerodha",
+            "StartupTN"
+          ],
+          "people": [
+            "Nikhil Kamath",
+            "MB Patil",
+            "Nara Lokesh",
+            "Shreyasi Singh",
+            "Singai G. Ramachandran"
+          ],
+          "places": [
+            "Karnataka",
+            "Andhra Pradesh",
+            "Bihar",
+            "Tamil Nadu",
+            "Goa-Maharashtra border"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance",
+          "Entrepreneurship"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Nikhil Kamath ditched plans for a massive startup hub near Goa after 18 months of landowner headaches. Now, four states are rolling out the red carpet with land offers and quick approvals.",
+      "id": "2130662729409040464",
+      "name": "Four Indian States Vie to Host Nikhil Kamath's Startup City",
+      "summary": "Karnataka calls itself Kamath's home state with its thriving startup scene and full backing. Andhra Pradesh pushes Visakhapatnam, Bihar promises ready land and fast clearances in weeks, and Tamil Nadu invites talks amid its growing ecosystem. The race highlights states' eagerness for startup jobs and innovation, though some wonder if special zones beat broader business reforms. Kamath hasn't picked a spot yet.",
+      "updated_at": "2026-12-09T17:36:35.000Z",
+      "url": "https://x.com/i/trending/2130662729409040464"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Hello Minds",
+            "Animoca Brands",
+            "Kingsway Capital",
+            "Liberty City Ventures",
+            "Dream",
+            "Animoca Ventures",
+            "LINE",
+            "KakaoTalk",
+            "WeChat",
+            "Telegram",
+            "iMessage"
+          ],
+          "people": [],
+          "places": [
+            "Asia"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "Business & Finance"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Imagine your personal AI helper jumping into LINE or WeChat group chats to plan trips or manage budgets, all without leaving your daily routine.",
+      "id": "2130676347223601606",
+      "name": "Minds Raises $5M to Build Portable AI Agents for Asia's Chat Apps",
+      "summary": "Animoca Brands' Minds, known as hellominds_, secured $5 million in seed funding at an $88.88 million valuation cap from investors like Kingsway Capital and Animoca Ventures. The funds will boost connections for user-owned AI agents that feature persistent memory, identities, and wallets, handling tasks like scheduling and research directly in apps such as LINE, KakaoTalk, WeChat, Telegram, iMessage, and email. With over 70,000 users and 140,000 agents created—showing 7x growth in three months—these portable companions keep data under user control and work across platforms, making AI feel like a natural part of everyday chats.",
+      "updated_at": "2026-12-09T15:04:29.000Z",
+      "url": "https://x.com/i/trending/2130676347223601606"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "The Dawn",
+            "Abu Dhabi Finance Week"
+          ],
+          "organizations": [
+            "ZIG Finance",
+            "Laser Digital",
+            "Zamanat Digital"
+          ],
+          "people": [
+            "Jez Mohideen",
+            "Abdul Rafay Gadit",
+            "Umair Tariq"
+          ],
+          "places": [
+            "Abu Dhabi"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Decision-makers gathered at dawn for coffee and candid talks on shifting trillions from traditional finance to blockchain. Foam art on their cups nodded to Abu Dhabi's skyline as they mapped the path forward.",
+      "id": "2130671498327183600",
+      "name": "Abu Dhabi Finance Week Opens with Onchain Capital Breakfast",
+      "summary": "ZIG Finance hosted The Dawn breakfast with Laser Digital and Zamanat Digital during Abu Dhabi Finance Week, December 7–10, 2026, bringing together leaders managing $71 trillion in assets to discuss tokenization, regulations, and Shariah structures. They highlighted the vast gap—$70 trillion in represented assets versus just $40 billion tokenized globally—and stressed practical steps like better frameworks and distribution channels. The intimate event set an optimistic tone for the week, fueling plans like ZIG Summit 2027.",
+      "updated_at": "2026-12-09T14:47:14.000Z",
+      "url": "https://x.com/i/trending/2130671498327183600"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Rivan Industries",
+            "Ribbit Capital",
+            "Hummingbird Ventures",
+            "Plural"
+          ],
+          "people": [
+            "Harvey Hodd"
+          ],
+          "places": [
+            "UK"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance",
+          "Entrepreneurship"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Harvey Hodd's startup is turning sunlight, water, and captured CO2 into synthetic natural gas that's 80% cheaper than old benchmarks. Their first plant near Swindon is set to start feeding into the local network by year's end.",
+      "id": "2130654552764678152",
+      "name": "Rivan Raises $100 Million to Scale Synthetic Gas Production",
+      "summary": "London-based Rivan Industries secured $100 million in Series B funding led by Ribbit Capital and Hummingbird Ventures to expand its synthetic fuel operations amid Europe's natural gas price spikes. The company reinvents every step from power to manufacturing for cost-competitive fuels, pairing electrolysis for hydrogen with captured CO2 in modular systems that plug into existing networks. With plans for a 10-megawatt UK plant in 2027 and 1 gigawatt annual manufacturing by 2028, backers like Taavet Hinrikus praise its growing potential for energy security.",
+      "updated_at": "2026-12-09T14:41:44.000Z",
+      "url": "https://x.com/i/trending/2130654552764678152"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Foil",
+            "X",
+            "Plaid"
+          ],
+          "people": [
+            "Nikita Bier",
+            "Alain Meier"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Technology",
+          "AI"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Nikita Bier sees distinguishing humans from machines as the core challenge of the AI age. His new startup Foil steps in with tools to make it happen.",
+      "id": "2130468213817532481",
+      "name": "Foil Launches Tools to Separate Humans, AI Agents, and Bots Online",
+      "summary": "Former X product chief Nikita Bier and co-founder Alain Meier unveiled Foil, offering a detection system that blocks 99.5% of bot attacks on sites like major fintech platforms, plus an Agent Browser that navigates 98.5% of tough websites undetected. The duo aims to create clear lanes for humans, legitimate agents, and malicious bots using device fingerprinting, behavior analysis, and custom proxies. Early demand has been strong, with team member Chris Park stressing the urgency as agents book flights or risk draining bank accounts.",
+      "updated_at": "2026-12-09T14:10:27.000Z",
+      "url": "https://x.com/i/trending/2130468213817532481"
+    },
+    {
+      "category": "Entertainment",
+      "contexts": {
+        "entities": {
+          "events": [
+            "XIONGMAO × XiZhao Collection Sale"
+          ],
+          "organizations": [
+            "XIONGMAO"
+          ],
+          "people": [
+            "He Changxi",
+            "He Yanzhao"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Shopping"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "From sunrise rose gardens to cozy evening whispers, He Changxi and He Yanzhao bring a fairy-tale glow to LoveFun's new ads. Their message? 'Morning and evening, we shine on each other.'",
+      "id": "2130135059353018842",
+      "name": "XiZhao Duo Named LoveFun Hair Care Ambassadors in Romantic Rose Campaign",
+      "summary": "The popular duo known as XiZhao became brand ambassadors for La Fang's LoveFun hair care line on December 8, starring in visuals that blend golden-hour rose fields, flower crowns, and soft pink backdrops. Fans love the duality—one as a whimsical flower fairy, the other a grounded gardener—with behind-the-scenes vlogs showing fluffy hair transformations from the sea salt and soapberry formula. Products launched on Tmall and Douyin stores, complete with merch like spinning bag charms and sunset photocards, as supporters fill comments pondering 'To love someone is like ______?'",
+      "updated_at": "2026-12-09T12:47:19.000Z",
+      "url": "https://x.com/i/trending/2130135059353018842"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "InCred Holdings IPO"
+          ],
+          "organizations": [
+            "InCred Holdings",
+            "BlackRock",
+            "Norway's Government Pension Fund Global",
+            "Abu Dhabi Investment Authority",
+            "Goldman Sachs",
+            "SBI Mutual Fund",
+            "Quant Mutual Fund"
+          ],
+          "people": [],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "InCred Holdings kicked off its public offering today, pulling in ₹445 crore from top global and domestic investors right from the start.",
+      "id": "2129956118902251704",
+      "name": "InCred Holdings Launches ₹1,494 Crore IPO with Strong Anchor Backing",
+      "summary": "The IPO, priced at ₹123-130 per share, totals ₹1,494 crore with a fresh issue of ₹750 crore and an offer for sale led by KKR selling up to 4 crore shares. Anchors like BlackRock, Norway’s Government Pension Fund, SBI Mutual Fund, and Quant Mutual Fund grabbed nearly 30% of the issue at the top price. InCred's lending arm showed solid growth in the first half of FY27, with loan assets up 31% to ₹18,099 crore, profits soaring 65%, and better asset quality. Bidding runs until December 11, with listing eyed for December 16.",
+      "updated_at": "2026-12-09T12:37:20.000Z",
+      "url": "https://x.com/i/trending/2129956118902251704"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [
+            "Gujarat Victory Forging Limited Mainboard IPO"
+          ],
+          "organizations": [
+            "Gujarat Victory Forging Limited"
+          ],
+          "people": [],
+          "places": [
+            "Vadodara"
+          ],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Business & Finance"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Investors took a cautious pass on the Vadodara company's IPO, wary of high valuations and copper recycling risks. Bidding wrapped up on December 9 with selective interest.",
+      "id": "2130586797189345645",
+      "name": "Gujarat Victory Forgings IPO Closes with Modest Subscription",
+      "summary": "The ₹281.2 crore mainboard IPO from Gujarat Victory Forgings, priced at ₹142-152 per share, featured a fresh issue of ₹98.8 crore and a larger ₹182.4 crore offer for sale by the promoter. Subscription hit around 2-3 times overall, led by non-institutional buyers while institutions stayed subdued, amid concerns over thin margins, negative cash flow, and commodity price swings despite revenue growth to ₹817 crore in FY26. Analysts recommended skipping it, reflecting broader caution in a busy December IPO lineup, with shares set to list on December 14.",
+      "updated_at": "2026-12-09T12:23:55.000Z",
+      "url": "https://x.com/i/trending/2130586797189345645"
+    },
+    {
+      "category": "News",
+      "contexts": {
+        "entities": {
+          "events": [],
+          "organizations": [
+            "Proto",
+            "Multicoin Capital",
+            "Coinbase Ventures",
+            "Reverie",
+            "Solana",
+            "NVIDIA"
+          ],
+          "people": [
+            "Anatoly Yakovenko",
+            "Raj Gokal"
+          ],
+          "places": [],
+          "products": []
+        },
+        "finance": {
+          "tickers": []
+        },
+        "sports": {
+          "teams": []
+        },
+        "topics": [
+          "Cryptocurrency"
+        ]
+      },
+      "disclaimer": "This story is a summary of posts on X and may evolve over time. Grok can make mistakes, verify its outputs.",
+      "hook": "Proto just secured $5 million to let traders bet directly on real-world numbers like NVIDIA's data center revenue, skipping yes-or-no guesses.",
+      "id": "2130397845148897789",
+      "name": "Proto Raises $5M Seed for Scalar Prediction Markets on Solana",
+      "summary": "The seed round, led by Multicoin Capital with Coinbase Ventures and Reverie joining, backs Proto's scalar markets on Solana. Traders can go long or short on company KPIs such as SpaceX Starlink revenue, settled via official sources like SEC filings, with up to 10x leverage. Backed by Solana co-founders Anatoly Yakovenko and Raj Gokal, plus leaders from Phantom and Jito, the beta waitlist is now open ahead of a February 2027 public launch. Funds will cover smart contract audits and trader growth, focusing on AI, semiconductors, and consumer metrics.",
+      "updated_at": "2026-12-09T09:03:56.000Z",
+      "url": "https://x.com/i/trending/2130397845148897789"
+    }
+  ]
+}

@@ -1,0 +1,957 @@
+{
+  "fetched_at": "2026-12-11T07:05:23+08:00",
+  "channel": "skills",
+  "source": "x.search_posts_all",
+  "filter": "named_installable_only",
+  "count": 39,
+  "data": [
+    {
+      "id": "2131064091578187969",
+      "name": "alphagenome-single-variant-analysis",
+      "title": "【Quick Install】\n\nnpx skills add google-deepmind/science-skills/\n\nSelect:\n\nalphagenome-single-variant-analysis\n\nInstall uv if prompted.\n\nRegister for an AlphaGenome API key:\nhttps://t.co/2qXdhUPVAY\n\nConfigure ALPHAGENOME_API_KEY using the repository's credentials instructions.",
+      "summary": "【Quick Install】\n\nnpx skills add google-deepmind/science-skills/\n\nSelect:\n\nalphagenome-single-variant-analysis\n\nInstall uv if prompted.\n\nRegister for an AlphaGenome API key:\nhttps://t.co/2qXdhUPVAY\n\nConfigure ALPHAGENOME_API_KEY using the repository's credentials instructions.",
+      "hook": "具名可装 · alphagenome-single-variant-analysis",
+      "category": "AI技能",
+      "url": "https://x.com/CommunismHaruh1/status/2131064091578187969",
+      "updated_at": "2026-12-10T16:30:47.000Z",
+      "published_at": "2026-12-10T16:30:47.000Z",
+      "author": "CommunismHaruh1",
+      "source": "X Post",
+      "x_url": "https://x.com/CommunismHaruh1/status/2131064091578187969",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "alphagenome-single-variant-analysis",
+      "install": "npx skills add google-deepmind/science-skills/",
+      "repo": "google-deepmind/science-skills",
+      "github_url": "https://github.com/google-deepmind/science-skills"
+    },
+    {
+      "id": "2131049830164361255",
+      "name": "citation-management",
+      "title": "【Quick Install】\n\nnpx skills add K-Dense-AI/scientific-agent-skills --skill citation-management\n\nPython dependencies:\n\npip install requests scholarly\n\nCompatible with Claude Code, Codex, and Cursor.\n\nGitHub:\nhttps://t.co/xiIpA43iYX",
+      "summary": "【Quick Install】\n\nnpx skills add K-Dense-AI/scientific-agent-skills --skill citation-management\n\nPython dependencies:\n\npip install requests scholarly\n\nCompatible with Claude Code, Codex, and Cursor.\n\nGitHub:\nhttps://t.co/xiIpA43iYX",
+      "hook": "具名可装 · citation-management",
+      "category": "AI技能",
+      "url": "https://x.com/CommunismHaruh1/status/2131049830164361255",
+      "updated_at": "2026-12-10T15:34:07.000Z",
+      "published_at": "2026-12-10T15:34:07.000Z",
+      "author": "CommunismHaruh1",
+      "source": "X Post",
+      "x_url": "https://x.com/CommunismHaruh1/status/2131049830164361255",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "citation-management",
+      "install": "npx skills add K-Dense-AI/scientific-agent-skills --skill citation-management",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "github_url": "https://github.com/K-Dense-AI/scientific-agent-skills"
+    },
+    {
+      "id": "2131049944945655874",
+      "name": "muse-xkit",
+      "title": "每次让 Muse 帮我分析 X 上的帖子，我最烦的就是正文读不全，几百条评论只能读到几条，最后拿着残缺的数据给我分析得头头是道。\n\n今天发现一个专门解决这个问题的开源项目：muse-xkit\n\n它能让 Muse：\n\n- 读取完整的帖子正文、引用帖及互动数据。\n- 自动分页读取评论区，支持连续翻页，尽可能把评论读全。\n- 批量读取指定博主的历史帖子。\n- 免费搜索 X 上的中英文帖子。\n\n不用登录 X，不用 Cookie，不用申请 X API Key。内置多个数据通道，一个失效就换下一个。\n\nPython 3.8+、curl 即可运行，无须安装第三方 Python 库，MIT 开源协议。\n\n安装方法也很简单，直接把下面这段话发给 Muse：\n\n帮我安装 https://t.co/oVXqfNYckf 到 ~/workspace/custom-skills/muse-xkit，阅读 SKILL.md，运行 https://t.co/Am2njJSdz5 status 检查通道状态，以后读取 X 帖子和评论时优先使用这个 Skill，评论区尽可能分页读取完整。\n\n项目地址：\n\nhttps://t.co/oVXqfNYckf",
+      "summary": "每次让 Muse 帮我分析 X 上的帖子，我最烦的就是正文读不全，几百条评论只能读到几条，最后拿着残缺的数据给我分析得头头是道。\n\n今天发现一个专门解决这个问题的开源项目：muse-xkit\n\n它能让 Muse：\n\n- 读取完整的帖子正文、引用帖及互动数据。\n- 自动分页读取评论区，支持连续翻页，尽可能把评论读全。\n- 批量读取指定博主的历史帖子。\n- 免费搜索 X 上的中英文帖子。\n\n不用登录 X，不用 Cookie，不用申请 X API Key。内置多个数据通道，一个失效就换下一个。\n\nPython 3.8+、curl 即可运行，无须安装第三方 Python 库，MIT 开源协议。\n\n安装方法也很简单，直接把下面这段话发给 Muse：\n\n帮我安装 https://t.co/oVXqfNYckf 到 ~/workspace/custom-skills/muse-xkit，阅读 SKILL.md，运行 https://t.co/Am2njJSdz5 status 检查通道状态，以后读取 X 帖子和评论时优先使用这个 Skill，评论区尽可能分页读取完整。\n\n项目地址：\n\nhttps://t.co/oVXqfNYckf",
+      "hook": "具名可装 · muse-xkit",
+      "category": "AI技能",
+      "url": "https://x.com/1nhkjltx/status/2131049944945655874",
+      "updated_at": "2026-12-10T15:34:34.000Z",
+      "published_at": "2026-12-10T15:34:34.000Z",
+      "author": "1nhkjltx",
+      "source": "X Post",
+      "x_url": "https://x.com/1nhkjltx/status/2131049944945655874",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "muse-xkit"
+    },
+    {
+      "id": "2131024864257642827",
+      "name": "remotion skills",
+      "title": "卧槽！！Remotion 官方亲自下场给 AI 装外挂了 🤯\n\n我给 Muse 装了 remotion-dev/skills，它直接从“只会写文案”变成“能用 React 代码做视频的剪辑师”。\n\n以前：想做个动态字幕/产品宣传片，还得自己学剪辑软件、查 Remotion 文档 😵\n现在：一句话让它建项目、写动画、加字幕、渲染成片 ✅\n\n1️⃣ 官方维护的 14 个 skill：create 建项目、markup 写动画、studio 预览、render 渲染，一条龙全包\n2️⃣ 连地图动画、字幕、可复用组件都有专门 skill，比如一句话“做一条从洛杉矶到纽约的路线动画，镜头跟着走”\n3️⃣ 不知道用哪个就装 best-practices，它涵盖全部；还能查最新官方文档，不怕 AI 用过时 API\n\n9096 stars、1033 forks，Remotion 官方仓库，安装就一行：npx skills add remotion-dev/skills，把链接发给 Muse 也能让它自己装。\n\nhttps://t.co/M8TvhUo4Mz",
+      "summary": "卧槽！！Remotion 官方亲自下场给 AI 装外挂了 🤯\n\n我给 Muse 装了 remotion-dev/skills，它直接从“只会写文案”变成“能用 React 代码做视频的剪辑师”。\n\n以前：想做个动态字幕/产品宣传片，还得自己学剪辑软件、查 Remotion 文档 😵\n现在：一句话让它建项目、写动画、加字幕、渲染成片 ✅\n\n1️⃣ 官方维护的 14 个 skill：create 建项目、markup 写动画、studio 预览、render 渲染，一条龙全包\n2️⃣ 连地图动画、字幕、可复用组件都有专门 skill，比如一句话“做一条从洛杉矶到纽约的路线动画，镜头跟着走”\n3️⃣ 不知道用哪个就装 best-practices，它涵盖全部；还能查最新官方文档，不怕 AI 用过时 API\n\n9096 stars、1033 forks，Remotion 官方仓库，安装就一行：npx skills add remotion-dev/skills，把链接发给 Muse 也能让它自己装。\n\nhttps://t.co/M8TvhUo4Mz",
+      "hook": "具名可装 · remotion skills",
+      "category": "AI技能",
+      "url": "https://x.com/kkkm2238/status/2131024864257642827",
+      "updated_at": "2026-12-10T13:54:54.000Z",
+      "published_at": "2026-12-10T13:54:54.000Z",
+      "author": "kkkm2238",
+      "source": "X Post",
+      "x_url": "https://x.com/kkkm2238/status/2131024864257642827",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "remotion skills",
+      "install": "npx skills add remotion-dev/skills，把链接发给 Muse 也能让它自己装。",
+      "repo": "remotion-dev/skills",
+      "github_url": "https://github.com/remotion-dev/skills"
+    },
+    {
+      "id": "2131018968492331066",
+      "name": "project-development",
+      "title": "想把一个工作流程全交给 AI，先挑一份材料手动跑通。单条输入都做不好，接上自动化只会把错误放大。\n\n今晚分享 project-development，来自 https://t.co/9QDay1TjjK",
+      "summary": "想把一个工作流程全交给 AI，先挑一份材料手动跑通。单条输入都做不好，接上自动化只会把错误放大。\n\n今晚分享 project-development，来自 https://t.co/9QDay1TjjK",
+      "hook": "具名可装 · project-development",
+      "category": "AI技能",
+      "url": "https://x.com/huangcheng943/status/2131018968492331066",
+      "updated_at": "2026-12-10T13:31:29.000Z",
+      "published_at": "2026-12-10T13:31:29.000Z",
+      "author": "huangcheng943",
+      "source": "X Post",
+      "x_url": "https://x.com/huangcheng943/status/2131018968492331066",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "project-development"
+    },
+    {
+      "id": "2131016792181190897",
+      "name": "rdkit",
+      "title": "【簡単インストール】\n\nnpx skills add K-Dense-AI/scientific-agent-skills --skill rdkit\n\nPython環境にRDKitをインストール：\n\nuv pip install \"rdkit==2026.3.6\"\n\nClaude Code / Codex / Cursor 対応。\n\nGitHub：\nhttps://t.co/FHyLAlIjzc",
+      "summary": "【簡単インストール】\n\nnpx skills add K-Dense-AI/scientific-agent-skills --skill rdkit\n\nPython環境にRDKitをインストール：\n\nuv pip install \"rdkit==2026.3.6\"\n\nClaude Code / Codex / Cursor 対応。\n\nGitHub：\nhttps://t.co/FHyLAlIjzc",
+      "hook": "具名可装 · rdkit",
+      "category": "AI技能",
+      "url": "https://x.com/CommunismHaruh1/status/2131016792181190897",
+      "updated_at": "2026-12-10T13:22:50.000Z",
+      "published_at": "2026-12-10T13:22:50.000Z",
+      "author": "CommunismHaruh1",
+      "source": "X Post",
+      "x_url": "https://x.com/CommunismHaruh1/status/2131016792181190897",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "rdkit",
+      "install": "npx skills add K-Dense-AI/scientific-agent-skills --skill rdkit",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "github_url": "https://github.com/K-Dense-AI/scientific-agent-skills"
+    },
+    {
+      "id": "2130977245145841977",
+      "name": "icon-design",
+      "title": "Cursor 补图标总违和？这套开源 Skill 先扫原库再画\n\n前端缺图标时直接让 AI 生成 SVG，经常跟项目原有风格格格不入：线条粗细不统一，切到暗黑模式还会冒出白色背景块。设计工程师 @jaksen 刚开源了 icon-design（v0.2.0，MIT 协议），一套 Skill 就能同时适配 Claude Code、Codex 和",
+      "summary": "Cursor 补图标总违和？这套开源 Skill 先扫原库再画\n\n前端缺图标时直接让 AI 生成 SVG，经常跟项目原有风格格格不入：线条粗细不统一，切到暗黑模式还会冒出白色背景块。设计工程师 @jaksen 刚开源了 icon-design（v0.2.0，MIT 协议），一套 Skill 就能同时适配 Claude Code、Codex 和",
+      "hook": "具名可装 · icon-design",
+      "category": "AI技能",
+      "url": "https://x.com/ResetTor/status/2130977245145841977",
+      "updated_at": "2026-12-10T10:45:41.000Z",
+      "published_at": "2026-12-10T10:45:41.000Z",
+      "author": "ResetTor",
+      "source": "X Post",
+      "x_url": "https://x.com/ResetTor/status/2130977245145841977",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "icon-design"
+    },
+    {
+      "id": "2130972425991115171",
+      "name": "pstack",
+      "title": "这是一个在Gemini APP中使用pstack工作流进行开发的skill，旨在利用起Gemini APP当中的额度。\n安装命令见仓库readme，复制到x里长链接会被截断。\n仓库地址：\nhttps://t.co/LSRYU9FHeg",
+      "summary": "这是一个在Gemini APP中使用pstack工作流进行开发的skill，旨在利用起Gemini APP当中的额度。\n安装命令见仓库readme，复制到x里长链接会被截断。\n仓库地址：\nhttps://t.co/LSRYU9FHeg",
+      "hook": "具名可装 · pstack",
+      "category": "AI技能",
+      "url": "https://x.com/klarkxy/status/2130972425991115171",
+      "updated_at": "2026-12-10T10:26:32.000Z",
+      "published_at": "2026-12-10T10:26:32.000Z",
+      "author": "klarkxy",
+      "source": "X Post",
+      "x_url": "https://x.com/klarkxy/status/2130972425991115171",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "pstack"
+    },
+    {
+      "id": "2130951375710486554",
+      "name": "pixelcore",
+      "title": "install command: npx skills add xikhar/pixelcore -g",
+      "summary": "install command: npx skills add xikhar/pixelcore -g",
+      "hook": "具名可装 · pixelcore",
+      "category": "AI技能",
+      "url": "https://x.com/exploraX_/status/2130951375710486554",
+      "updated_at": "2026-12-10T09:02:53.000Z",
+      "published_at": "2026-12-10T09:02:53.000Z",
+      "author": "exploraX_",
+      "source": "X Post",
+      "x_url": "https://x.com/exploraX_/status/2130951375710486554",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "pixelcore",
+      "install": "npx skills add xikhar/pixelcore -g",
+      "repo": "xikhar/pixelcore",
+      "github_url": "https://github.com/xikhar/pixelcore"
+    },
+    {
+      "id": "2130939048495816848",
+      "name": "scanpy",
+      "title": "【簡単インストール】\n\ngh skill install K-Dense-AI/scientific-agent-skills scanpy\n\nScanpyの実行環境：\n\nuv pip install \"scanpy[leiden]==1.12.4\"\n\nPython 3.12以上が必要です。\nClaude Code / Codex対応。\n\nGitHub：\nhttps://t.co/Ji49jOJa8A",
+      "summary": "【簡単インストール】\n\ngh skill install K-Dense-AI/scientific-agent-skills scanpy\n\nScanpyの実行環境：\n\nuv pip install \"scanpy[leiden]==1.12.4\"\n\nPython 3.12以上が必要です。\nClaude Code / Codex対応。\n\nGitHub：\nhttps://t.co/Ji49jOJa8A",
+      "hook": "具名可装 · scanpy",
+      "category": "AI技能",
+      "url": "https://x.com/CommunismHaruh1/status/2130939048495816848",
+      "updated_at": "2026-12-10T08:13:54.000Z",
+      "published_at": "2026-12-10T08:13:54.000Z",
+      "author": "CommunismHaruh1",
+      "source": "X Post",
+      "x_url": "https://x.com/CommunismHaruh1/status/2130939048495816848",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "scanpy",
+      "install": "gh skill install K-Dense-AI/scientific-agent-skills scanpy",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "github_url": "https://github.com/K-Dense-AI/scientific-agent-skills"
+    },
+    {
+      "id": "2130928449766437161",
+      "name": "advanced-evaluation",
+      "title": "让 AI 给两版文案选优，我会多做一步：把两版的位置交换，再问一次。换个顺序就换赢家，这个评分还不能拿来拍板。\n\n今天分享 advanced-evaluation，来自 Agent-Skills-for-Context-Engineering。午间的 evaluation 讲整体评估，这个技能更专门：如何设计模型评委、比较两份答案，以及发现评分偏差。\n\n安装到 Codex（Skills CLI 需 Node.js 22.20+）：\nnpx skills add muratcankoylan/Agent-Skills-for-Context-Engineering --skill advanced-evaluation -g -a codex\n验证：npx skills list -g -a codex\n确认名称及来源后新开会话。第三方 Skill 先读 SKILL.md、许可证和附带脚本权限，保留完整目录。它是方法指南，不会自动连通另一个模型，也不保证打分客观。\n\n拿两份虚构活动通知练习。第一份短，但日期地点齐全；第二份写得漂亮，却漏了报名截止时间。先检查必填事实，再比较表达。不能因为第二份更长、更自信，就给它更高分。\n\n可复制模板：\n“参考 advanced-evaluation，设计两份活动通知的对比评审。先按原材料核验事实和必填字段，再按清晰度、冗余分别比较。第一轮A在前B在后，第二轮交换位置，保留原稿ID映射。先列具体证据，再给结论；两轮不一致时标记待人工复核，不强选赢家。只读提供的虚构材料，不调用付费外部服务。”\n\n原稿ID别跟位置一起改，否则会把‘排在A位置’和‘原稿A’混淆。看结果时，把证据也留下：哪句话遗漏信息，哪里重复，而不是只收一个8.7分。\n\n位置交换能帮助发现偏差，不能证明评委没有偏差。再加几组长短不同、质量相近的材料，保留平局；有条件可以用不同模型做交叉评审，但最终仍要抽样人工核对。模型自己报的高置信度，不等于正确率。\n\n技能可免费获取，模型评审、反复调用和外部API可能收费。别用客户隐私和内部资料做公开测试。本帖是维护者资料整理，未声称安装实测，也没有虚构评审结果。\n\n#Codex #Skills #AI评测\n来源：\nhttps://t.co/lVK9xG9OKI\nhttps://t.co/vt37SDDtC4",
+      "summary": "让 AI 给两版文案选优，我会多做一步：把两版的位置交换，再问一次。换个顺序就换赢家，这个评分还不能拿来拍板。\n\n今天分享 advanced-evaluation，来自 Agent-Skills-for-Context-Engineering。午间的 evaluation 讲整体评估，这个技能更专门：如何设计模型评委、比较两份答案，以及发现评分偏差。\n\n安装到 Codex（Skills CLI 需 Node.js 22.20+）：\nnpx skills add muratcankoylan/Agent-Skills-for-Context-Engineering --skill advanced-evaluation -g -a codex\n验证：npx skills list -g -a codex\n确认名称及来源后新开会话。第三方 Skill 先读 SKILL.md、许可证和附带脚本权限，保留完整目录。它是方法指南，不会自动连通另一个模型，也不保证打分客观。\n\n拿两份虚构活动通知练习。第一份短，但日期地点齐全；第二份写得漂亮，却漏了报名截止时间。先检查必填事实，再比较表达。不能因为第二份更长、更自信，就给它更高分。\n\n可复制模板：\n“参考 advanced-evaluation，设计两份活动通知的对比评审。先按原材料核验事实和必填字段，再按清晰度、冗余分别比较。第一轮A在前B在后，第二轮交换位置，保留原稿ID映射。先列具体证据，再给结论；两轮不一致时标记待人工复核，不强选赢家。只读提供的虚构材料，不调用付费外部服务。”\n\n原稿ID别跟位置一起改，否则会把‘排在A位置’和‘原稿A’混淆。看结果时，把证据也留下：哪句话遗漏信息，哪里重复，而不是只收一个8.7分。\n\n位置交换能帮助发现偏差，不能证明评委没有偏差。再加几组长短不同、质量相近的材料，保留平局；有条件可以用不同模型做交叉评审，但最终仍要抽样人工核对。模型自己报的高置信度，不等于正确率。\n\n技能可免费获取，模型评审、反复调用和外部API可能收费。别用客户隐私和内部资料做公开测试。本帖是维护者资料整理，未声称安装实测，也没有虚构评审结果。\n\n#Codex #Skills #AI评测\n来源：\nhttps://t.co/lVK9xG9OKI\nhttps://t.co/vt37SDDtC4",
+      "hook": "具名可装 · advanced-evaluation",
+      "category": "AI技能",
+      "url": "https://x.com/huangcheng943/status/2130928449766437161",
+      "updated_at": "2026-12-10T07:31:47.000Z",
+      "published_at": "2026-12-10T07:31:47.000Z",
+      "author": "huangcheng943",
+      "source": "X Post",
+      "x_url": "https://x.com/huangcheng943/status/2130928449766437161",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "advanced-evaluation",
+      "install": "npx skills add muratcankoylan/Agent-Skills-for-Context-Engineering --skill advanced-evaluation -g -a codex",
+      "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+      "github_url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering"
+    },
+    {
+      "id": "2130928368610890129",
+      "name": "ClinVar Database Lookup",
+      "title": "请为当前 AI Agent 安装 ClinVar Database Lookup Skill。\n\nGitHub：\nhttps://t.co/VdrXFZLrHa\n请自动完成以下任务：\n\n读取仓库 README 和相关 SKILL.md，定位支持 ClinVar 的 Skill。\n\n检测当前操作系统、Agent 类型及运行环境。\n按官方规范安装 Skill 及必要依赖。\n配置 NCBI ClinVar 数据库访问。\n使用 BRCA1 c.5266dupC 进行真实查询测试。\n输出变异编号、致病性分类、审查等级、相关疾病、证据冲突及原始来源。\n验证安装结果，并提供后续使用示例。\n请直接执行，不要仅提供安装教程。不得编造数据库结果；如遇错误，请尝试修复并记录日志。",
+      "summary": "请为当前 AI Agent 安装 ClinVar Database Lookup Skill。\n\nGitHub：\nhttps://t.co/VdrXFZLrHa\n请自动完成以下任务：\n\n读取仓库 README 和相关 SKILL.md，定位支持 ClinVar 的 Skill。\n\n检测当前操作系统、Agent 类型及运行环境。\n按官方规范安装 Skill 及必要依赖。\n配置 NCBI ClinVar 数据库访问。\n使用 BRCA1 c.5266dupC 进行真实查询测试。\n输出变异编号、致病性分类、审查等级、相关疾病、证据冲突及原始来源。\n验证安装结果，并提供后续使用示例。\n请直接执行，不要仅提供安装教程。不得编造数据库结果；如遇错误，请尝试修复并记录日志。",
+      "hook": "具名可装 · ClinVar Database Lookup",
+      "category": "AI技能",
+      "url": "https://x.com/IntimacyLabX/status/2130928368610890129",
+      "updated_at": "2026-12-10T07:31:28.000Z",
+      "published_at": "2026-12-10T07:31:28.000Z",
+      "author": "IntimacyLabX",
+      "source": "X Post",
+      "x_url": "https://x.com/IntimacyLabX/status/2130928368610890129",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "ClinVar Database Lookup",
+      "install": "见仓库 README / SKILL.md：https://github.com/K-Dense-AI/scientific-agent-skills",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "github_url": "https://github.com/K-Dense-AI/scientific-agent-skills"
+    },
+    {
+      "id": "2130909201669222759",
+      "name": "Agent-Reach",
+      "title": "给 Muse 装上这个 Skill，直接解锁全网搜索能力！\n\nX、Reddit、YouTube、GitHub、B站、小红书，一个聊天窗口就能搜索和读取多个平台的内容。\n\n以后找热点、搜资料、追踪开源项目都方便多了！\n\n一键安装，直接复制下面的提示词丢给 Muse ↓\n\n安装 https://t.co/SsxCZmCWiI 这个技能，按照项目文档配置运行环境和依赖，检测各个平台的搜索与读取功能。如果需要登录授权，告诉我如何操作。",
+      "summary": "给 Muse 装上这个 Skill，直接解锁全网搜索能力！\n\nX、Reddit、YouTube、GitHub、B站、小红书，一个聊天窗口就能搜索和读取多个平台的内容。\n\n以后找热点、搜资料、追踪开源项目都方便多了！\n\n一键安装，直接复制下面的提示词丢给 Muse ↓\n\n安装 https://t.co/SsxCZmCWiI 这个技能，按照项目文档配置运行环境和依赖，检测各个平台的搜索与读取功能。如果需要登录授权，告诉我如何操作。",
+      "hook": "具名可装 · Agent-Reach",
+      "category": "AI技能",
+      "url": "https://x.com/awe0_io/status/2130909201669222759",
+      "updated_at": "2026-12-10T06:15:18.000Z",
+      "published_at": "2026-12-10T06:15:18.000Z",
+      "author": "awe0_io",
+      "source": "X Post",
+      "x_url": "https://x.com/awe0_io/status/2130909201669222759",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "Agent-Reach",
+      "install": "见仓库 README / SKILL.md：https://github.com/Panniantong/Agent-Reach",
+      "repo": "Panniantong/Agent-Reach",
+      "github_url": "https://github.com/Panniantong/Agent-Reach"
+    },
+    {
+      "id": "2130892339237593573",
+      "name": "Agent Cast",
+      "title": "卧槽，Claude、GPT、Gemini 终于能互相派活了！！\n\n你还在开三个窗口来回复制粘贴，人家已经让 AI 自己组队干活了。\n\n卡兹克老师开源了一个 Skill，叫 Agent Cast，MIT 协议随便用。你不用换工具，Claude Code、Codex、Antigravity 原来怎么用还怎么用，装上之后顺嘴说一句“让 GPT 审一下”“这个方案也让 Gemini 出一份”，它自己去喊另一个 Agent 干活，干完把结果拿回来验收汇总，你全程不用切窗口。\n\n它就是薄薄一层：Skill.md 加一个中台脚本加可自定义的场景文件。各家的上下文、缓存、会话还是各家自己管，它只管派活和验收的规矩。\n\n安装就一句话，发给你的主控 Agent：\n\n帮我安装这个 skill：https://t.co/b9GhccAUoh\n\n装好它会扫一遍你电脑上装了哪些 Agent，告诉你能喊谁。御三家互调没问题，还接了 ACP 协议，DeepSeek Harness、ZCode、CodeBuddy、Qwen Code、Kimi Code、MiniMax Code、Hermes Agent、OpenClaw 这些也能喊。主 Agent 随便谁当，Gemini 指挥 GPT、国产模型指挥御三家都行。\n\n他把日常协同归纳成 5 种场景：\n\n1、各出一份方案。两个模型独立想，只给原始需求，不给对方看自己的方案。花两份 Token 买两条思考路径，再对照合成。连自己都不知道最优解时最好用。\n\n2、帮我看方案。动手前让另一个模型当顾问，先查代码和数据核实事实，再报风险。顾问说的问题主 Agent 还要自己复核一遍，模型自信不等于它对。\n\n3、派活。前端给 Claude、后端给 GPT、文案自己写。任务目标、边界、验收标准交代清楚，各干各的，最后主 Agent 跑测试验收再合并。\n\n4、审改动。问题分高、中、低三级，说不清怎么发生的不许报。默认最多审两轮，防那种审出 12 个、修完又冒 10 个的死循环。\n\n5、随便问。卡住了就一句“问问 Gemini 怎么看”，有时候三句话就点透了。\n\n每个场景就是一个 Markdown 文件，默认找谁、怎么派活、回来怎么处理都能改，也能自己加新场景。\n\n说白了，以后新模型出来不用纠结换不换，把它当新同事招进来，专干它最强的那一件事就行。",
+      "summary": "卧槽，Claude、GPT、Gemini 终于能互相派活了！！\n\n你还在开三个窗口来回复制粘贴，人家已经让 AI 自己组队干活了。\n\n卡兹克老师开源了一个 Skill，叫 Agent Cast，MIT 协议随便用。你不用换工具，Claude Code、Codex、Antigravity 原来怎么用还怎么用，装上之后顺嘴说一句“让 GPT 审一下”“这个方案也让 Gemini 出一份”，它自己去喊另一个 Agent 干活，干完把结果拿回来验收汇总，你全程不用切窗口。\n\n它就是薄薄一层：Skill.md 加一个中台脚本加可自定义的场景文件。各家的上下文、缓存、会话还是各家自己管，它只管派活和验收的规矩。\n\n安装就一句话，发给你的主控 Agent：\n\n帮我安装这个 skill：https://t.co/b9GhccAUoh\n\n装好它会扫一遍你电脑上装了哪些 Agent，告诉你能喊谁。御三家互调没问题，还接了 ACP 协议，DeepSeek Harness、ZCode、CodeBuddy、Qwen Code、Kimi Code、MiniMax Code、Hermes Agent、OpenClaw 这些也能喊。主 Agent 随便谁当，Gemini 指挥 GPT、国产模型指挥御三家都行。\n\n他把日常协同归纳成 5 种场景：\n\n1、各出一份方案。两个模型独立想，只给原始需求，不给对方看自己的方案。花两份 Token 买两条思考路径，再对照合成。连自己都不知道最优解时最好用。\n\n2、帮我看方案。动手前让另一个模型当顾问，先查代码和数据核实事实，再报风险。顾问说的问题主 Agent 还要自己复核一遍，模型自信不等于它对。\n\n3、派活。前端给 Claude、后端给 GPT、文案自己写。任务目标、边界、验收标准交代清楚，各干各的，最后主 Agent 跑测试验收再合并。\n\n4、审改动。问题分高、中、低三级，说不清怎么发生的不许报。默认最多审两轮，防那种审出 12 个、修完又冒 10 个的死循环。\n\n5、随便问。卡住了就一句“问问 Gemini 怎么看”，有时候三句话就点透了。\n\n每个场景就是一个 Markdown 文件，默认找谁、怎么派活、回来怎么处理都能改，也能自己加新场景。\n\n说白了，以后新模型出来不用纠结换不换，把它当新同事招进来，专干它最强的那一件事就行。",
+      "hook": "具名可装 · Agent Cast",
+      "category": "AI技能",
+      "url": "https://x.com/EeAkkzdtv/status/2130892339237593573",
+      "updated_at": "2026-12-10T05:08:18.000Z",
+      "published_at": "2026-12-10T05:08:18.000Z",
+      "author": "EeAkkzdtv",
+      "source": "X Post",
+      "x_url": "https://x.com/EeAkkzdtv/status/2130892339237593573",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "Agent Cast"
+    },
+    {
+      "id": "2130861926901338364",
+      "name": "verify-citations",
+      "title": "【簡単インストール】\n\nnpx skills add ShaishavMaisuria/research-paper-lifecycle-skills\n\n引用文献の検証だけ使いたい場合：\n\nnpx skills add ShaishavMaisuria/research-paper-lifecycle-skills --skill verify-citations\n\nClaude Code / Codex / Cursor / Gemini CLI 対応。\n\nGitHub：\nhttps://t.co/oZuYEd1vY9",
+      "summary": "【簡単インストール】\n\nnpx skills add ShaishavMaisuria/research-paper-lifecycle-skills\n\n引用文献の検証だけ使いたい場合：\n\nnpx skills add ShaishavMaisuria/research-paper-lifecycle-skills --skill verify-citations\n\nClaude Code / Codex / Cursor / Gemini CLI 対応。\n\nGitHub：\nhttps://t.co/oZuYEd1vY9",
+      "hook": "具名可装 · verify-citations",
+      "category": "AI技能",
+      "url": "https://x.com/CommunismHaruh1/status/2130861926901338364",
+      "updated_at": "2026-12-10T03:07:27.000Z",
+      "published_at": "2026-12-10T03:07:27.000Z",
+      "author": "CommunismHaruh1",
+      "source": "X Post",
+      "x_url": "https://x.com/CommunismHaruh1/status/2130861926901338364",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "verify-citations",
+      "install": "npx skills add ShaishavMaisuria/research-paper-lifecycle-skills",
+      "repo": "ShaishavMaisuria/research-paper-lifecycle-skills",
+      "github_url": "https://github.com/ShaishavMaisuria/research-paper-lifecycle-skills"
+    },
+    {
+      "id": "2130854203577037124",
+      "name": "LangCore Live2D Studio",
+      "title": "请帮我自动安装并配置 LangCore Live2D Studio 及其 Agent Skill。\n\nGitHub 仓库：\nhttps://t.co/3cpSNb6u2d\n\n请直接执行以下任务，而不是仅提供安装教程：\n\n1. 克隆仓库，读取 README、SKILL.md 和相关配置文件。\n2. 检查当前操作系统、运行环境和依赖。\n3. 自动安装项目所需依赖。\n4. 找到",
+      "summary": "请帮我自动安装并配置 LangCore Live2D Studio 及其 Agent Skill。\n\nGitHub 仓库：\nhttps://t.co/3cpSNb6u2d\n\n请直接执行以下任务，而不是仅提供安装教程：\n\n1. 克隆仓库，读取 README、SKILL.md 和相关配置文件。\n2. 检查当前操作系统、运行环境和依赖。\n3. 自动安装项目所需依赖。\n4. 找到",
+      "hook": "具名可装 · LangCore Live2D Studio",
+      "category": "AI技能",
+      "url": "https://x.com/IntimacyLabX/status/2130854203577037124",
+      "updated_at": "2026-12-10T02:36:46.000Z",
+      "published_at": "2026-12-10T02:36:46.000Z",
+      "author": "IntimacyLabX",
+      "source": "X Post",
+      "x_url": "https://x.com/IntimacyLabX/status/2130854203577037124",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "LangCore Live2D Studio"
+    },
+    {
+      "id": "2130844295842443630",
+      "name": "DepMap",
+      "title": "请帮我自动安装并配置 DepMap Agent Skill。\n\nGitHub：\nhttps://t.co/VdrXFZLrHa\n\n请自动完成以下任务：\n\n1. 检测当前 Agent 环境及 Skills 安装目录。\n2. 获取官方仓库，定位 DepMap Skill，读取 SKILL.md。\n3. 按照官方说明安装 Skill 及必要依赖。\n4. 检查 DepMap 公共数据访问能力。\n5. 使用 KRAS 和肺腺癌细胞系执行一次真实的 CRISPR 基因依赖性分析测试。\n6. 输出基因效应数据、可视化图表及数据来源。\n7. 验证 Skill 是否可以正常调用。\n\n仅安装相关 Skill，不安装整个技能合集。若仓库不存在对应 Skill，请报告实际情况，不要虚构安装结果或分析数据。\n\n请直接执行，而不是只提供安装教程。",
+      "summary": "请帮我自动安装并配置 DepMap Agent Skill。\n\nGitHub：\nhttps://t.co/VdrXFZLrHa\n\n请自动完成以下任务：\n\n1. 检测当前 Agent 环境及 Skills 安装目录。\n2. 获取官方仓库，定位 DepMap Skill，读取 SKILL.md。\n3. 按照官方说明安装 Skill 及必要依赖。\n4. 检查 DepMap 公共数据访问能力。\n5. 使用 KRAS 和肺腺癌细胞系执行一次真实的 CRISPR 基因依赖性分析测试。\n6. 输出基因效应数据、可视化图表及数据来源。\n7. 验证 Skill 是否可以正常调用。\n\n仅安装相关 Skill，不安装整个技能合集。若仓库不存在对应 Skill，请报告实际情况，不要虚构安装结果或分析数据。\n\n请直接执行，而不是只提供安装教程。",
+      "hook": "具名可装 · DepMap",
+      "category": "AI技能",
+      "url": "https://x.com/IntimacyLabX/status/2130844295842443630",
+      "updated_at": "2026-12-10T01:57:23.000Z",
+      "published_at": "2026-12-10T01:57:23.000Z",
+      "author": "IntimacyLabX",
+      "source": "X Post",
+      "x_url": "https://x.com/IntimacyLabX/status/2130844295842443630",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "DepMap",
+      "install": "见仓库 README / SKILL.md：https://github.com/K-Dense-AI/scientific-agent-skills",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "github_url": "https://github.com/K-Dense-AI/scientific-agent-skills"
+    },
+    {
+      "id": "2130827839654216119",
+      "name": "roblox-dev-skills",
+      "title": "🔗 Roblox Dev Skills：面向 Roblox 开发的 Agent Skills 项目。\n\nGitHub：https://t.co/51V8pp3ISk\n\n查看可用技能：\n\nnpx skills add ohzw/roblox-dev-skills --list\n\n安装 Open Cloud 技能：\n\nnpx skills add ohzw/roblox-dev-skills --skill roblox-open-cloud\n\n安装技能不会自动配置 Roblox Studio MCP 或 Open Cloud 凭证；调用 Open Cloud 还需要 Python 3 和 HTTPS 访问。API Key 不要粘贴到聊天框或命令参数里。",
+      "summary": "🔗 Roblox Dev Skills：面向 Roblox 开发的 Agent Skills 项目。\n\nGitHub：https://t.co/51V8pp3ISk\n\n查看可用技能：\n\nnpx skills add ohzw/roblox-dev-skills --list\n\n安装 Open Cloud 技能：\n\nnpx skills add ohzw/roblox-dev-skills --skill roblox-open-cloud\n\n安装技能不会自动配置 Roblox Studio MCP 或 Open Cloud 凭证；调用 Open Cloud 还需要 Python 3 和 HTTPS 访问。API Key 不要粘贴到聊天框或命令参数里。",
+      "hook": "具名可装 · roblox-dev-skills",
+      "category": "AI技能",
+      "url": "https://x.com/AI_DVD6/status/2130827839654216119",
+      "updated_at": "2026-12-10T00:52:00.000Z",
+      "published_at": "2026-12-10T00:52:00.000Z",
+      "author": "AI_DVD6",
+      "source": "X Post",
+      "x_url": "https://x.com/AI_DVD6/status/2130827839654216119",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "roblox-dev-skills",
+      "install": "npx skills add ohzw/roblox-dev-skills --list",
+      "repo": "ohzw/roblox-dev-skills",
+      "github_url": "https://github.com/ohzw/roblox-dev-skills"
+    },
+    {
+      "id": "2130785254147580133",
+      "name": "figdriver",
+      "title": "npx skills add MahmoudOmiesh/figdriver\n\nhttps://t.co/s2iG8zU4Bh",
+      "summary": "npx skills add MahmoudOmiesh/figdriver\n\nhttps://t.co/s2iG8zU4Bh",
+      "hook": "具名可装 · figdriver",
+      "category": "AI技能",
+      "url": "https://x.com/MahmoudAOmiesh/status/2130785254147580133",
+      "updated_at": "2026-12-09T22:02:47.000Z",
+      "published_at": "2026-12-09T22:02:47.000Z",
+      "author": "MahmoudAOmiesh",
+      "source": "X Post",
+      "x_url": "https://x.com/MahmoudAOmiesh/status/2130785254147580133",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "figdriver",
+      "install": "npx skills add MahmoudOmiesh/figdriver",
+      "repo": "MahmoudOmiesh/figdriver",
+      "github_url": "https://github.com/MahmoudOmiesh/figdriver"
+    },
+    {
+      "id": "2130699171271426453",
+      "name": "soupup-sfx-mcp",
+      "title": "Web: https://sfx.soupup.aiMCP: https://t.co/6s16U8742k: npx skills add weardo/soupup-sfx-mcpRepo: https://t.co/323nmiSQOM",
+      "summary": "Web: https://sfx.soupup.aiMCP: https://t.co/6s16U8742k: npx skills add weardo/soupup-sfx-mcpRepo: https://t.co/323nmiSQOM",
+      "hook": "具名可装 · soupup-sfx-mcp",
+      "category": "AI技能",
+      "url": "https://x.com/Ajanjalkar/status/2130699171271426453",
+      "updated_at": "2026-12-09T16:20:43.000Z",
+      "published_at": "2026-12-09T16:20:43.000Z",
+      "author": "Ajanjalkar",
+      "source": "X Post",
+      "x_url": "https://x.com/Ajanjalkar/status/2130699171271426453",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "soupup-sfx-mcp",
+      "install": "npx skills add weardo/soupup-sfx-mcpRepo: https://t.co/323nmiSQOM",
+      "repo": "weardo/soupup-sfx-mcp",
+      "github_url": "https://github.com/weardo/soupup-sfx-mcp"
+    },
+    {
+      "id": "2130682633151529430",
+      "name": "code-image",
+      "title": "Give it a try.\n\nnpx skills add vaunblu/skills --skill code-image\n\nhttps://t.co/iM7yGzhe8m",
+      "summary": "Give it a try.\n\nnpx skills add vaunblu/skills --skill code-image\n\nhttps://t.co/iM7yGzhe8m",
+      "hook": "具名可装 · code-image",
+      "category": "AI技能",
+      "url": "https://x.com/vaunblu/status/2130682633151529430",
+      "updated_at": "2026-12-09T15:15:00.000Z",
+      "published_at": "2026-12-09T15:15:00.000Z",
+      "author": "vaunblu",
+      "source": "X Post",
+      "x_url": "https://x.com/vaunblu/status/2130682633151529430",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "code-image",
+      "install": "npx skills add vaunblu/skills --skill code-image",
+      "repo": "vaunblu/skills",
+      "github_url": "https://github.com/vaunblu/skills"
+    },
+    {
+      "id": "2130638009892806877",
+      "name": "Gmsh-Elmer",
+      "title": "学电气工程、机械工程的同学，可以让 AI Agent 帮你跑有限元电磁仿真了！\n\n发现一个开源 Skill：Gmsh-Elmer Skill。\n\n它将 Gmsh、Elmer FEM、ParaView 串联成一套完整的电磁场仿真工作流。\n\n安装后，AI Agent 可以协助完成：\n\n🔹 三维几何建模\n🔹 有限元网格自动划分\n🔹 电磁场数值求解\n🔹 https://t.co/kSSSnquBLT",
+      "summary": "学电气工程、机械工程的同学，可以让 AI Agent 帮你跑有限元电磁仿真了！\n\n发现一个开源 Skill：Gmsh-Elmer Skill。\n\n它将 Gmsh、Elmer FEM、ParaView 串联成一套完整的电磁场仿真工作流。\n\n安装后，AI Agent 可以协助完成：\n\n🔹 三维几何建模\n🔹 有限元网格自动划分\n🔹 电磁场数值求解\n🔹 https://t.co/kSSSnquBLT",
+      "hook": "具名可装 · Gmsh-Elmer",
+      "category": "AI技能",
+      "url": "https://x.com/IntimacyLabX/status/2130638009892806877",
+      "updated_at": "2026-12-09T12:17:41.000Z",
+      "published_at": "2026-12-09T12:17:41.000Z",
+      "author": "IntimacyLabX",
+      "source": "X Post",
+      "x_url": "https://x.com/IntimacyLabX/status/2130638009892806877",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "Gmsh-Elmer"
+    },
+    {
+      "id": "2130628270240735339",
+      "name": "alterlab-essentials",
+      "title": "【簡単インストール】\n\nClaude Codeで以下を順番に実行：\n\n/plugin marketplace add AlterLab-IEU/AlterLab-Academic-Skills\n\n/plugin install alterlab-essentials@alterlab-academic-skills\n\n/reload-plugins\n\nGitHub：\nhttps://t.co/qle15g1vpy\n\nCodexなど、Agent",
+      "summary": "【簡単インストール】\n\nClaude Codeで以下を順番に実行：\n\n/plugin marketplace add AlterLab-IEU/AlterLab-Academic-Skills\n\n/plugin install alterlab-essentials@alterlab-academic-skills\n\n/reload-plugins\n\nGitHub：\nhttps://t.co/qle15g1vpy\n\nCodexなど、Agent",
+      "hook": "具名可装 · alterlab-essentials",
+      "category": "AI技能",
+      "url": "https://x.com/CommunismHaruh1/status/2130628270240735339",
+      "updated_at": "2026-12-09T11:38:59.000Z",
+      "published_at": "2026-12-09T11:38:59.000Z",
+      "author": "CommunismHaruh1",
+      "source": "X Post",
+      "x_url": "https://x.com/CommunismHaruh1/status/2130628270240735339",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "alterlab-essentials",
+      "install": "/plugin marketplace add AlterLab-IEU/AlterLab-Academic-Skills",
+      "repo": "AlterLab-IEU/AlterLab-Academic-Skills",
+      "github_url": "https://github.com/AlterLab-IEU/AlterLab-Academic-Skills"
+    },
+    {
+      "id": "2130623844864168343",
+      "name": "community-marketing",
+      "title": "AI 社群新人不知道从哪开始，可以用 community-marketing Skill 设计入群路径\n\n审查完整 Skill 后，在有 Node.js 的兼容 Agent 中安装：\n\nnpx skills add coreyhaines31/marketingskills --skill community-marketing\n\n提供真实群权益、资料入口和成员问题，要求生成 New Member",
+      "summary": "AI 社群新人不知道从哪开始，可以用 community-marketing Skill 设计入群路径\n\n审查完整 Skill 后，在有 Node.js 的兼容 Agent 中安装：\n\nnpx skills add coreyhaines31/marketingskills --skill community-marketing\n\n提供真实群权益、资料入口和成员问题，要求生成 New Member",
+      "hook": "具名可装 · community-marketing",
+      "category": "AI技能",
+      "url": "https://x.com/yunxi0623/status/2130623844864168343",
+      "updated_at": "2026-12-09T11:21:24.000Z",
+      "published_at": "2026-12-09T11:21:24.000Z",
+      "author": "yunxi0623",
+      "source": "X Post",
+      "x_url": "https://x.com/yunxi0623/status/2130623844864168343",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "community-marketing",
+      "install": "npx skills add coreyhaines31/marketingskills --skill community-marketing",
+      "repo": "coreyhaines31/marketingskills",
+      "github_url": "https://github.com/coreyhaines31/marketingskills"
+    },
+    {
+      "id": "2130614219599159337",
+      "name": "extend-icon-library",
+      "title": "Get it:\nnpx skills add svatsa159/extend-icon-library\n\nhttps://t.co/G4UOGa8BiU",
+      "summary": "Get it:\nnpx skills add svatsa159/extend-icon-library\n\nhttps://t.co/G4UOGa8BiU",
+      "hook": "具名可装 · extend-icon-library",
+      "category": "AI技能",
+      "url": "https://x.com/svatsa159/status/2130614219599159337",
+      "updated_at": "2026-12-09T10:43:09.000Z",
+      "published_at": "2026-12-09T10:43:09.000Z",
+      "author": "svatsa159",
+      "source": "X Post",
+      "x_url": "https://x.com/svatsa159/status/2130614219599159337",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "extend-icon-library",
+      "install": "npx skills add svatsa159/extend-icon-library",
+      "repo": "svatsa159/extend-icon-library",
+      "github_url": "https://github.com/svatsa159/extend-icon-library"
+    },
+    {
+      "id": "2130574166223208951",
+      "name": "cellprofiler",
+      "title": "懒人安装：\n\nnpx skills add K-Dense-AI/scientific-agent-skills --skill cellprofiler\n\n安装后即可让支持 Agent Skills 的工具读取该工作流。\n\n实际执行分割还需要配置 CellProfiler 运行环境。\n\nGitHub：\nhttps://t.co/ycj0zFpbe4",
+      "summary": "懒人安装：\n\nnpx skills add K-Dense-AI/scientific-agent-skills --skill cellprofiler\n\n安装后即可让支持 Agent Skills 的工具读取该工作流。\n\n实际执行分割还需要配置 CellProfiler 运行环境。\n\nGitHub：\nhttps://t.co/ycj0zFpbe4",
+      "hook": "具名可装 · cellprofiler",
+      "category": "AI技能",
+      "url": "https://x.com/CommunismHaruh1/status/2130574166223208951",
+      "updated_at": "2026-12-09T08:04:00.000Z",
+      "published_at": "2026-12-09T08:04:00.000Z",
+      "author": "CommunismHaruh1",
+      "source": "X Post",
+      "x_url": "https://x.com/CommunismHaruh1/status/2130574166223208951",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "cellprofiler",
+      "install": "npx skills add K-Dense-AI/scientific-agent-skills --skill cellprofiler",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "github_url": "https://github.com/K-Dense-AI/scientific-agent-skills"
+    },
+    {
+      "id": "2130558727824781402",
+      "name": "FEMis",
+      "title": "请帮我自动安装 FEMis Agent Skill。\n\nGitHub：\nhttps://t.co/uZwhPwQm6r\n请直接执行以下任务：\n\n检测当前操作系统、Agent 环境及 Python 环境。\n\n读取官方 README.md 和 SKILL.md，确认安装方式。\n下载完整仓库，并安装到当前 Agent 的 Skills 目录。\n保留全部参考资料、计算脚本及配置文件。\n检查必要依赖，运行官方测试及 GCI 网格收敛性示例。\n验证 Agent 能否正确识别并调用 FEMis。\n输出安装路径、测试结果和使用示例。\n不要只提供教程，请实际执行安装与验证。遇到可自动修复的问题，请自行处理。\n\n安装完成后，使用一个示例验证有限元仿真质量审查能力，不要伪造计算结果。",
+      "summary": "请帮我自动安装 FEMis Agent Skill。\n\nGitHub：\nhttps://t.co/uZwhPwQm6r\n请直接执行以下任务：\n\n检测当前操作系统、Agent 环境及 Python 环境。\n\n读取官方 README.md 和 SKILL.md，确认安装方式。\n下载完整仓库，并安装到当前 Agent 的 Skills 目录。\n保留全部参考资料、计算脚本及配置文件。\n检查必要依赖，运行官方测试及 GCI 网格收敛性示例。\n验证 Agent 能否正确识别并调用 FEMis。\n输出安装路径、测试结果和使用示例。\n不要只提供教程，请实际执行安装与验证。遇到可自动修复的问题，请自行处理。\n\n安装完成后，使用一个示例验证有限元仿真质量审查能力，不要伪造计算结果。",
+      "hook": "具名可装 · FEMis",
+      "category": "AI技能",
+      "url": "https://x.com/IntimacyLabX/status/2130558727824781402",
+      "updated_at": "2026-12-09T07:02:39.000Z",
+      "published_at": "2026-12-09T07:02:39.000Z",
+      "author": "IntimacyLabX",
+      "source": "X Post",
+      "x_url": "https://x.com/IntimacyLabX/status/2130558727824781402",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "FEMis",
+      "install": "见仓库 README / SKILL.md：https://github.com/test1card/femis-skill",
+      "repo": "test1card/femis-skill",
+      "github_url": "https://github.com/test1card/femis-skill"
+    },
+    {
+      "id": "2130502948085981269",
+      "name": "抖音 CLI / Agent Skill",
+      "title": "卧槽兄弟们，准备抖音起号的这次真可以试试！\n\n抖音官方把 CLI 和 Agent Skill 放出来了。扫码授权之后，可以让 Agent 查自己的作品、提取视频文本，再帮你复盘内容风格、整理下一步选题。\n\n起号最怕的不是没发视频，是发了一堆，自己都说不清哪些方向值得继续。翻作品、整理文案这些重复活交给 AI，自己把精力放在选题和内容上，能省不少时间。\n\n安装指南现在支持 Mac、Linux 和 Windows。自动发布、回复评论这些操作还得看接口权限，建议先让 Agent 出方案，自己确认后再动手。AI 分身也能试着用来做私信答疑、活动咨询这类固定场景。\n\n指南在这：https://t.co/uwmJ9o3Vhf\n\n想省事直接复制我的这篇文章丢给你的Ai就行。",
+      "summary": "卧槽兄弟们，准备抖音起号的这次真可以试试！\n\n抖音官方把 CLI 和 Agent Skill 放出来了。扫码授权之后，可以让 Agent 查自己的作品、提取视频文本，再帮你复盘内容风格、整理下一步选题。\n\n起号最怕的不是没发视频，是发了一堆，自己都说不清哪些方向值得继续。翻作品、整理文案这些重复活交给 AI，自己把精力放在选题和内容上，能省不少时间。\n\n安装指南现在支持 Mac、Linux 和 Windows。自动发布、回复评论这些操作还得看接口权限，建议先让 Agent 出方案，自己确认后再动手。AI 分身也能试着用来做私信答疑、活动咨询这类固定场景。\n\n指南在这：https://t.co/uwmJ9o3Vhf\n\n想省事直接复制我的这篇文章丢给你的Ai就行。",
+      "hook": "具名可装 · 抖音 CLI / Agent Skill",
+      "category": "AI技能",
+      "url": "https://x.com/bi_9527zx/status/2130502948085981269",
+      "updated_at": "2026-12-09T03:21:00.000Z",
+      "published_at": "2026-12-09T03:21:00.000Z",
+      "author": "bi_9527zx",
+      "source": "X Post",
+      "x_url": "https://x.com/bi_9527zx/status/2130502948085981269",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "抖音 CLI / Agent Skill"
+    },
+    {
+      "id": "2130314914296427000",
+      "name": "figma-social-post-design",
+      "title": "npx skills add krutikkkkkkkkk/figma-social-post-design",
+      "summary": "npx skills add krutikkkkkkkkk/figma-social-post-design",
+      "hook": "具名可装 · figma-social-post-design",
+      "category": "AI技能",
+      "url": "https://x.com/krutikkkkkkkkk/status/2130314914296427000",
+      "updated_at": "2026-12-08T14:53:49.000Z",
+      "published_at": "2026-12-08T14:53:49.000Z",
+      "author": "krutikkkkkkkkk",
+      "source": "X Post",
+      "x_url": "https://x.com/krutikkkkkkkkk/status/2130314914296427000",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "figma-social-post-design",
+      "install": "npx skills add krutikkkkkkkkk/figma-social-post-design",
+      "repo": "krutikkkkkkkkk/figma-social-post-design",
+      "github_url": "https://github.com/krutikkkkkkkkk/figma-social-post-design"
+    },
+    {
+      "id": "2130310828213911614",
+      "name": "physicsnemo-discover",
+      "title": "🛠️ 懒人安装\n\n安装科研模型与仿真案例检索 Skill：\n\nnpx skills add NVIDIA/physicsnemo --skill physicsnemo-discover\n\n安装多GPU并行计算 Skill：\n\nnpx skills add NVIDIA/physicsnemo --skill physicsnemo-shard-tensor\n\nPython基础环境：\n\npip install nvidia-physicsnemo\n\n安装后让 Codex 根据具体科研任务选择对应模型、案例和GPU依赖。\n\nGitHub：\nhttps://t.co/0D0mj66GKh\n\n官方文档：\nhttps://t.co/ENKpxB7yNo\n\n实际训练与推理需要根据模型配置CUDA、GPU及相关数据集。",
+      "summary": "🛠️ 懒人安装\n\n安装科研模型与仿真案例检索 Skill：\n\nnpx skills add NVIDIA/physicsnemo --skill physicsnemo-discover\n\n安装多GPU并行计算 Skill：\n\nnpx skills add NVIDIA/physicsnemo --skill physicsnemo-shard-tensor\n\nPython基础环境：\n\npip install nvidia-physicsnemo\n\n安装后让 Codex 根据具体科研任务选择对应模型、案例和GPU依赖。\n\nGitHub：\nhttps://t.co/0D0mj66GKh\n\n官方文档：\nhttps://t.co/ENKpxB7yNo\n\n实际训练与推理需要根据模型配置CUDA、GPU及相关数据集。",
+      "hook": "具名可装 · physicsnemo-discover",
+      "category": "AI技能",
+      "url": "https://x.com/CommunismHaruh1/status/2130310828213911614",
+      "updated_at": "2026-12-08T14:37:35.000Z",
+      "published_at": "2026-12-08T14:37:35.000Z",
+      "author": "CommunismHaruh1",
+      "source": "X Post",
+      "x_url": "https://x.com/CommunismHaruh1/status/2130310828213911614",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "physicsnemo-discover",
+      "install": "npx skills add NVIDIA/physicsnemo --skill physicsnemo-discover",
+      "repo": "NVIDIA/physicsnemo",
+      "github_url": "https://github.com/NVIDIA/physicsnemo"
+    },
+    {
+      "id": "2130277745322242188",
+      "name": "cadsmith-text-to-cad",
+      "title": "🛠️ 懒人安装\n一句话装给 Codex / Claude Code：\nnpx skills add BaratiLab/mechanical-engineering-skills --all\n只想装某一个（比如画 CAD 那个）：\nnpx skills add BaratiLab/mechanical-engineering-skills --skill cadsmith-text-to-cad\n先看清单再挑：\nnpx skills add BaratiLab/mechanical-engineering-skills --list\nGitHub：https://t.co/gTk24OVxv4\n⭐ 294 Star｜MIT 开源｜33 个技能",
+      "summary": "🛠️ 懒人安装\n一句话装给 Codex / Claude Code：\nnpx skills add BaratiLab/mechanical-engineering-skills --all\n只想装某一个（比如画 CAD 那个）：\nnpx skills add BaratiLab/mechanical-engineering-skills --skill cadsmith-text-to-cad\n先看清单再挑：\nnpx skills add BaratiLab/mechanical-engineering-skills --list\nGitHub：https://t.co/gTk24OVxv4\n⭐ 294 Star｜MIT 开源｜33 个技能",
+      "hook": "具名可装 · cadsmith-text-to-cad",
+      "category": "AI技能",
+      "url": "https://x.com/Dicknpxl/status/2130277745322242188",
+      "updated_at": "2026-12-08T12:26:07.000Z",
+      "published_at": "2026-12-08T12:26:07.000Z",
+      "author": "Dicknpxl",
+      "source": "X Post",
+      "x_url": "https://x.com/Dicknpxl/status/2130277745322242188",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "cadsmith-text-to-cad",
+      "install": "npx skills add BaratiLab/mechanical-engineering-skills --all",
+      "repo": "BaratiLab/mechanical-engineering-skills",
+      "github_url": "https://github.com/BaratiLab/mechanical-engineering-skills"
+    },
+    {
+      "id": "2130276551057141884",
+      "name": "i4h-workflow",
+      "title": "🛠️ 懒人安装\n\n安装医疗机器人工作流 Skill：\n\nnpx skills add NVIDIA/skills --skill i4h-workflow\n\n安装环境配置 Skill：\n\nnpx skills add NVIDIA/skills --skill i4h-workflow-setup\n\n下载仿真工程：\n\ngit clone https://t.co/GkfxM2psAG\n\n打开对应工程目录，让 Codex 按照官方文档配置运行环境。",
+      "summary": "🛠️ 懒人安装\n\n安装医疗机器人工作流 Skill：\n\nnpx skills add NVIDIA/skills --skill i4h-workflow\n\n安装环境配置 Skill：\n\nnpx skills add NVIDIA/skills --skill i4h-workflow-setup\n\n下载仿真工程：\n\ngit clone https://t.co/GkfxM2psAG\n\n打开对应工程目录，让 Codex 按照官方文档配置运行环境。",
+      "hook": "具名可装 · i4h-workflow",
+      "category": "AI技能",
+      "url": "https://x.com/CommunismHaruh1/status/2130276551057141884",
+      "updated_at": "2026-12-08T12:21:23.000Z",
+      "published_at": "2026-12-08T12:21:23.000Z",
+      "author": "CommunismHaruh1",
+      "source": "X Post",
+      "x_url": "https://x.com/CommunismHaruh1/status/2130276551057141884",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "i4h-workflow",
+      "install": "npx skills add NVIDIA/skills --skill i4h-workflow",
+      "repo": "NVIDIA/skills",
+      "github_url": "https://github.com/NVIDIA/skills"
+    },
+    {
+      "id": "2130263767418314759",
+      "name": "AI-Avatar-Skill",
+      "title": "我把自己制作 AI 数字人口播视频的整套工作流开源了，叫作 AI-Avatar-Skill，已经上传到了 Github，感兴趣的朋友可以直接下载安装使用。 https://t.co/ILjXPh08za",
+      "summary": "我把自己制作 AI 数字人口播视频的整套工作流开源了，叫作 AI-Avatar-Skill，已经上传到了 Github，感兴趣的朋友可以直接下载安装使用。 https://t.co/ILjXPh08za",
+      "hook": "具名可装 · AI-Avatar-Skill",
+      "category": "AI技能",
+      "url": "https://x.com/zhu185178/status/2130263767418314759",
+      "updated_at": "2026-12-08T11:30:35.000Z",
+      "published_at": "2026-12-08T11:30:35.000Z",
+      "author": "zhu185178",
+      "source": "X Post",
+      "x_url": "https://x.com/zhu185178/status/2130263767418314759",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "AI-Avatar-Skill"
+    },
+    {
+      "id": "2130254798977204679",
+      "name": "n8n-node-configuration-official",
+      "title": "让 Agent 修改 n8n 工作流时，可以先审查并按兼容客户端的说明安装 n8n 官方 Skills：npx skills add n8n-io/skills --skill n8n-node-configuration-official\n\n例如把一个 Google Sheets 节点从读取行改成追加行，先确定 resource、operation",
+      "summary": "让 Agent 修改 n8n 工作流时，可以先审查并按兼容客户端的说明安装 n8n 官方 Skills：npx skills add n8n-io/skills --skill n8n-node-configuration-official\n\n例如把一个 Google Sheets 节点从读取行改成追加行，先确定 resource、operation",
+      "hook": "具名可装 · n8n-node-configuration-official",
+      "category": "AI技能",
+      "url": "https://x.com/yunxi0623/status/2130254798977204679",
+      "updated_at": "2026-12-08T10:54:56.000Z",
+      "published_at": "2026-12-08T10:54:56.000Z",
+      "author": "yunxi0623",
+      "source": "X Post",
+      "x_url": "https://x.com/yunxi0623/status/2130254798977204679",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "n8n-node-configuration-official",
+      "install": "npx skills add n8n-io/skills --skill n8n-node-configuration-official",
+      "repo": "n8n-io/skills",
+      "github_url": "https://github.com/n8n-io/skills"
+    },
+    {
+      "id": "2130252287163662813",
+      "name": "ai-video-generator-skill",
+      "title": "npx skills add beatra-ai/ai-video-generator-skill\nhttps://t.co/ck3sYocATr",
+      "summary": "npx skills add beatra-ai/ai-video-generator-skill\nhttps://t.co/ck3sYocATr",
+      "hook": "具名可装 · ai-video-generator-skill",
+      "category": "AI技能",
+      "url": "https://x.com/catolu_si/status/2130252287163662813",
+      "updated_at": "2026-12-08T10:44:58.000Z",
+      "published_at": "2026-12-08T10:44:58.000Z",
+      "author": "catolu_si",
+      "source": "X Post",
+      "x_url": "https://x.com/catolu_si/status/2130252287163662813",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "ai-video-generator-skill",
+      "install": "npx skills add beatra-ai/ai-video-generator-skill",
+      "repo": "beatra-ai/ai-video-generator-skill",
+      "github_url": "https://github.com/beatra-ai/ai-video-generator-skill"
+    },
+    {
+      "id": "2130190786029662652",
+      "name": "earth2studio-install",
+      "title": "🛠️ 懒人安装\n\n安装环境配置 Skill：\n\nnpx skills add NVIDIA/earth2studio --skill earth2studio-install\n\n安装模型选择 Skill：\n\nnpx skills add NVIDIA/earth2studio --skill earth2studio-discover\n\n安装气象预测 Skill：\n\nnpx skills add NVIDIA/earth2studio --skill earth2studio-deterministic-forecast\n\n安装气象数据获取 Skill：\n\nnpx skills add NVIDIA/earth2studio --skill earth2studio-data-fetch\n\nGitHub：\nhttps://t.co/6LgILIsvxe\n\n实际运行需要根据模型配置 Python、CUDA、GPU 显存及气象数据源。",
+      "summary": "🛠️ 懒人安装\n\n安装环境配置 Skill：\n\nnpx skills add NVIDIA/earth2studio --skill earth2studio-install\n\n安装模型选择 Skill：\n\nnpx skills add NVIDIA/earth2studio --skill earth2studio-discover\n\n安装气象预测 Skill：\n\nnpx skills add NVIDIA/earth2studio --skill earth2studio-deterministic-forecast\n\n安装气象数据获取 Skill：\n\nnpx skills add NVIDIA/earth2studio --skill earth2studio-data-fetch\n\nGitHub：\nhttps://t.co/6LgILIsvxe\n\n实际运行需要根据模型配置 Python、CUDA、GPU 显存及气象数据源。",
+      "hook": "具名可装 · earth2studio-install",
+      "category": "AI技能",
+      "url": "https://x.com/CommunismHaruh1/status/2130190786029662652",
+      "updated_at": "2026-12-08T06:40:35.000Z",
+      "published_at": "2026-12-08T06:40:35.000Z",
+      "author": "CommunismHaruh1",
+      "source": "X Post",
+      "x_url": "https://x.com/CommunismHaruh1/status/2130190786029662652",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "earth2studio-install",
+      "install": "npx skills add NVIDIA/earth2studio --skill earth2studio-install",
+      "repo": "NVIDIA/earth2studio",
+      "github_url": "https://github.com/NVIDIA/earth2studio"
+    },
+    {
+      "id": "2130147265167970704",
+      "name": "qgis",
+      "title": "🛠️ 懒人安装\n\n安装全部 GIS Skills：\n\nnpx skills add TerraLabAI/geoai-skills\n\n只安装 QGIS Skill：\n\nnpx skills add TerraLabAI/geoai-skills --skill qgis\n\n支持 Codex、Claude Code 等 Agent。\n\nGitHub：\nhttps://t.co/vIiGCfMoVw",
+      "summary": "🛠️ 懒人安装\n\n安装全部 GIS Skills：\n\nnpx skills add TerraLabAI/geoai-skills\n\n只安装 QGIS Skill：\n\nnpx skills add TerraLabAI/geoai-skills --skill qgis\n\n支持 Codex、Claude Code 等 Agent。\n\nGitHub：\nhttps://t.co/vIiGCfMoVw",
+      "hook": "具名可装 · qgis",
+      "category": "AI技能",
+      "url": "https://x.com/CommunismHaruh1/status/2130147265167970704",
+      "updated_at": "2026-12-08T03:47:38.000Z",
+      "published_at": "2026-12-08T03:47:38.000Z",
+      "author": "CommunismHaruh1",
+      "source": "X Post",
+      "x_url": "https://x.com/CommunismHaruh1/status/2130147265167970704",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "qgis",
+      "install": "npx skills add TerraLabAI/geoai-skills",
+      "repo": "TerraLabAI/geoai-skills",
+      "github_url": "https://github.com/TerraLabAI/geoai-skills"
+    },
+    {
+      "id": "2130123388798820627",
+      "name": "scvelo",
+      "title": "🛠️ 簡単インストール\n\nnpx skills add K-Dense-AI/scientific-agent-skills --skill scvelo\n\nPython環境：\n\npip install scvelo\n\nClaude Code / Codex対応。\n\nGitHub：\nhttps://t.co/6zu4SlKOvR",
+      "summary": "🛠️ 簡単インストール\n\nnpx skills add K-Dense-AI/scientific-agent-skills --skill scvelo\n\nPython環境：\n\npip install scvelo\n\nClaude Code / Codex対応。\n\nGitHub：\nhttps://t.co/6zu4SlKOvR",
+      "hook": "具名可装 · scvelo",
+      "category": "AI技能",
+      "url": "https://x.com/CommunismHaruh1/status/2130123388798820627",
+      "updated_at": "2026-12-08T02:12:46.000Z",
+      "published_at": "2026-12-08T02:12:46.000Z",
+      "author": "CommunismHaruh1",
+      "source": "X Post",
+      "x_url": "https://x.com/CommunismHaruh1/status/2130123388798820627",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "scvelo",
+      "install": "npx skills add K-Dense-AI/scientific-agent-skills --skill scvelo",
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "github_url": "https://github.com/K-Dense-AI/scientific-agent-skills"
+    },
+    {
+      "id": "2130663761602335185",
+      "name": "tasteboard",
+      "title": "npx skills add smilewilson1999/tasteboard\n\nhttps://t.co/5VS9kDXA4K",
+      "summary": "npx skills add smilewilson1999/tasteboard\n\nhttps://t.co/5VS9kDXA4K",
+      "hook": "具名可装 · tasteboard",
+      "category": "AI技能",
+      "url": "https://x.com/WilsonTseng8/status/2130663761602335185",
+      "updated_at": "2026-12-09T14:00:01.000Z",
+      "published_at": "2026-12-09T14:00:01.000Z",
+      "author": "WilsonTseng8",
+      "source": "X Post",
+      "x_url": "https://x.com/WilsonTseng8/status/2130663761602335185",
+      "contexts": {
+        "topics": [
+          "AI",
+          "Agent Skills"
+        ]
+      },
+      "disclaimer": "本条为具名可装 Skill 安利摘要，安装前请读 SKILL.md 并自行核实仓库。",
+      "skill_name": "tasteboard",
+      "install": "npx skills add smilewilson1999/tasteboard",
+      "repo": "smilewilson1999/tasteboard",
+      "github_url": "https://github.com/smilewilson1999/tasteboard"
+    }
+  ]
+}
