@@ -33,13 +33,13 @@ BEFORE_TITLES = [
 ]
 
 CHANNEL_COUNTS = {
-    "ai": 454,
-    "world": 549,
-    "startup": 280,
+    "ai": 434,
+    "world": 495,
+    "startup": 270,
     "github": 60,
-    "papers": 1566,
-    "models": 134,
-    "skills": 631,
+    "papers": 1642,
+    "models": 142,
+    "skills": 658,
 }
 
 
@@ -69,9 +69,9 @@ class SkillTitleTests(unittest.TestCase):
     def test_map_and_data_titles_match(self):
         data = json.loads((ROOT / "data.json").read_text(encoding="utf-8"))
         skills = [it for it in data["items"] if it.get("channel") == "skills"]
-        self.assertEqual(len(skills), 631)
-        self.assertEqual(len(SKILLS_ZH), 631)
-        self.assertEqual(data.get("skills_count"), 631)
+        self.assertEqual(len(skills), 658)
+        self.assertEqual(len(SKILLS_ZH), 658)
+        self.assertEqual(data.get("skills_count"), 658)
         for it in skills:
             mapped = SKILLS_ZH[it["id"]]
             self.assertEqual(it["title"], mapped["title"])
@@ -116,7 +116,7 @@ class SkillTitleTests(unittest.TestCase):
         for it in data["items"]:
             counts[it.get("channel") or "ai"] = counts.get(it.get("channel") or "ai", 0) + 1
         self.assertEqual(counts, CHANNEL_COUNTS)
-        self.assertEqual(data.get("item_count"), 3674)
+        self.assertEqual(data.get("item_count"), 3701)
         for ch in ("ai", "world", "startup"):
             for it in data["items"]:
                 if it.get("channel") == ch:
