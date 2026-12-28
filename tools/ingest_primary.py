@@ -91,16 +91,18 @@ def ingest_smol() -> tuple[int, str]:
             continue
     if not items_raw:
         hrefs = sorted(set(re.findall(r'href="(/p/ainews-[^"#?]+)"', html)))
-        items_raw = [{"slug": h.rstrip("/").split("/")[-1], "title": h.rstrip("/").split("/")[-1], "web_url": f"https://news.latent.space{h}"} for h in hrefs]
+        items_raw = [{"slug": h.rstrip("/").split("/")[-1], "title": h.rstrip("/").split("/")[-1], "web_url": f"https://latent.space{h}"} for h in hrefs]
 
     out = []
     for it in items_raw[:40]:
         slug_s = it.get("slug") or ""
         title = (it.get("title") or slug_s).strip()
         title = re.sub(r"^\[AINews\]\s*", "", title)
-        url = f"https://news.latent.space/p/{slug_s}/" if slug_s else (it.get("web_url") or it.get("url") or it.get("sourceUrl") or "")
+        url = f"https://latent.space/p/{slug_s}/" if slug_s else (it.get("web_url") or it.get("url") or it.get("sourceUrl") or "")
+        if url.startswith("https://news.latent.space/"):
+            url = "https://latent.space/" + url.split("https://news.latent.space/", 1)[-1]
         if not url.startswith("http"):
-            url = "https://news.latent.space" + (url if url.startswith("/") else f"/p/{url}")
+            url = "https://latent.space" + (url if url.startswith("/") else f"/p/{url}")
         published = it.get("date") or it.get("published_at") or it.get("modifiedAt") or iso_now()
         if isinstance(published, (int, float)):
             published = datetime.fromtimestamp(published, tz=timezone.utc).isoformat()
@@ -119,7 +121,7 @@ def ingest_smol() -> tuple[int, str]:
             "disclaimer": "一手简报摘要，请点原文核实。",
             "source": "smol.ai",
             "_channel": "ai",
-            "_pretranslated": True,
+            "_pretranslated": False,
         })
     write_raw("ai-smol", "ai", out, {"source": "https://news.smol.ai"})
     return len(out), "https://news.smol.ai"
@@ -205,7 +207,7 @@ def ingest_hf_papers() -> list[dict]:
             "arxiv_id": str(arxiv_id) if re.match(r"^\d{4}\.\d+", str(arxiv_id)) else None,
             "alphaxiv_url": alpha,
             "_channel": "papers",
-            "_pretranslated": True,
+            "_pretranslated": False,
         })
     return out
 
@@ -257,7 +259,7 @@ def ingest_arxiv(cats: list[str] | None = None) -> list[dict]:
                 "arxiv_id": arxiv_id,
                 "alphaxiv_url": alpha,
                 "_channel": "papers",
-                "_pretranslated": True,
+                "_pretranslated": False,
             })
     return out
 
@@ -463,9 +465,9 @@ def ingest_arena() -> list[dict]:
                 f"LMArena 文本对战公开快照（HF 空间 {ARENA_SNAP}）："
                 f"Arena Score {score:.1f}，排名 #{ranking}"
                 + (f"，约 {battles} 场对战。" if battles else "。")
-                + "实时榜请打开 lmarena.ai / arena.ai。"
+                + "实时榜请打开 arena.ai/leaderboard/text。"
             ),
-            "url": f"https://lmarena.ai/#{frag}",
+            "url": "https://arena.ai/leaderboard/text",
             "updated_at": f"{ARENA_SNAP}T00:00:00.000Z",
             "category": "LMArena",
             "contexts": {"topics": ["LMArena", "elo"]},
@@ -513,6 +515,10 @@ def ingest_models() -> tuple[int, str]:
                 d = json.loads(p.read_text(encoding="utf-8"))
                 arena = [x for x in (d.get("data") or []) if x.get("source") == "LMArena"]
                 if arena:
+                    for row in arena:
+                        row["url"] = "https://arena.ai/leaderboard/text"
+                        if isinstance(row.get("summary"), str):
+                            row["summary"] = row["summary"].replace("lmarena.ai / arena.ai", "arena.ai/leaderboard/text")
                     print(f"  reused {len(arena)} arena from {p.name}")
                     break
             except Exception:
@@ -526,6 +532,90 @@ def ingest_models() -> tuple[int, str]:
     return len(merged), "aa+arena"
 
 
+def _parse_github_trending(html: str, period: str) -> list[dict]:
+    articles = re.findall(r'<article class="Box-row">(.*?)</article>', html, re.S)
+    out: list[dict] = []
+    for rank, block in enumerate(articles, 1):
+        m = re.search(r'<h2[^>]*>\s*<a[^>]*href="/([^"]+)"', block)
+        if not m:
+            continue
+        full = m.group(1).strip().strip("/")
+        if full.count("/") != 1:
+            continue
+        desc_m = re.search(r'<p class="col-9[^"]*"[^>]*>(.*?)</p>', block, re.S)
+        desc = H.unescape(re.sub(r"<[^>]+>", "", desc_m.group(1))).strip() if desc_m else ""
+        lang_m = re.search(r'itemprop="programmingLanguage">([^<]+)', block)
+        lang = (lang_m.group(1).strip() if lang_m else "")
+        stars_m = re.search(r'href="/[^"]+/stargazers"[^>]*>.*?([\d,]+)\s*</a>', block, re.S)
+        forks_m = re.search(r'href="/[^"]+/forks"[^>]*>.*?([\d,]+)\s*</a>', block, re.S)
+        today_m = re.search(r'([\d,]+)\s+stars (today|this week|this month)', block)
+        stars = int((stars_m.group(1) if stars_m else "0").replace(",", "") or 0)
+        forks = int((forks_m.group(1) if forks_m else "0").replace(",", "") or 0)
+        stars_today = int((today_m.group(1) if today_m else "0").replace(",", "") or 0)
+        slug_id = full.replace("/", "--")
+        out.append({
+            "id": f"gh-{period}-{slug_id}",
+            "name": full,
+            "title": full,
+            "summary": desc or "Repository has no description.",
+            "url": f"https://github.com/{full}",
+            "updated_at": iso_now(),
+            "language": lang,
+            "stars": stars,
+            "forks": forks,
+            "rank": rank,
+            "period": period,
+            "stars_today": stars_today,
+            "source": "GitHub",
+            "contexts": {"topics": ["GitHub", period]},
+            "disclaimer": "GitHub 公开榜，星标会随时间变化。",
+            "_channel": "github",
+            "_pretranslated": False,
+        })
+    return out
+
+
+def ingest_github() -> tuple[int, str]:
+    """Fetch GitHub Trending so the channel does not depend on a forgotten Agent scrape."""
+    periods = [
+        ("daily", "https://github.com/trending?since=daily"),
+        ("weekly", "https://github.com/trending?since=weekly"),
+        ("popular", "https://github.com/trending?since=monthly"),
+    ]
+    merged: list[dict] = []
+    errors: list[str] = []
+    for period, url in periods:
+        try:
+            html = fetch(url, timeout=45).decode("utf-8", "replace")
+            rows = _parse_github_trending(html, period)
+            if not rows:
+                raise RuntimeError("parsed zero repositories")
+            merged.extend(rows)
+            print(f"  github {period}: {len(rows)}")
+        except Exception as e:
+            errors.append(f"{period}:{type(e).__name__}: {e}")
+            print(f"  FAIL github {period}: {e}")
+    if not merged:
+        # keep previous snapshot rather than wiping the channel
+        for pth in sorted(RAW.glob("*-github-*.json"), reverse=True):
+            try:
+                d = json.loads(pth.read_text(encoding="utf-8"))
+                prev = d.get("data") or []
+                if prev:
+                    print(f"  reused {len(prev)} github rows from {pth.name}")
+                    return len(prev), "reuse"
+            except Exception:
+                continue
+        raise RuntimeError("; ".join(errors) or "no github trending")
+    write_raw("github-trending", "github", merged, {
+        "daily": "https://github.com/trending?since=daily",
+        "weekly": "https://github.com/trending?since=weekly",
+        "popular": "https://github.com/trending?since=monthly",
+        "errors": errors,
+    })
+    return len(merged), "github-trending"
+
+
 def main() -> int:
     print(f"[ingest_primary] {today()}")
     status: dict[str, Any] = {}
@@ -534,6 +624,7 @@ def main() -> int:
         ("The Batch", ingest_batch),
         ("papers", ingest_papers),
         ("models", ingest_models),
+        ("github", ingest_github),
     ]:
         try:
             n, url = fn()

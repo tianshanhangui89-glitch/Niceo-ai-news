@@ -42,6 +42,145 @@ try:
 except Exception:
     NEWS_ZH = {}
 
+try:
+    from news_round2 import NEWS_ROUND2
+    for _sid, _payload in NEWS_ROUND2.items():
+        NEWS_ZH[_sid] = {**NEWS_ZH.get(_sid, {}), **_payload}
+except Exception:
+    pass
+
+try:
+    from news_older_round2 import NEWS_OLDER_ROUND2
+    for _sid, _payload in NEWS_OLDER_ROUND2.items():
+        NEWS_ZH[_sid] = {**NEWS_ZH.get(_sid, {}), **_payload}
+except Exception:
+    pass
+
+try:
+    from smol_round2 import SMOL_ROUND2
+    for _sid, _payload in SMOL_ROUND2.items():
+        NEWS_ZH[_sid] = {**NEWS_ZH.get(_sid, {}), **_payload}
+except Exception:
+    pass
+
+try:  # Round3 wins last: hand-edited non-today ai/world/startup
+    from news_round3 import NEWS_ROUND3
+    for _sid, _payload in NEWS_ROUND3.items():
+        NEWS_ZH[_sid] = {**NEWS_ZH.get(_sid, {}), **_payload}
+except Exception:
+    pass
+
+try:  # Round4 wins last: remaining non-today fixes (样本 bug etc.)
+    from news_round4 import NEWS_ROUND4
+    for _sid, _payload in NEWS_ROUND4.items():
+        NEWS_ZH[_sid] = {**NEWS_ZH.get(_sid, {}), **_payload}
+except Exception:
+    pass
+
+try:  # Round5 wins last
+    from news_round5 import NEWS_ROUND5
+    for _sid, _payload in NEWS_ROUND5.items():
+        NEWS_ZH[_sid] = {**NEWS_ZH.get(_sid, {}), **_payload}
+except Exception:
+    pass
+
+try:  # Round6 wins last
+    from news_round6 import NEWS_ROUND6
+    for _sid, _payload in NEWS_ROUND6.items():
+        NEWS_ZH[_sid] = {**NEWS_ZH.get(_sid, {}), **_payload}
+except Exception:
+    pass
+
+try:  # Round7 wins last
+    from news_round7 import NEWS_ROUND7
+    for _sid, _payload in NEWS_ROUND7.items():
+        NEWS_ZH[_sid] = {**NEWS_ZH.get(_sid, {}), **_payload}
+except Exception:
+    pass
+
+try:  # Round8 wins last (LLM batch rewrite)
+    from news_round8 import NEWS_ROUND8
+    for _sid, _payload in NEWS_ROUND8.items():
+        NEWS_ZH[_sid] = {**NEWS_ZH.get(_sid, {}), **_payload}
+except Exception:
+    pass
+
+try:  # Round9 wins last (punctuation + mistranslation cleanup)
+    from news_round9 import NEWS_ROUND9
+    for _sid, _payload in NEWS_ROUND9.items():
+        NEWS_ZH[_sid] = {**NEWS_ZH.get(_sid, {}), **_payload}
+except Exception:
+    pass
+
+try:  # Round10 wins last
+    from news_round10 import NEWS_ROUND10
+    for _sid, _payload in NEWS_ROUND10.items():
+        NEWS_ZH[_sid] = {**NEWS_ZH.get(_sid, {}), **_payload}
+except Exception:
+    pass
+
+try:
+    from github_round2 import GITHUB_ROUND2
+    GITHUB_ZH.update(GITHUB_ROUND2)
+except Exception:
+    pass
+
+try:
+    from papers_zh_map import PAPERS_ZH  # id -> {title, summary, hook, origin_title}
+except Exception:
+    PAPERS_ZH = {}
+
+try:  # Round6 paper fixes (visible Chinese only; origin_title preserved)
+    from news_round6 import PAPER_ROUND6
+    for _sid, _payload in PAPER_ROUND6.items():
+        if _sid in PAPERS_ZH:
+            _m = re.search(r"摘要：(.*)$", _payload.get("summary") or "", re.S)
+            PAPERS_ZH[_sid] = {**PAPERS_ZH[_sid], "title": _payload.get("title") or PAPERS_ZH[_sid].get("title"), "summary": (_m.group(1) if _m else PAPERS_ZH[_sid].get("summary"))}
+except Exception:
+    pass
+
+try:
+    from zh_polish import (
+        build_paper_summary,
+        extract_paper_english,
+        looks_garbled,
+        paper_summary_needs_zh,
+        paper_title_needs_zh,
+        paper_hook_zh,
+        polish_paper_zh,
+        polish_news_zh,
+        polish_zh,
+    )
+except Exception:
+    PAPERS_ZH = PAPERS_ZH
+
+    def polish_zh(text):  # type: ignore
+        return text or ""
+
+    def polish_paper_zh(text, origin=None):  # type: ignore
+        return text or ""
+
+    def polish_news_zh(text):  # type: ignore
+        return text or ""
+
+    def paper_hook_zh(item):  # type: ignore
+        return item.get("hook") or ""
+
+    def paper_title_needs_zh(title):  # type: ignore
+        return False
+
+    def paper_summary_needs_zh(summary):  # type: ignore
+        return False
+
+    def looks_garbled(text):  # type: ignore
+        return False
+
+    def extract_paper_english(item):  # type: ignore
+        return "", ""
+
+    def build_paper_summary(item, zh_title, zh_abstract):  # type: ignore
+        return item.get("summary") or ""
+
 # 技能栏只收「具名可装」Skill 安利（对标 @Morry4AI / ljg-card），剔除 Harness / 概念闲聊。
 _SKILL_NAME_RE = re.compile(
     r"(?:Skill[：:\s]+|开源\s*Skill[：:\s]*|npx\s+skills\s+add\s+(?:[^\s]+\s+--skill\s+)?)([A-Za-z][\w./-]{1,64})",
@@ -371,7 +510,18 @@ def load_raw_stories() -> list[dict[str, Any]]:
                 s["_raw_file"] = f.name
                 s["_channel"] = s.get("_channel") or ch
                 stories.append(s)
-    return stories
+    # Later snapshots should win for papers/github/models. The old first-seen
+    # rule froze GitHub on 2026-11-07 and kept the earliest English paper copy.
+    latest: dict[tuple[str, str], dict[str, Any]] = {}
+    passthrough: list[dict[str, Any]] = []
+    for s in stories:
+        ch = s.get("_channel") or "ai"
+        sid = str(s.get("id") or "")
+        if ch in ("papers", "github", "models") and sid:
+            latest[(ch, sid)] = s
+        else:
+            passthrough.append(s)
+    return passthrough + list(latest.values())
 
 
 def default_category(channel: str) -> str:
@@ -409,13 +559,13 @@ def github_hook_zh(period: str | None, stars_today: int | None, language: str | 
     lang = (language or "").strip()
     n = int(stars_today or 0)
     if period == "daily" and n:
-        base = f"今日 +{n}★"
+        base = f"今日新增 {n:,} 星"
     elif period == "weekly" and n:
-        base = f"本周 +{n}★"
+        base = f"本周新增 {n:,} 星"
     elif period == "popular":
         base = "高星热度"
     else:
-        base = "GitHub"
+        base = "GitHub 热门仓库"
     return f"{base} · {lang}" if lang else base
 
 
@@ -537,7 +687,14 @@ def translate_en_to_zh(en: str, *, limit: int = 450) -> str | None:
         return None
     if not needs_zh(en):
         return en
-    chunk = en[:limit]
+    try:
+        from translate_cache import translate_en as cached_translate
+        zh = cached_translate(en[: max(limit, 1)])
+        if zh and has_cjk(zh):
+            return polish_zh(zh)
+    except Exception:
+        pass
+    chunk = en[: max(limit, 1)]
     kana = has_kana(chunk)
 
     # Argos offline first (stable for Cloud/day jobs); online APIs as quality upgrade.
@@ -582,10 +739,15 @@ def persist_news_zh(sid: str, payload: dict[str, str]) -> None:
         NEWS_ZH[sid] = {**NEWS_ZH.get(sid, {}), **payload}
         map_path = Path(__file__).resolve().parent / "news_zh_map.py"
         key_line = json.dumps(sid, ensure_ascii=False)
-        if map_path.exists() and key_line in map_path.read_text(encoding="utf-8"):
-            return
-        with map_path.open("a", encoding="utf-8") as f:
-            f.write(f"NEWS_ZH[{key_line}] = {json.dumps(payload, ensure_ascii=False)}\n")
+        text = map_path.read_text(encoding="utf-8") if map_path.exists() else "NEWS_ZH: dict[str, dict[str, str]] = {}\n"
+        line = f"NEWS_ZH[{key_line}] = {json.dumps(payload, ensure_ascii=False)}\n"
+        pattern = re.compile(r"^NEWS_ZH\[" + re.escape(key_line) + r"\] = .*$", re.M)
+        if pattern.search(text):
+            text = pattern.sub(line.rstrip("\n"), text)
+            map_path.write_text(text if text.endswith("\n") else text + "\n", encoding="utf-8")
+        else:
+            with map_path.open("a", encoding="utf-8") as f:
+                f.write(line)
     except Exception:
         pass
 
@@ -655,6 +817,7 @@ def translate_news_fields(
         # mark soft failure without banned [EN] display prefix
         summary = summary if summary else "暂无摘要。"
 
+    title, summary, hook = polish_zh(title), polish_zh(summary), polish_zh(hook)
     if sid not in NEWS_ZH and has_cjk(title) and has_cjk(summary) and not has_kana(title + summary):
         persist_news_zh(sid, {
             "title": title,
@@ -663,6 +826,82 @@ def translate_news_fields(
             "category": category,
         })
     return {"title": title, "summary": summary, "hook": hook, "category": category}
+
+
+def persist_papers_zh(sid: str, payload: dict[str, str]) -> None:
+    try:
+        PAPERS_ZH[sid] = {**PAPERS_ZH.get(sid, {}), **payload}
+        map_path = Path(__file__).resolve().parent / "papers_zh_map.py"
+        key_line = json.dumps(sid, ensure_ascii=False)
+        if map_path.exists() and key_line in map_path.read_text(encoding="utf-8"):
+            return
+        with map_path.open("a", encoding="utf-8") as f:
+            f.write(f"PAPERS_ZH[{key_line}] = {json.dumps(payload, ensure_ascii=False)}\n")
+    except Exception:
+        pass
+
+
+def translate_paper_item(item: dict[str, Any]) -> dict[str, Any]:
+    """Force papers title/summary into Chinese. origin_title stays English."""
+    sid = str(item.get("id") or "")
+    mapped = PAPERS_ZH.get(sid) or {}
+    origin, abstract_en = extract_paper_english(item)
+    if origin:
+        item["origin_title"] = origin
+    zh_title = (mapped.get("title") or "").strip()
+    if zh_title.startswith("论文｜"):
+        zh_title = zh_title.split("｜", 1)[-1].strip()
+    if not zh_title or paper_title_needs_zh("论文｜" + zh_title):
+        zh_title = translate_en_to_zh(origin, limit=240) or ""
+        zh_title = polish_paper_zh(zh_title, origin)
+    if not zh_title or paper_title_needs_zh("论文｜" + zh_title):
+        # Keep a Chinese prefix plus a shortened original only as last resort.
+        zh_title = polish_zh(zh_title) if zh_title else ""
+    if zh_title:
+        zh_title = polish_paper_zh(zh_title, origin)
+    if zh_title and not paper_title_needs_zh("论文｜" + zh_title):
+        item["title"] = "论文｜" + zh_title
+    zh_abs = (mapped.get("summary") or "").strip()
+    if zh_abs and paper_summary_needs_zh(zh_abs):
+        zh_abs = ""
+    if not zh_abs:
+        src_abs = abstract_en or ""
+        if src_abs:
+            zh_abs = translate_en_to_zh(src_abs, limit=700) or ""
+        zh_abs = polish_paper_zh(zh_abs, abstract_en or origin)
+    else:
+        zh_abs = polish_paper_zh(zh_abs, abstract_en or origin)
+    display_title = (item.get("title") or "").split("｜", 1)[-1]
+    display_title = polish_paper_zh(display_title, origin)
+    if display_title and not paper_title_needs_zh("论文｜" + display_title):
+        item["title"] = "论文｜" + display_title
+    if zh_abs and has_cjk(zh_abs):
+        item["summary"] = build_paper_summary(item, display_title, zh_abs)
+    item["hook"] = paper_hook_zh(item)
+    item["category"] = "论文"
+    if (
+        sid
+        and has_cjk(item.get("title") or "")
+        and not paper_title_needs_zh(item.get("title"))
+        and has_cjk(item.get("summary") or "")
+        and not paper_summary_needs_zh(item.get("summary"))
+    ):
+        persist_papers_zh(sid, {
+            "title": item.get("title") or "",
+            "summary": zh_abs or item.get("summary") or "",
+            "hook": item.get("hook") or "",
+            "origin_title": item.get("origin_title") or "",
+        })
+    return item
+
+
+def rewrite_known_urls(item: dict[str, Any]) -> dict[str, Any]:
+    url = str(item.get("url") or "")
+    if url.startswith("https://news.latent.space/"):
+        item["url"] = "https://latent.space/" + url.split("https://news.latent.space/", 1)[-1]
+    if "lmarena.ai" in url:
+        item["url"] = "https://arena.ai/leaderboard/text"
+    return item
 
 
 def apply_skill_title_rules(item: dict[str, Any]) -> dict[str, Any] | None:
@@ -703,10 +942,32 @@ def ensure_item_chinese(item: dict[str, Any]) -> dict[str, Any] | None:
 
     # github: keep owner/repo title; summary must be Chinese
     if ch == "github":
-        if summary.startswith("[EN]") or (summary and not has_cjk(summary)):
-            item["summary"] = translate_github_summary(title, summary)
+        raw_sum = summary[4:].strip() if summary.startswith("[EN]") else summary
+        letters = sum(1 for c in raw_sum if "a" <= c.lower() <= "z")
+        cjk = sum(1 for c in raw_sum if "\u4e00" <= c <= "\u9fff")
+        if raw_sum.startswith("[EN]") or (raw_sum and (not has_cjk(raw_sum) or letters > cjk)):
+            # Prefer original English description when the visible text is still mixed.
+            en = raw_sum
+            if letters > cjk and title in GITHUB_ZH and has_cjk(GITHUB_ZH[title]) and letters < 20:
+                item["summary"] = GITHUB_ZH[title]
+            else:
+                zh = None
+                try:
+                    from translate_cache import translate_en as cached_translate
+                    zh = cached_translate(en[:420])
+                except Exception:
+                    zh = None
+                if not (zh and has_cjk(zh)):
+                    zh = translate_en_to_zh(en, limit=420)
+                item["summary"] = polish_zh(zh) if zh and has_cjk(zh) else translate_github_summary(title, en)
+        item["summary"] = polish_zh(item.get("summary") or "")
+        if not has_cjk(item.get("summary") or ""):
+            zh = translate_en_to_zh(item.get("summary") or "", limit=400)
+            if zh and has_cjk(zh):
+                item["summary"] = polish_zh(zh)
+        item["hook"] = polish_zh(item.get("hook") or "") or github_hook_zh(item.get("period"), item.get("stars_today"), item.get("language"))
         item["category"] = "GitHub"
-        return item
+        return rewrite_known_urls(item)
 
     # models: English model names OK; summary/hook/category Chinese
     if ch == "models":
@@ -718,19 +979,27 @@ def ensure_item_chinese(item: dict[str, Any]) -> dict[str, Any] | None:
             zh = translate_en_to_zh(hook, limit=240)
             if zh:
                 item["hook"] = zh[:157] + "…" if len(zh) > 160 else zh
+        item["summary"] = polish_zh(item.get("summary") or "")
+        item["hook"] = polish_zh(item.get("hook") or "")
         item["category"] = category_zh_for_channel(cat, ch)
-        return item
+        return rewrite_known_urls(item)
 
-    # papers/skills should already be Chinese; still scrub [EN] if any
-    if ch in ("papers", "skills"):
+    if ch == "papers":
+        item = translate_paper_item(item)
+        return rewrite_known_urls(item)
+
+    # skills should already be Chinese; still scrub [EN] if any
+    if ch == "skills":
         need = False
-        if title.startswith("[EN]") or (title and not has_cjk(title) and ch == "skills"):
+        if title.startswith("[EN]") or (title and not has_cjk(title)):
             need = True
         if summary.startswith("[EN]") or (summary and not has_cjk(summary)):
             need = True
         if not need:
-            item["category"] = category_zh_for_channel(cat, ch) if ch == "skills" else (cat if has_cjk(str(cat or "")) else default_category(ch))
-            return item
+            item["summary"] = polish_zh(item.get("summary") or "")
+            item["hook"] = polish_zh(item.get("hook") or "")
+            item["category"] = category_zh_for_channel(cat, ch)
+            return rewrite_known_urls(item)
 
     # ai / world / startup (and any leftover EN)
     if (
@@ -751,7 +1020,65 @@ def ensure_item_chinese(item: dict[str, Any]) -> dict[str, Any] | None:
         item["category"] = fields.get("category") or category_zh_for_channel(cat, ch)
     else:
         item["category"] = category_zh_for_channel(cat, ch)
-    return item
+    # Mapped copy can still be machine-garbled or mixed English; polish and
+    # retranslate leftover English bodies so the next refresh does not revive them.
+    item["title"] = polish_news_zh(item.get("title") or "")
+    item["summary"] = polish_news_zh(item.get("summary") or "")
+    item["hook"] = polish_news_zh(item.get("hook") or "")
+    mapped = {**NEWS_ZH.get(sid, {}), **ZH_MAP.get(sid, {})}
+    if mapped.get("title") and has_cjk(mapped.get("title")):
+        item["title"] = polish_news_zh(mapped["title"])
+    if mapped.get("summary") and has_cjk(mapped.get("summary")) and not looks_garbled(mapped.get("summary")):
+        item["summary"] = polish_news_zh(mapped["summary"])
+    if mapped.get("hook") and has_cjk(mapped.get("hook")):
+        item["hook"] = polish_news_zh(mapped["hook"])
+    if ch in ("ai", "world", "startup") and (
+        looks_garbled(item.get("title"))
+        or looks_garbled(item.get("summary"))
+        or paper_title_needs_zh(item.get("title"))
+        or (latin_heavy_news(item.get("summary")))
+    ):
+        fields = translate_news_fields(
+            sid,
+            item.get("origin_title") or item.get("title") or "",
+            item.get("summary") or "",
+            item.get("hook") or "",
+            item.get("category"),
+            ch,
+        )
+        if has_cjk(fields.get("title") or "") and not looks_garbled(fields.get("title")):
+            item["title"] = polish_news_zh(fields["title"])
+        if has_cjk(fields.get("summary") or "") and not looks_garbled(fields.get("summary")):
+            item["summary"] = polish_news_zh(fields["summary"])
+        if fields.get("hook"):
+            item["hook"] = polish_news_zh(fields["hook"])
+    if (item.get("source") or "") == "smol.ai" or str(item.get("id") or "").startswith("smol-"):
+        origin = item.get("origin_title") or (item.get("title") or "").replace("【一手】", "").strip()
+        if origin:
+            item["origin_title"] = origin
+        mapped_smol = NEWS_ZH.get(sid) or {}
+        zh_title = (mapped_smol.get("title") or item.get("title") or "").replace("【一手】", "").strip()
+        if paper_title_needs_zh(zh_title) or not has_cjk(zh_title) or "人择" in zh_title:
+            zh = translate_en_to_zh(origin, limit=220)
+            if zh and has_cjk(zh):
+                zh_title = polish_zh(zh).replace("人择机", "Anthropic").replace("人择", "Anthropic")
+        item["title"] = "【一手】" + zh_title
+        mapped_sum = (mapped_smol.get("summary") or "").strip()
+        if mapped_sum and has_cjk(mapped_sum) and "中文题：" not in mapped_sum:
+            item["summary"] = mapped_sum
+        elif mapped_sum and has_cjk(mapped_sum) and len(mapped_sum) > 40 and "原题：" not in mapped_sum[:20]:
+            item["summary"] = mapped_sum
+        else:
+            item["summary"] = mapped_sum or f"Latent Space 日更简报。本期主题：{zh_title}。"
+        item["hook"] = mapped_smol.get("hook") or "一手简报 · smol.ai"
+    return rewrite_known_urls(item)
+
+
+def latin_heavy_news(text: str | None) -> bool:
+    t = text or ""
+    letters = sum(1 for c in t if "a" <= c.lower() <= "z")
+    cjk = sum(1 for c in t if "\u4e00" <= c <= "\u9fff")
+    return letters >= 40 and letters > cjk
 
 
 # 技能标题只允许「具体技能名：一句话核心用途」。
@@ -1232,6 +1559,13 @@ def main() -> int:
 
     # Prefer rebuilding from fresh raw this run (includes AI export)
     items = merge_history(fresh) if fresh else merge_history([])
+    # GitHub channel should reflect the latest trending snapshot, not Nov 2026 leftovers.
+    latest_gh_date = max((x.get("date") or "" for x in items if x.get("channel") == "github"), default="")
+    if latest_gh_date:
+        items = [
+            x for x in items
+            if x.get("channel") != "github" or (x.get("date") or "") == latest_gh_date
+        ]
     if not fresh and OUT.exists():
         print("raw 无新条目，保留现有 data.json")
         return 0
